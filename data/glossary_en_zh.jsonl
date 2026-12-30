@@ -1,0 +1,599 @@
+{"id": "gl_ui_settings", "domain": "glossary", "lang": "en", "title": "zh", "key": "Settings", "body": "设置", "tags": ["glossary", "ui"], "aliases": ["Settings"]}
+{"id": "gl_ui_options", "domain": "glossary", "lang": "en", "title": "zh", "key": "Options", "body": "选项", "tags": ["glossary", "ui"], "aliases": ["Options"]}
+{"id": "gl_ui_preferences", "domain": "glossary", "lang": "en", "title": "zh", "key": "Preferences", "body": "偏好设置", "tags": ["glossary", "ui"], "aliases": ["Preferences"]}
+{"id": "gl_ui_back", "domain": "glossary", "lang": "en", "title": "zh", "key": "Back", "body": "返回", "tags": ["glossary", "ui"], "aliases": ["Back"]}
+{"id": "gl_ui_next", "domain": "glossary", "lang": "en", "title": "zh", "key": "Next", "body": "下一步", "tags": ["glossary", "ui"], "aliases": ["Next"]}
+{"id": "gl_ui_previous", "domain": "glossary", "lang": "en", "title": "zh", "key": "Previous", "body": "上一步", "tags": ["glossary", "ui"], "aliases": ["Previous"]}
+{"id": "gl_ui_done", "domain": "glossary", "lang": "en", "title": "zh", "key": "Done", "body": "完成", "tags": ["glossary", "ui"], "aliases": ["Done"]}
+{"id": "gl_ui_apply", "domain": "glossary", "lang": "en", "title": "zh", "key": "Apply", "body": "应用", "tags": ["glossary", "ui"], "aliases": ["Apply"]}
+{"id": "gl_ui_ok_button", "domain": "glossary", "lang": "en", "title": "zh", "key": "OK button", "body": "确定按钮", "tags": ["glossary", "ui"], "aliases": ["OK button"]}
+{"id": "gl_ui_confirm", "domain": "glossary", "lang": "en", "title": "zh", "key": "Confirm", "body": "确认", "tags": ["glossary", "ui"], "aliases": ["Confirm"]}
+{"id": "gl_ui_continue", "domain": "glossary", "lang": "en", "title": "zh", "key": "Continue", "body": "继续", "tags": ["glossary", "ui"], "aliases": ["Continue"]}
+{"id": "gl_ui_retry", "domain": "glossary", "lang": "en", "title": "zh", "key": "Retry", "body": "重试", "tags": ["glossary", "ui"], "aliases": ["Retry"]}
+{"id": "gl_ui_skip", "domain": "glossary", "lang": "en", "title": "zh", "key": "Skip", "body": "跳过", "tags": ["glossary", "ui"], "aliases": ["Skip"]}
+{"id": "gl_ui_start", "domain": "glossary", "lang": "en", "title": "zh", "key": "Start", "body": "开始", "tags": ["glossary", "ui"], "aliases": ["Start"]}
+{"id": "gl_ui_stop", "domain": "glossary", "lang": "en", "title": "zh", "key": "Stop", "body": "停止", "tags": ["glossary", "ui"], "aliases": ["Stop"]}
+{"id": "gl_ui_pause", "domain": "glossary", "lang": "en", "title": "zh", "key": "Pause", "body": "暂停", "tags": ["glossary", "ui"], "aliases": ["Pause"]}
+{"id": "gl_ui_resume", "domain": "glossary", "lang": "en", "title": "zh", "key": "Resume", "body": "继续", "tags": ["glossary", "ui"], "aliases": ["Resume"]}
+{"id": "gl_ui_restart", "domain": "glossary", "lang": "en", "title": "zh", "key": "Restart", "body": "重启", "tags": ["glossary", "ui"], "aliases": ["Restart"]}
+{"id": "gl_ui_exit", "domain": "glossary", "lang": "en", "title": "zh", "key": "Exit", "body": "退出", "tags": ["glossary", "ui"], "aliases": ["Exit"]}
+{"id": "gl_ui_quit", "domain": "glossary", "lang": "en", "title": "zh", "key": "Quit", "body": "退出", "tags": ["glossary", "ui"], "aliases": ["Quit"]}
+{"id": "gl_ui_enable", "domain": "glossary", "lang": "en", "title": "zh", "key": "Enable", "body": "启用", "tags": ["glossary", "ui"], "aliases": ["Enable"]}
+{"id": "gl_ui_disable", "domain": "glossary", "lang": "en", "title": "zh", "key": "Disable", "body": "禁用", "tags": ["glossary", "ui"], "aliases": ["Disable"]}
+{"id": "gl_ui_enabled", "domain": "glossary", "lang": "en", "title": "zh", "key": "Enabled", "body": "已启用", "tags": ["glossary", "ui"], "aliases": ["Enabled"]}
+{"id": "gl_ui_disabled", "domain": "glossary", "lang": "en", "title": "zh", "key": "Disabled", "body": "已禁用", "tags": ["glossary", "ui"], "aliases": ["Disabled"]}
+{"id": "gl_ui_install", "domain": "glossary", "lang": "en", "title": "zh", "key": "Install", "body": "安装", "tags": ["glossary", "ui"], "aliases": ["Install"]}
+{"id": "gl_ui_uninstall", "domain": "glossary", "lang": "en", "title": "zh", "key": "Uninstall", "body": "卸载", "tags": ["glossary", "ui"], "aliases": ["Uninstall"]}
+{"id": "gl_ui_update", "domain": "glossary", "lang": "en", "title": "zh", "key": "Update", "body": "更新", "tags": ["glossary", "ui"], "aliases": ["Update"]}
+{"id": "gl_ui_download", "domain": "glossary", "lang": "en", "title": "zh", "key": "Download", "body": "下载", "tags": ["glossary", "ui"], "aliases": ["Download"]}
+{"id": "gl_ui_upload", "domain": "glossary", "lang": "en", "title": "zh", "key": "Upload", "body": "上传", "tags": ["glossary", "ui"], "aliases": ["Upload"]}
+{"id": "gl_ui_install_again", "domain": "glossary", "lang": "en", "title": "zh", "key": "Install again", "body": "重新安装", "tags": ["glossary", "ui"], "aliases": ["Install again"]}
+{"id": "gl_ui_search", "domain": "glossary", "lang": "en", "title": "zh", "key": "Search", "body": "搜索", "tags": ["glossary", "ui"], "aliases": ["Search"]}
+{"id": "gl_ui_filter", "domain": "glossary", "lang": "en", "title": "zh", "key": "Filter", "body": "筛选", "tags": ["glossary", "ui"], "aliases": ["Filter"]}
+{"id": "gl_ui_sort", "domain": "glossary", "lang": "en", "title": "zh", "key": "Sort", "body": "排序", "tags": ["glossary", "ui"], "aliases": ["Sort"]}
+{"id": "gl_ui_refresh", "domain": "glossary", "lang": "en", "title": "zh", "key": "Refresh", "body": "刷新", "tags": ["glossary", "ui"], "aliases": ["Refresh"]}
+{"id": "gl_ui_clear", "domain": "glossary", "lang": "en", "title": "zh", "key": "Clear", "body": "清除", "tags": ["glossary", "ui"], "aliases": ["Clear"]}
+{"id": "gl_ui_reset", "domain": "glossary", "lang": "en", "title": "zh", "key": "Reset", "body": "重置", "tags": ["glossary", "ui"], "aliases": ["Reset"]}
+{"id": "gl_ui_delete", "domain": "glossary", "lang": "en", "title": "zh", "key": "Delete", "body": "删除", "tags": ["glossary", "ui"], "aliases": ["Delete"]}
+{"id": "gl_ui_remove", "domain": "glossary", "lang": "en", "title": "zh", "key": "Remove", "body": "移除", "tags": ["glossary", "ui"], "aliases": ["Remove"]}
+{"id": "gl_ui_add", "domain": "glossary", "lang": "en", "title": "zh", "key": "Add", "body": "添加", "tags": ["glossary", "ui"], "aliases": ["Add"]}
+{"id": "gl_ui_edit", "domain": "glossary", "lang": "en", "title": "zh", "key": "Edit", "body": "编辑", "tags": ["glossary", "ui"], "aliases": ["Edit"]}
+{"id": "gl_ui_rename", "domain": "glossary", "lang": "en", "title": "zh", "key": "Rename", "body": "重命名", "tags": ["glossary", "ui"], "aliases": ["Rename"]}
+{"id": "gl_ui_copy", "domain": "glossary", "lang": "en", "title": "zh", "key": "Copy", "body": "复制", "tags": ["glossary", "ui"], "aliases": ["Copy"]}
+{"id": "gl_ui_paste", "domain": "glossary", "lang": "en", "title": "zh", "key": "Paste", "body": "粘贴", "tags": ["glossary", "ui"], "aliases": ["Paste"]}
+{"id": "gl_ui_cut", "domain": "glossary", "lang": "en", "title": "zh", "key": "Cut", "body": "剪切", "tags": ["glossary", "ui"], "aliases": ["Cut"]}
+{"id": "gl_ui_select_all", "domain": "glossary", "lang": "en", "title": "zh", "key": "Select all", "body": "全选", "tags": ["glossary", "ui"], "aliases": ["Select all"]}
+{"id": "gl_ui_undo", "domain": "glossary", "lang": "en", "title": "zh", "key": "Undo", "body": "撤销", "tags": ["glossary", "ui"], "aliases": ["Undo"]}
+{"id": "gl_ui_redo", "domain": "glossary", "lang": "en", "title": "zh", "key": "Redo", "body": "重做", "tags": ["glossary", "ui"], "aliases": ["Redo"]}
+{"id": "gl_ui_close_all", "domain": "glossary", "lang": "en", "title": "zh", "key": "Close all", "body": "全部关闭", "tags": ["glossary", "ui"], "aliases": ["Close all"]}
+{"id": "gl_ui_minimize", "domain": "glossary", "lang": "en", "title": "zh", "key": "Minimize", "body": "最小化", "tags": ["glossary", "ui"], "aliases": ["Minimize"]}
+{"id": "gl_ui_maximize", "domain": "glossary", "lang": "en", "title": "zh", "key": "Maximize", "body": "最大化", "tags": ["glossary", "ui"], "aliases": ["Maximize"]}
+{"id": "gl_ui_full_screen", "domain": "glossary", "lang": "en", "title": "zh", "key": "Full screen", "body": "全屏", "tags": ["glossary", "ui"], "aliases": ["Full screen"]}
+{"id": "gl_ui_window", "domain": "glossary", "lang": "en", "title": "zh", "key": "Window", "body": "窗口", "tags": ["glossary", "ui"], "aliases": ["Window"]}
+{"id": "gl_ui_dialog", "domain": "glossary", "lang": "en", "title": "zh", "key": "Dialog", "body": "对话框", "tags": ["glossary", "ui"], "aliases": ["Dialog"]}
+{"id": "gl_ui_menu", "domain": "glossary", "lang": "en", "title": "zh", "key": "Menu", "body": "菜单", "tags": ["glossary", "ui"], "aliases": ["Menu"]}
+{"id": "gl_ui_tab", "domain": "glossary", "lang": "en", "title": "zh", "key": "Tab", "body": "标签页", "tags": ["glossary", "ui"], "aliases": ["Tab"]}
+{"id": "gl_ui_tab_bar", "domain": "glossary", "lang": "en", "title": "zh", "key": "Tab bar", "body": "标签栏", "tags": ["glossary", "ui"], "aliases": ["Tab bar"]}
+{"id": "gl_ui_notification", "domain": "glossary", "lang": "en", "title": "zh", "key": "Notification", "body": "通知", "tags": ["glossary", "ui"], "aliases": ["Notification"]}
+{"id": "gl_ui_message", "domain": "glossary", "lang": "en", "title": "zh", "key": "Message", "body": "消息", "tags": ["glossary", "ui"], "aliases": ["Message"]}
+{"id": "gl_ui_warning", "domain": "glossary", "lang": "en", "title": "zh", "key": "Warning", "body": "警告", "tags": ["glossary", "ui"], "aliases": ["Warning"]}
+{"id": "gl_ui_info", "domain": "glossary", "lang": "en", "title": "zh", "key": "Info", "body": "信息", "tags": ["glossary", "ui"], "aliases": ["Info"]}
+{"id": "gl_ui_tip", "domain": "glossary", "lang": "en", "title": "zh", "key": "Tip", "body": "提示", "tags": ["glossary", "ui"], "aliases": ["Tip"]}
+{"id": "gl_ui_note", "domain": "glossary", "lang": "en", "title": "zh", "key": "Note", "body": "注意", "tags": ["glossary", "ui"], "aliases": ["Note"]}
+{"id": "gl_ui_about", "domain": "glossary", "lang": "en", "title": "zh", "key": "About", "body": "关于", "tags": ["glossary", "ui"], "aliases": ["About"]}
+{"id": "gl_ui_version", "domain": "glossary", "lang": "en", "title": "zh", "key": "Version", "body": "版本", "tags": ["glossary", "ui"], "aliases": ["Version"]}
+{"id": "gl_ui_license", "domain": "glossary", "lang": "en", "title": "zh", "key": "License", "body": "许可协议", "tags": ["glossary", "ui"], "aliases": ["License"]}
+{"id": "gl_ui_privacy", "domain": "glossary", "lang": "en", "title": "zh", "key": "Privacy", "body": "隐私", "tags": ["glossary", "ui"], "aliases": ["Privacy"]}
+{"id": "gl_ui_permission", "domain": "glossary", "lang": "en", "title": "zh", "key": "Permission", "body": "权限", "tags": ["glossary", "ui"], "aliases": ["Permission"]}
+{"id": "gl_ui_account", "domain": "glossary", "lang": "en", "title": "zh", "key": "Account", "body": "账号", "tags": ["glossary", "ui"], "aliases": ["Account"]}
+{"id": "gl_ui_sign_in", "domain": "glossary", "lang": "en", "title": "zh", "key": "Sign in", "body": "登录", "tags": ["glossary", "ui"], "aliases": ["Sign in"]}
+{"id": "gl_ui_sign_out", "domain": "glossary", "lang": "en", "title": "zh", "key": "Sign out", "body": "退出登录", "tags": ["glossary", "ui"], "aliases": ["Sign out"]}
+{"id": "gl_ui_username", "domain": "glossary", "lang": "en", "title": "zh", "key": "Username", "body": "用户名", "tags": ["glossary", "ui"], "aliases": ["Username"]}
+{"id": "gl_ui_password", "domain": "glossary", "lang": "en", "title": "zh", "key": "Password", "body": "密码", "tags": ["glossary", "ui"], "aliases": ["Password"]}
+{"id": "gl_ui_email", "domain": "glossary", "lang": "en", "title": "zh", "key": "Email", "body": "邮箱", "tags": ["glossary", "ui"], "aliases": ["Email"]}
+{"id": "gl_ui_profile", "domain": "glossary", "lang": "en", "title": "zh", "key": "Profile", "body": "个人资料", "tags": ["glossary", "ui"], "aliases": ["Profile"]}
+{"id": "gl_ui_language", "domain": "glossary", "lang": "en", "title": "zh", "key": "Language", "body": "语言", "tags": ["glossary", "ui"], "aliases": ["Language"]}
+{"id": "gl_ui_theme", "domain": "glossary", "lang": "en", "title": "zh", "key": "Theme", "body": "主题", "tags": ["glossary", "ui"], "aliases": ["Theme"]}
+{"id": "gl_ui_dark_mode", "domain": "glossary", "lang": "en", "title": "zh", "key": "Dark mode", "body": "深色模式", "tags": ["glossary", "ui"], "aliases": ["Dark mode"]}
+{"id": "gl_ui_light_mode", "domain": "glossary", "lang": "en", "title": "zh", "key": "Light mode", "body": "浅色模式", "tags": ["glossary", "ui"], "aliases": ["Light mode"]}
+{"id": "gl_ui_font_size", "domain": "glossary", "lang": "en", "title": "zh", "key": "Font size", "body": "字号", "tags": ["glossary", "ui"], "aliases": ["Font size"]}
+{"id": "gl_ui_storage", "domain": "glossary", "lang": "en", "title": "zh", "key": "Storage", "body": "存储", "tags": ["glossary", "ui"], "aliases": ["Storage"]}
+{"id": "gl_ui_memory", "domain": "glossary", "lang": "en", "title": "zh", "key": "Memory", "body": "内存", "tags": ["glossary", "ui"], "aliases": ["Memory"]}
+{"id": "gl_ui_cpu", "domain": "glossary", "lang": "en", "title": "zh", "key": "CPU", "body": "处理器", "tags": ["glossary", "ui"], "aliases": ["CPU"]}
+{"id": "gl_ui_battery", "domain": "glossary", "lang": "en", "title": "zh", "key": "Battery", "body": "电池", "tags": ["glossary", "ui"], "aliases": ["Battery"]}
+{"id": "gl_ui_network", "domain": "glossary", "lang": "en", "title": "zh", "key": "Network", "body": "网络", "tags": ["glossary", "ui"], "aliases": ["Network"]}
+{"id": "gl_ui_wi-fi", "domain": "glossary", "lang": "en", "title": "zh", "key": "Wi-Fi", "body": "无线网络", "tags": ["glossary", "ui"], "aliases": ["Wi-Fi"]}
+{"id": "gl_ui_bluetooth", "domain": "glossary", "lang": "en", "title": "zh", "key": "Bluetooth", "body": "蓝牙", "tags": ["glossary", "ui"], "aliases": ["Bluetooth"]}
+{"id": "gl_ui_airplane_mode", "domain": "glossary", "lang": "en", "title": "zh", "key": "Airplane mode", "body": "飞行模式", "tags": ["glossary", "ui"], "aliases": ["Airplane mode"]}
+{"id": "gl_ui_screen", "domain": "glossary", "lang": "en", "title": "zh", "key": "Screen", "body": "屏幕", "tags": ["glossary", "ui"], "aliases": ["Screen"]}
+{"id": "gl_ui_brightness", "domain": "glossary", "lang": "en", "title": "zh", "key": "Brightness", "body": "亮度", "tags": ["glossary", "ui"], "aliases": ["Brightness"]}
+{"id": "gl_ui_volume", "domain": "glossary", "lang": "en", "title": "zh", "key": "Volume", "body": "音量", "tags": ["glossary", "ui"], "aliases": ["Volume"]}
+{"id": "gl_ui_sound", "domain": "glossary", "lang": "en", "title": "zh", "key": "Sound", "body": "声音", "tags": ["glossary", "ui"], "aliases": ["Sound"]}
+{"id": "gl_ui_file", "domain": "glossary", "lang": "en", "title": "zh", "key": "File", "body": "文件", "tags": ["glossary", "ui"], "aliases": ["File"]}
+{"id": "gl_ui_folder", "domain": "glossary", "lang": "en", "title": "zh", "key": "Folder", "body": "文件夹", "tags": ["glossary", "ui"], "aliases": ["Folder"]}
+{"id": "gl_ui_directory", "domain": "glossary", "lang": "en", "title": "zh", "key": "Directory", "body": "目录", "tags": ["glossary", "ui"], "aliases": ["Directory"]}
+{"id": "gl_ui_path", "domain": "glossary", "lang": "en", "title": "zh", "key": "Path", "body": "路径", "tags": ["glossary", "ui"], "aliases": ["Path"]}
+{"id": "gl_ui_name", "domain": "glossary", "lang": "en", "title": "zh", "key": "Name", "body": "名称", "tags": ["glossary", "ui"], "aliases": ["Name"]}
+{"id": "gl_ui_size", "domain": "glossary", "lang": "en", "title": "zh", "key": "Size", "body": "大小", "tags": ["glossary", "ui"], "aliases": ["Size"]}
+{"id": "gl_ui_type", "domain": "glossary", "lang": "en", "title": "zh", "key": "Type", "body": "类型", "tags": ["glossary", "ui"], "aliases": ["Type"]}
+{"id": "gl_ui_date", "domain": "glossary", "lang": "en", "title": "zh", "key": "Date", "body": "日期", "tags": ["glossary", "ui"], "aliases": ["Date"]}
+{"id": "gl_ui_time", "domain": "glossary", "lang": "en", "title": "zh", "key": "Time", "body": "时间", "tags": ["glossary", "ui"], "aliases": ["Time"]}
+{"id": "gl_ui_modified", "domain": "glossary", "lang": "en", "title": "zh", "key": "Modified", "body": "修改时间", "tags": ["glossary", "ui"], "aliases": ["Modified"]}
+{"id": "gl_ui_created", "domain": "glossary", "lang": "en", "title": "zh", "key": "Created", "body": "创建时间", "tags": ["glossary", "ui"], "aliases": ["Created"]}
+{"id": "gl_ui_open_with", "domain": "glossary", "lang": "en", "title": "zh", "key": "Open with", "body": "打开方式", "tags": ["glossary", "ui"], "aliases": ["Open with"]}
+{"id": "gl_ui_share", "domain": "glossary", "lang": "en", "title": "zh", "key": "Share", "body": "分享", "tags": ["glossary", "ui"], "aliases": ["Share"]}
+{"id": "gl_ui_export", "domain": "glossary", "lang": "en", "title": "zh", "key": "Export", "body": "导出", "tags": ["glossary", "ui"], "aliases": ["Export"]}
+{"id": "gl_ui_import", "domain": "glossary", "lang": "en", "title": "zh", "key": "Import", "body": "导入", "tags": ["glossary", "ui"], "aliases": ["Import"]}
+{"id": "gl_ui_replace", "domain": "glossary", "lang": "en", "title": "zh", "key": "Replace", "body": "替换", "tags": ["glossary", "ui"], "aliases": ["Replace"]}
+{"id": "gl_ui_overwrite", "domain": "glossary", "lang": "en", "title": "zh", "key": "Overwrite", "body": "覆盖", "tags": ["glossary", "ui"], "aliases": ["Overwrite"]}
+{"id": "gl_ui_overwrite_all", "domain": "glossary", "lang": "en", "title": "zh", "key": "Overwrite all", "body": "全部覆盖", "tags": ["glossary", "ui"], "aliases": ["Overwrite all"]}
+{"id": "gl_ui_keep", "domain": "glossary", "lang": "en", "title": "zh", "key": "Keep", "body": "保留", "tags": ["glossary", "ui"], "aliases": ["Keep"]}
+{"id": "gl_ui_discard", "domain": "glossary", "lang": "en", "title": "zh", "key": "Discard", "body": "放弃", "tags": ["glossary", "ui"], "aliases": ["Discard"]}
+{"id": "gl_ui_pending", "domain": "glossary", "lang": "en", "title": "zh", "key": "Pending", "body": "等待中", "tags": ["glossary", "ui"], "aliases": ["Pending"]}
+{"id": "gl_ui_running", "domain": "glossary", "lang": "en", "title": "zh", "key": "Running", "body": "运行中", "tags": ["glossary", "ui"], "aliases": ["Running"]}
+{"id": "gl_ui_finished", "domain": "glossary", "lang": "en", "title": "zh", "key": "Finished", "body": "已完成", "tags": ["glossary", "ui"], "aliases": ["Finished"]}
+{"id": "gl_ui_completed", "domain": "glossary", "lang": "en", "title": "zh", "key": "Completed", "body": "已完成", "tags": ["glossary", "ui"], "aliases": ["Completed"]}
+{"id": "gl_ui_paused_state", "domain": "glossary", "lang": "en", "title": "zh", "key": "Paused state", "body": "已暂停", "tags": ["glossary", "ui"], "aliases": ["Paused state"]}
+{"id": "gl_ui_queued", "domain": "glossary", "lang": "en", "title": "zh", "key": "Queued", "body": "排队中", "tags": ["glossary", "ui"], "aliases": ["Queued"]}
+{"id": "gl_ui_ready", "domain": "glossary", "lang": "en", "title": "zh", "key": "Ready", "body": "就绪", "tags": ["glossary", "ui"], "aliases": ["Ready"]}
+{"id": "gl_ui_not_available", "domain": "glossary", "lang": "en", "title": "zh", "key": "Not available", "body": "不可用", "tags": ["glossary", "ui"], "aliases": ["Not available"]}
+{"id": "gl_ui_required", "domain": "glossary", "lang": "en", "title": "zh", "key": "Required", "body": "必填", "tags": ["glossary", "ui"], "aliases": ["Required"]}
+{"id": "gl_ui_optional", "domain": "glossary", "lang": "en", "title": "zh", "key": "Optional", "body": "可选", "tags": ["glossary", "ui"], "aliases": ["Optional"]}
+{"id": "gl_ui_advanced", "domain": "glossary", "lang": "en", "title": "zh", "key": "Advanced", "body": "高级", "tags": ["glossary", "ui"], "aliases": ["Advanced"]}
+{"id": "gl_ui_basic", "domain": "glossary", "lang": "en", "title": "zh", "key": "Basic", "body": "基础", "tags": ["glossary", "ui"], "aliases": ["Basic"]}
+{"id": "gl_ui_default", "domain": "glossary", "lang": "en", "title": "zh", "key": "Default", "body": "默认", "tags": ["glossary", "ui"], "aliases": ["Default"]}
+{"id": "gl_ui_custom", "domain": "glossary", "lang": "en", "title": "zh", "key": "Custom", "body": "自定义", "tags": ["glossary", "ui"], "aliases": ["Custom"]}
+{"id": "gl_ui_more", "domain": "glossary", "lang": "en", "title": "zh", "key": "More", "body": "更多", "tags": ["glossary", "ui"], "aliases": ["More"]}
+{"id": "gl_ui_less", "domain": "glossary", "lang": "en", "title": "zh", "key": "Less", "body": "更少", "tags": ["glossary", "ui"], "aliases": ["Less"]}
+{"id": "gl_ui_details", "domain": "glossary", "lang": "en", "title": "zh", "key": "Details", "body": "详情", "tags": ["glossary", "ui"], "aliases": ["Details"]}
+{"id": "gl_ui_summary", "domain": "glossary", "lang": "en", "title": "zh", "key": "Summary", "body": "摘要", "tags": ["glossary", "ui"], "aliases": ["Summary"]}
+{"id": "gl_ui_preview", "domain": "glossary", "lang": "en", "title": "zh", "key": "Preview", "body": "预览", "tags": ["glossary", "ui"], "aliases": ["Preview"]}
+{"id": "gl_ui_history", "domain": "glossary", "lang": "en", "title": "zh", "key": "History", "body": "历史记录", "tags": ["glossary", "ui"], "aliases": ["History"]}
+{"id": "gl_ui_log", "domain": "glossary", "lang": "en", "title": "zh", "key": "Log", "body": "日志", "tags": ["glossary", "ui"], "aliases": ["Log"]}
+{"id": "gl_ui_debug", "domain": "glossary", "lang": "en", "title": "zh", "key": "Debug", "body": "调试", "tags": ["glossary", "ui"], "aliases": ["Debug"]}
+{"id": "gl_ui_release", "domain": "glossary", "lang": "en", "title": "zh", "key": "Release", "body": "发布", "tags": ["glossary", "ui"], "aliases": ["Release"]}
+{"id": "gl_ui_beta", "domain": "glossary", "lang": "en", "title": "zh", "key": "Beta", "body": "测试版", "tags": ["glossary", "ui"], "aliases": ["Beta"]}
+{"id": "gl_ui_stable", "domain": "glossary", "lang": "en", "title": "zh", "key": "Stable", "body": "稳定版", "tags": ["glossary", "ui"], "aliases": ["Stable"]}
+{"id": "gl_ui_preview_build", "domain": "glossary", "lang": "en", "title": "zh", "key": "Preview build", "body": "预览版", "tags": ["glossary", "ui"], "aliases": ["Preview build"]}
+{"id": "gl_ui_changelog", "domain": "glossary", "lang": "en", "title": "zh", "key": "Changelog", "body": "更新日志", "tags": ["glossary", "ui"], "aliases": ["Changelog"]}
+{"id": "gl_ui_feedback", "domain": "glossary", "lang": "en", "title": "zh", "key": "Feedback", "body": "反馈", "tags": ["glossary", "ui"], "aliases": ["Feedback"]}
+{"id": "gl_ui_report", "domain": "glossary", "lang": "en", "title": "zh", "key": "Report", "body": "报告", "tags": ["glossary", "ui"], "aliases": ["Report"]}
+{"id": "gl_ui_contact", "domain": "glossary", "lang": "en", "title": "zh", "key": "Contact", "body": "联系方式", "tags": ["glossary", "ui"], "aliases": ["Contact"]}
+{"id": "gl_ui_terms_of_service", "domain": "glossary", "lang": "en", "title": "zh", "key": "Terms of service", "body": "服务条款", "tags": ["glossary", "ui"], "aliases": ["Terms of service"]}
+{"id": "gl_ui_user_agreement", "domain": "glossary", "lang": "en", "title": "zh", "key": "User agreement", "body": "用户协议", "tags": ["glossary", "ui"], "aliases": ["User agreement"]}
+{"id": "gl_ui_acknowledgements", "domain": "glossary", "lang": "en", "title": "zh", "key": "Acknowledgements", "body": "致谢", "tags": ["glossary", "ui"], "aliases": ["Acknowledgements"]}
+{"id": "gl_ui_source_code", "domain": "glossary", "lang": "en", "title": "zh", "key": "Source code", "body": "源代码", "tags": ["glossary", "ui"], "aliases": ["Source code"]}
+{"id": "gl_ui_open_source", "domain": "glossary", "lang": "en", "title": "zh", "key": "Open source", "body": "开源", "tags": ["glossary", "ui"], "aliases": ["Open source"]}
+{"id": "gl_ui_third_party", "domain": "glossary", "lang": "en", "title": "zh", "key": "Third party", "body": "第三方", "tags": ["glossary", "ui"], "aliases": ["Third party"]}
+{"id": "gl_ui_built_with", "domain": "glossary", "lang": "en", "title": "zh", "key": "Built with", "body": "构建工具", "tags": ["glossary", "ui"], "aliases": ["Built with"]}
+{"id": "gl_ui_powered_by", "domain": "glossary", "lang": "en", "title": "zh", "key": "Powered by", "body": "技术支持", "tags": ["glossary", "ui"], "aliases": ["Powered by"]}
+{"id": "gl_android_android", "domain": "glossary", "lang": "en", "title": "zh", "key": "Android", "body": "安卓", "tags": ["glossary", "android"], "aliases": ["Android"]}
+{"id": "gl_android_activity", "domain": "glossary", "lang": "en", "title": "zh", "key": "activity", "body": "活动（Activity）", "tags": ["glossary", "android"], "aliases": ["activity"]}
+{"id": "gl_android_service", "domain": "glossary", "lang": "en", "title": "zh", "key": "service", "body": "服务（Service）", "tags": ["glossary", "android"], "aliases": ["service"]}
+{"id": "gl_android_broadcast_receiver", "domain": "glossary", "lang": "en", "title": "zh", "key": "broadcast receiver", "body": "广播接收器", "tags": ["glossary", "android"], "aliases": ["broadcast receiver"]}
+{"id": "gl_android_content_provider", "domain": "glossary", "lang": "en", "title": "zh", "key": "content provider", "body": "内容提供者", "tags": ["glossary", "android"], "aliases": ["content provider"]}
+{"id": "gl_android_intent", "domain": "glossary", "lang": "en", "title": "zh", "key": "intent", "body": "意图（Intent）", "tags": ["glossary", "android"], "aliases": ["intent"]}
+{"id": "gl_android_manifest", "domain": "glossary", "lang": "en", "title": "zh", "key": "manifest", "body": "清单文件", "tags": ["glossary", "android"], "aliases": ["manifest"]}
+{"id": "gl_android_package_name", "domain": "glossary", "lang": "en", "title": "zh", "key": "package name", "body": "包名", "tags": ["glossary", "android"], "aliases": ["package name"]}
+{"id": "gl_android_application_id", "domain": "glossary", "lang": "en", "title": "zh", "key": "application id", "body": "应用 ID", "tags": ["glossary", "android"], "aliases": ["application id"]}
+{"id": "gl_android_version_code", "domain": "glossary", "lang": "en", "title": "zh", "key": "version code", "body": "版本号（整数）", "tags": ["glossary", "android"], "aliases": ["version code"]}
+{"id": "gl_android_version_name", "domain": "glossary", "lang": "en", "title": "zh", "key": "version name", "body": "版本名", "tags": ["glossary", "android"], "aliases": ["version name"]}
+{"id": "gl_android_min_sdk", "domain": "glossary", "lang": "en", "title": "zh", "key": "min SDK", "body": "最低 SDK 版本", "tags": ["glossary", "android"], "aliases": ["min SDK"]}
+{"id": "gl_android_target_sdk", "domain": "glossary", "lang": "en", "title": "zh", "key": "target SDK", "body": "目标 SDK 版本", "tags": ["glossary", "android"], "aliases": ["target SDK"]}
+{"id": "gl_android_compile_sdk", "domain": "glossary", "lang": "en", "title": "zh", "key": "compile SDK", "body": "编译 SDK 版本", "tags": ["glossary", "android"], "aliases": ["compile SDK"]}
+{"id": "gl_android_permission", "domain": "glossary", "lang": "en", "title": "zh", "key": "permission", "body": "权限", "tags": ["glossary", "android"], "aliases": ["permission"]}
+{"id": "gl_android_runtime_permission", "domain": "glossary", "lang": "en", "title": "zh", "key": "runtime permission", "body": "运行时权限", "tags": ["glossary", "android"], "aliases": ["runtime permission"]}
+{"id": "gl_android_dangerous_permission", "domain": "glossary", "lang": "en", "title": "zh", "key": "dangerous permission", "body": "危险权限", "tags": ["glossary", "android"], "aliases": ["dangerous permission"]}
+{"id": "gl_android_normal_permission", "domain": "glossary", "lang": "en", "title": "zh", "key": "normal permission", "body": "普通权限", "tags": ["glossary", "android"], "aliases": ["normal permission"]}
+{"id": "gl_android_signature", "domain": "glossary", "lang": "en", "title": "zh", "key": "signature", "body": "签名", "tags": ["glossary", "android"], "aliases": ["signature"]}
+{"id": "gl_android_keystore", "domain": "glossary", "lang": "en", "title": "zh", "key": "keystore", "body": "密钥库", "tags": ["glossary", "android"], "aliases": ["keystore"]}
+{"id": "gl_android_signing_config", "domain": "glossary", "lang": "en", "title": "zh", "key": "signing config", "body": "签名配置", "tags": ["glossary", "android"], "aliases": ["signing config"]}
+{"id": "gl_android_debug_build", "domain": "glossary", "lang": "en", "title": "zh", "key": "debug build", "body": "调试构建", "tags": ["glossary", "android"], "aliases": ["debug build"]}
+{"id": "gl_android_release_build", "domain": "glossary", "lang": "en", "title": "zh", "key": "release build", "body": "发布构建", "tags": ["glossary", "android"], "aliases": ["release build"]}
+{"id": "gl_android_overlay", "domain": "glossary", "lang": "en", "title": "zh", "key": "overlay", "body": "悬浮窗", "tags": ["glossary", "android"], "aliases": ["overlay"]}
+{"id": "gl_android_accessibility_service", "domain": "glossary", "lang": "en", "title": "zh", "key": "accessibility service", "body": "无障碍服务", "tags": ["glossary", "android"], "aliases": ["accessibility service"]}
+{"id": "gl_android_foreground_service", "domain": "glossary", "lang": "en", "title": "zh", "key": "foreground service", "body": "前台服务", "tags": ["glossary", "android"], "aliases": ["foreground service"]}
+{"id": "gl_android_notification_channel", "domain": "glossary", "lang": "en", "title": "zh", "key": "notification channel", "body": "通知渠道", "tags": ["glossary", "android"], "aliases": ["notification channel"]}
+{"id": "gl_android_battery_optimization", "domain": "glossary", "lang": "en", "title": "zh", "key": "battery optimization", "body": "电池优化", "tags": ["glossary", "android"], "aliases": ["battery optimization"]}
+{"id": "gl_android_doze_mode", "domain": "glossary", "lang": "en", "title": "zh", "key": "doze mode", "body": "低电耗模式", "tags": ["glossary", "android"], "aliases": ["doze mode"]}
+{"id": "gl_android_scoped_storage", "domain": "glossary", "lang": "en", "title": "zh", "key": "scoped storage", "body": "分区存储", "tags": ["glossary", "android"], "aliases": ["scoped storage"]}
+{"id": "gl_android_shared_storage", "domain": "glossary", "lang": "en", "title": "zh", "key": "shared storage", "body": "共享存储", "tags": ["glossary", "android"], "aliases": ["shared storage"]}
+{"id": "gl_android_internal_storage", "domain": "glossary", "lang": "en", "title": "zh", "key": "internal storage", "body": "内部存储", "tags": ["glossary", "android"], "aliases": ["internal storage"]}
+{"id": "gl_android_external_storage", "domain": "glossary", "lang": "en", "title": "zh", "key": "external storage", "body": "外部存储", "tags": ["glossary", "android"], "aliases": ["external storage"]}
+{"id": "gl_android_cache_directory", "domain": "glossary", "lang": "en", "title": "zh", "key": "cache directory", "body": "缓存目录", "tags": ["glossary", "android"], "aliases": ["cache directory"]}
+{"id": "gl_android_files_directory", "domain": "glossary", "lang": "en", "title": "zh", "key": "files directory", "body": "文件目录", "tags": ["glossary", "android"], "aliases": ["files directory"]}
+{"id": "gl_android_asset_manager", "domain": "glossary", "lang": "en", "title": "zh", "key": "asset manager", "body": "资源管理器", "tags": ["glossary", "android"], "aliases": ["asset manager"]}
+{"id": "gl_android_resource_table", "domain": "glossary", "lang": "en", "title": "zh", "key": "resource table", "body": "资源表", "tags": ["glossary", "android"], "aliases": ["resource table"]}
+{"id": "gl_android_resource_id", "domain": "glossary", "lang": "en", "title": "zh", "key": "resource id", "body": "资源 ID", "tags": ["glossary", "android"], "aliases": ["resource id"]}
+{"id": "gl_android_layout", "domain": "glossary", "lang": "en", "title": "zh", "key": "layout", "body": "布局", "tags": ["glossary", "android"], "aliases": ["layout"]}
+{"id": "gl_android_drawable", "domain": "glossary", "lang": "en", "title": "zh", "key": "drawable", "body": "图形资源", "tags": ["glossary", "android"], "aliases": ["drawable"]}
+{"id": "gl_android_string_resource", "domain": "glossary", "lang": "en", "title": "zh", "key": "string resource", "body": "字符串资源", "tags": ["glossary", "android"], "aliases": ["string resource"]}
+{"id": "gl_android_density", "domain": "glossary", "lang": "en", "title": "zh", "key": "density", "body": "屏幕密度", "tags": ["glossary", "android"], "aliases": ["density"]}
+{"id": "gl_android_resolution", "domain": "glossary", "lang": "en", "title": "zh", "key": "resolution", "body": "分辨率", "tags": ["glossary", "android"], "aliases": ["resolution"]}
+{"id": "gl_android_dpi", "domain": "glossary", "lang": "en", "title": "zh", "key": "dpi", "body": "像素密度", "tags": ["glossary", "android"], "aliases": ["dpi"]}
+{"id": "gl_android_landscape", "domain": "glossary", "lang": "en", "title": "zh", "key": "landscape", "body": "横屏", "tags": ["glossary", "android"], "aliases": ["landscape"]}
+{"id": "gl_android_portrait", "domain": "glossary", "lang": "en", "title": "zh", "key": "portrait", "body": "竖屏", "tags": ["glossary", "android"], "aliases": ["portrait"]}
+{"id": "gl_android_status_bar", "domain": "glossary", "lang": "en", "title": "zh", "key": "status bar", "body": "状态栏", "tags": ["glossary", "android"], "aliases": ["status bar"]}
+{"id": "gl_android_navigation_bar", "domain": "glossary", "lang": "en", "title": "zh", "key": "navigation bar", "body": "导航栏", "tags": ["glossary", "android"], "aliases": ["navigation bar"]}
+{"id": "gl_android_action_bar", "domain": "glossary", "lang": "en", "title": "zh", "key": "action bar", "body": "操作栏", "tags": ["glossary", "android"], "aliases": ["action bar"]}
+{"id": "gl_android_toolbar", "domain": "glossary", "lang": "en", "title": "zh", "key": "toolbar", "body": "工具栏", "tags": ["glossary", "android"], "aliases": ["toolbar"]}
+{"id": "gl_android_bottom_sheet", "domain": "glossary", "lang": "en", "title": "zh", "key": "bottom sheet", "body": "底部弹层", "tags": ["glossary", "android"], "aliases": ["bottom sheet"]}
+{"id": "gl_android_toast", "domain": "glossary", "lang": "en", "title": "zh", "key": "toast", "body": "轻提示", "tags": ["glossary", "android"], "aliases": ["toast"]}
+{"id": "gl_android_snackbar", "domain": "glossary", "lang": "en", "title": "zh", "key": "snackbar", "body": "底部提示条", "tags": ["glossary", "android"], "aliases": ["snackbar"]}
+{"id": "gl_android_progress_bar", "domain": "glossary", "lang": "en", "title": "zh", "key": "progress bar", "body": "进度条", "tags": ["glossary", "android"], "aliases": ["progress bar"]}
+{"id": "gl_android_spinner", "domain": "glossary", "lang": "en", "title": "zh", "key": "spinner", "body": "下拉选择器", "tags": ["glossary", "android"], "aliases": ["spinner"]}
+{"id": "gl_android_checkbox", "domain": "glossary", "lang": "en", "title": "zh", "key": "checkbox", "body": "复选框", "tags": ["glossary", "android"], "aliases": ["checkbox"]}
+{"id": "gl_android_radio_button", "domain": "glossary", "lang": "en", "title": "zh", "key": "radio button", "body": "单选按钮", "tags": ["glossary", "android"], "aliases": ["radio button"]}
+{"id": "gl_android_switch", "domain": "glossary", "lang": "en", "title": "zh", "key": "switch", "body": "开关", "tags": ["glossary", "android"], "aliases": ["switch"]}
+{"id": "gl_android_slider", "domain": "glossary", "lang": "en", "title": "zh", "key": "slider", "body": "滑块", "tags": ["glossary", "android"], "aliases": ["slider"]}
+{"id": "gl_android_text_field", "domain": "glossary", "lang": "en", "title": "zh", "key": "text field", "body": "输入框", "tags": ["glossary", "android"], "aliases": ["text field"]}
+{"id": "gl_android_button", "domain": "glossary", "lang": "en", "title": "zh", "key": "button", "body": "按钮", "tags": ["glossary", "android"], "aliases": ["button"]}
+{"id": "gl_android_list_view", "domain": "glossary", "lang": "en", "title": "zh", "key": "list view", "body": "列表", "tags": ["glossary", "android"], "aliases": ["list view"]}
+{"id": "gl_android_recycler_view", "domain": "glossary", "lang": "en", "title": "zh", "key": "recycler view", "body": "复用列表", "tags": ["glossary", "android"], "aliases": ["recycler view"]}
+{"id": "gl_android_webview", "domain": "glossary", "lang": "en", "title": "zh", "key": "webview", "body": "内置浏览器组件", "tags": ["glossary", "android"], "aliases": ["webview"]}
+{"id": "gl_android_javascript_interface", "domain": "glossary", "lang": "en", "title": "zh", "key": "javascript interface", "body": "JS 接口", "tags": ["glossary", "android"], "aliases": ["javascript interface"]}
+{"id": "gl_android_deep_link", "domain": "glossary", "lang": "en", "title": "zh", "key": "deep link", "body": "深度链接", "tags": ["glossary", "android"], "aliases": ["deep link"]}
+{"id": "gl_android_app_link", "domain": "glossary", "lang": "en", "title": "zh", "key": "app link", "body": "应用链接", "tags": ["glossary", "android"], "aliases": ["app link"]}
+{"id": "gl_android_scheme", "domain": "glossary", "lang": "en", "title": "zh", "key": "scheme", "body": "协议头", "tags": ["glossary", "android"], "aliases": ["scheme"]}
+{"id": "gl_android_package_installer", "domain": "glossary", "lang": "en", "title": "zh", "key": "package installer", "body": "安装器", "tags": ["glossary", "android"], "aliases": ["package installer"]}
+{"id": "gl_android_split_apk", "domain": "glossary", "lang": "en", "title": "zh", "key": "split APK", "body": "拆分 APK", "tags": ["glossary", "android"], "aliases": ["split APK"]}
+{"id": "gl_android_abi", "domain": "glossary", "lang": "en", "title": "zh", "key": "ABI", "body": "应用二进制接口", "tags": ["glossary", "android"], "aliases": ["ABI"]}
+{"id": "gl_android_arm64", "domain": "glossary", "lang": "en", "title": "zh", "key": "arm64", "body": "ARM 64 位", "tags": ["glossary", "android"], "aliases": ["arm64"]}
+{"id": "gl_android_armeabi", "domain": "glossary", "lang": "en", "title": "zh", "key": "armeabi", "body": "ARM 32 位", "tags": ["glossary", "android"], "aliases": ["armeabi"]}
+{"id": "gl_android_native_library", "domain": "glossary", "lang": "en", "title": "zh", "key": "native library", "body": "本地库（.so）", "tags": ["glossary", "android"], "aliases": ["native library"]}
+{"id": "gl_android_jni", "domain": "glossary", "lang": "en", "title": "zh", "key": "jni", "body": "Java 本地接口", "tags": ["glossary", "android"], "aliases": ["jni"]}
+{"id": "gl_android_dex_file", "domain": "glossary", "lang": "en", "title": "zh", "key": "dex file", "body": "DEX 字节码文件", "tags": ["glossary", "android"], "aliases": ["dex file"]}
+{"id": "gl_android_multidex", "domain": "glossary", "lang": "en", "title": "zh", "key": "multidex", "body": "多 DEX", "tags": ["glossary", "android"], "aliases": ["multidex"]}
+{"id": "gl_android_odex", "domain": "glossary", "lang": "en", "title": "zh", "key": "odex", "body": "优化后的 DEX", "tags": ["glossary", "android"], "aliases": ["odex"]}
+{"id": "gl_android_proguard", "domain": "glossary", "lang": "en", "title": "zh", "key": "proguard", "body": "代码混淆工具", "tags": ["glossary", "android"], "aliases": ["proguard"]}
+{"id": "gl_android_r8", "domain": "glossary", "lang": "en", "title": "zh", "key": "r8", "body": "代码压缩器", "tags": ["glossary", "android"], "aliases": ["r8"]}
+{"id": "gl_android_apk", "domain": "glossary", "lang": "en", "title": "zh", "key": "apk", "body": "安卓安装包", "tags": ["glossary", "android"], "aliases": ["apk"]}
+{"id": "gl_android_aab", "domain": "glossary", "lang": "en", "title": "zh", "key": "aab", "body": "安卓应用包", "tags": ["glossary", "android"], "aliases": ["aab"]}
+{"id": "gl_android_smali", "domain": "glossary", "lang": "en", "title": "zh", "key": "smali", "body": "Smali 汇编", "tags": ["glossary", "android"], "aliases": ["smali"]}
+{"id": "gl_android_decompile", "domain": "glossary", "lang": "en", "title": "zh", "key": "decompile", "body": "反编译", "tags": ["glossary", "android"], "aliases": ["decompile"]}
+{"id": "gl_android_root", "domain": "glossary", "lang": "en", "title": "zh", "key": "root", "body": "超级用户权限", "tags": ["glossary", "android"], "aliases": ["root"]}
+{"id": "gl_android_su_binary", "domain": "glossary", "lang": "en", "title": "zh", "key": "su binary", "body": "su 可执行文件", "tags": ["glossary", "android"], "aliases": ["su binary"]}
+{"id": "gl_android_magisk", "domain": "glossary", "lang": "en", "title": "zh", "key": "magisk", "body": "Magisk 框架", "tags": ["glossary", "android"], "aliases": ["magisk"]}
+{"id": "gl_android_recovery", "domain": "glossary", "lang": "en", "title": "zh", "key": "recovery", "body": "恢复模式", "tags": ["glossary", "android"], "aliases": ["recovery"]}
+{"id": "gl_android_fastboot", "domain": "glossary", "lang": "en", "title": "zh", "key": "fastboot", "body": "快速启动模式", "tags": ["glossary", "android"], "aliases": ["fastboot"]}
+{"id": "gl_android_bootloader", "domain": "glossary", "lang": "en", "title": "zh", "key": "bootloader", "body": "引导程序", "tags": ["glossary", "android"], "aliases": ["bootloader"]}
+{"id": "gl_android_system_partition", "domain": "glossary", "lang": "en", "title": "zh", "key": "system partition", "body": "系统分区", "tags": ["glossary", "android"], "aliases": ["system partition"]}
+{"id": "gl_android_vendor_partition", "domain": "glossary", "lang": "en", "title": "zh", "key": "vendor partition", "body": "厂商分区", "tags": ["glossary", "android"], "aliases": ["vendor partition"]}
+{"id": "gl_android_data_partition", "domain": "glossary", "lang": "en", "title": "zh", "key": "data partition", "body": "数据分区", "tags": ["glossary", "android"], "aliases": ["data partition"]}
+{"id": "gl_android_remount", "domain": "glossary", "lang": "en", "title": "zh", "key": "remount", "body": "重新挂载", "tags": ["glossary", "android"], "aliases": ["remount"]}
+{"id": "gl_android_adb", "domain": "glossary", "lang": "en", "title": "zh", "key": "adb", "body": "安卓调试桥", "tags": ["glossary", "android"], "aliases": ["adb"]}
+{"id": "gl_android_logcat", "domain": "glossary", "lang": "en", "title": "zh", "key": "logcat", "body": "日志输出", "tags": ["glossary", "android"], "aliases": ["logcat"]}
+{"id": "gl_android_bugreport", "domain": "glossary", "lang": "en", "title": "zh", "key": "bugreport", "body": "缺陷报告", "tags": ["glossary", "android"], "aliases": ["bugreport"]}
+{"id": "gl_android_anr", "domain": "glossary", "lang": "en", "title": "zh", "key": "anr", "body": "应用无响应", "tags": ["glossary", "android"], "aliases": ["anr"]}
+{"id": "gl_android_tombstone", "domain": "glossary", "lang": "en", "title": "zh", "key": "tombstone", "body": "原生崩溃转储", "tags": ["glossary", "android"], "aliases": ["tombstone"]}
+{"id": "gl_android_systrace", "domain": "glossary", "lang": "en", "title": "zh", "key": "systrace", "body": "系统跟踪", "tags": ["glossary", "android"], "aliases": ["systrace"]}
+{"id": "gl_android_emulator", "domain": "glossary", "lang": "en", "title": "zh", "key": "emulator", "body": "模拟器", "tags": ["glossary", "android"], "aliases": ["emulator"]}
+{"id": "gl_android_device", "domain": "glossary", "lang": "en", "title": "zh", "key": "device", "body": "设备", "tags": ["glossary", "android"], "aliases": ["device"]}
+{"id": "gl_android_serial_number", "domain": "glossary", "lang": "en", "title": "zh", "key": "serial number", "body": "序列号", "tags": ["glossary", "android"], "aliases": ["serial number"]}
+{"id": "gl_android_wireless_debugging", "domain": "glossary", "lang": "en", "title": "zh", "key": "wireless debugging", "body": "无线调试", "tags": ["glossary", "android"], "aliases": ["wireless debugging"]}
+{"id": "gl_android_usb_debugging", "domain": "glossary", "lang": "en", "title": "zh", "key": "usb debugging", "body": "USB 调试", "tags": ["glossary", "android"], "aliases": ["usb debugging"]}
+{"id": "gl_android_developer_options", "domain": "glossary", "lang": "en", "title": "zh", "key": "developer options", "body": "开发者选项", "tags": ["glossary", "android"], "aliases": ["developer options"]}
+{"id": "gl_android_factory_reset", "domain": "glossary", "lang": "en", "title": "zh", "key": "factory reset", "body": "恢复出厂设置", "tags": ["glossary", "android"], "aliases": ["factory reset"]}
+{"id": "gl_android_sideload", "domain": "glossary", "lang": "en", "title": "zh", "key": "sideload", "body": "侧载安装", "tags": ["glossary", "android"], "aliases": ["sideload"]}
+{"id": "gl_android_downgrade", "domain": "glossary", "lang": "en", "title": "zh", "key": "downgrade", "body": "降级", "tags": ["glossary", "android"], "aliases": ["downgrade"]}
+{"id": "gl_android_rollback", "domain": "glossary", "lang": "en", "title": "zh", "key": "rollback", "body": "回滚", "tags": ["glossary", "android"], "aliases": ["rollback"]}
+{"id": "gl_build_build", "domain": "glossary", "lang": "en", "title": "zh", "key": "build", "body": "构建", "tags": ["glossary", "build"], "aliases": ["build"]}
+{"id": "gl_build_build_system", "domain": "glossary", "lang": "en", "title": "zh", "key": "build system", "body": "构建系统", "tags": ["glossary", "build"], "aliases": ["build system"]}
+{"id": "gl_build_compile", "domain": "glossary", "lang": "en", "title": "zh", "key": "compile", "body": "编译", "tags": ["glossary", "build"], "aliases": ["compile"]}
+{"id": "gl_build_link", "domain": "glossary", "lang": "en", "title": "zh", "key": "link", "body": "链接", "tags": ["glossary", "build"], "aliases": ["link"]}
+{"id": "gl_build_assemble", "domain": "glossary", "lang": "en", "title": "zh", "key": "assemble", "body": "组装", "tags": ["glossary", "build"], "aliases": ["assemble"]}
+{"id": "gl_build_bundle", "domain": "glossary", "lang": "en", "title": "zh", "key": "bundle", "body": "打包", "tags": ["glossary", "build"], "aliases": ["bundle"]}
+{"id": "gl_build_packaging", "domain": "glossary", "lang": "en", "title": "zh", "key": "packaging", "body": "打包", "tags": ["glossary", "build"], "aliases": ["packaging"]}
+{"id": "gl_build_dependency", "domain": "glossary", "lang": "en", "title": "zh", "key": "dependency", "body": "依赖", "tags": ["glossary", "build"], "aliases": ["dependency"]}
+{"id": "gl_build_repository", "domain": "glossary", "lang": "en", "title": "zh", "key": "repository", "body": "仓库", "tags": ["glossary", "build"], "aliases": ["repository"]}
+{"id": "gl_build_mirror", "domain": "glossary", "lang": "en", "title": "zh", "key": "mirror", "body": "镜像源", "tags": ["glossary", "build"], "aliases": ["mirror"]}
+{"id": "gl_build_offline_mode", "domain": "glossary", "lang": "en", "title": "zh", "key": "offline mode", "body": "离线模式", "tags": ["glossary", "build"], "aliases": ["offline mode"]}
+{"id": "gl_build_daemon", "domain": "glossary", "lang": "en", "title": "zh", "key": "daemon", "body": "守护进程", "tags": ["glossary", "build"], "aliases": ["daemon"]}
+{"id": "gl_build_wrapper", "domain": "glossary", "lang": "en", "title": "zh", "key": "wrapper", "body": "包装器", "tags": ["glossary", "build"], "aliases": ["wrapper"]}
+{"id": "gl_build_task", "domain": "glossary", "lang": "en", "title": "zh", "key": "task", "body": "任务", "tags": ["glossary", "build"], "aliases": ["task"]}
+{"id": "gl_build_module", "domain": "glossary", "lang": "en", "title": "zh", "key": "module", "body": "模块", "tags": ["glossary", "build"], "aliases": ["module"]}
+{"id": "gl_build_variant", "domain": "glossary", "lang": "en", "title": "zh", "key": "variant", "body": "变体", "tags": ["glossary", "build"], "aliases": ["variant"]}
+{"id": "gl_build_flavor", "domain": "glossary", "lang": "en", "title": "zh", "key": "flavor", "body": "风味（构建变体）", "tags": ["glossary", "build"], "aliases": ["flavor"]}
+{"id": "gl_build_product_flavor", "domain": "glossary", "lang": "en", "title": "zh", "key": "product flavor", "body": "产品风味", "tags": ["glossary", "build"], "aliases": ["product flavor"]}
+{"id": "gl_build_build_type", "domain": "glossary", "lang": "en", "title": "zh", "key": "build type", "body": "构建类型", "tags": ["glossary", "build"], "aliases": ["build type"]}
+{"id": "gl_build_source_set", "domain": "glossary", "lang": "en", "title": "zh", "key": "source set", "body": "源码集", "tags": ["glossary", "build"], "aliases": ["source set"]}
+{"id": "gl_build_plugin", "domain": "glossary", "lang": "en", "title": "zh", "key": "plugin", "body": "插件", "tags": ["glossary", "build"], "aliases": ["plugin"]}
+{"id": "gl_build_annotation_processor", "domain": "glossary", "lang": "en", "title": "zh", "key": "annotation processor", "body": "注解处理器", "tags": ["glossary", "build"], "aliases": ["annotation processor"]}
+{"id": "gl_build_incremental_build", "domain": "glossary", "lang": "en", "title": "zh", "key": "incremental build", "body": "增量构建", "tags": ["glossary", "build"], "aliases": ["incremental build"]}
+{"id": "gl_build_clean_build", "domain": "glossary", "lang": "en", "title": "zh", "key": "clean build", "body": "全量构建", "tags": ["glossary", "build"], "aliases": ["clean build"]}
+{"id": "gl_build_compiler", "domain": "glossary", "lang": "en", "title": "zh", "key": "compiler", "body": "编译器", "tags": ["glossary", "build"], "aliases": ["compiler"]}
+{"id": "gl_build_interpreter", "domain": "glossary", "lang": "en", "title": "zh", "key": "interpreter", "body": "解释器", "tags": ["glossary", "build"], "aliases": ["interpreter"]}
+{"id": "gl_build_runtime", "domain": "glossary", "lang": "en", "title": "zh", "key": "runtime", "body": "运行时", "tags": ["glossary", "build"], "aliases": ["runtime"]}
+{"id": "gl_build_virtual_machine", "domain": "glossary", "lang": "en", "title": "zh", "key": "virtual machine", "body": "虚拟机", "tags": ["glossary", "build"], "aliases": ["virtual machine"]}
+{"id": "gl_build_garbage_collection", "domain": "glossary", "lang": "en", "title": "zh", "key": "garbage collection", "body": "垃圾回收", "tags": ["glossary", "build"], "aliases": ["garbage collection"]}
+{"id": "gl_build_heap", "domain": "glossary", "lang": "en", "title": "zh", "key": "heap", "body": "堆", "tags": ["glossary", "build"], "aliases": ["heap"]}
+{"id": "gl_build_stack", "domain": "glossary", "lang": "en", "title": "zh", "key": "stack", "body": "栈", "tags": ["glossary", "build"], "aliases": ["stack"]}
+{"id": "gl_build_thread", "domain": "glossary", "lang": "en", "title": "zh", "key": "thread", "body": "线程", "tags": ["glossary", "build"], "aliases": ["thread"]}
+{"id": "gl_build_coroutine", "domain": "glossary", "lang": "en", "title": "zh", "key": "coroutine", "body": "协程", "tags": ["glossary", "build"], "aliases": ["coroutine"]}
+{"id": "gl_build_async", "domain": "glossary", "lang": "en", "title": "zh", "key": "async", "body": "异步", "tags": ["glossary", "build"], "aliases": ["async"]}
+{"id": "gl_build_callback", "domain": "glossary", "lang": "en", "title": "zh", "key": "callback", "body": "回调", "tags": ["glossary", "build"], "aliases": ["callback"]}
+{"id": "gl_build_listener", "domain": "glossary", "lang": "en", "title": "zh", "key": "listener", "body": "监听器", "tags": ["glossary", "build"], "aliases": ["listener"]}
+{"id": "gl_build_event", "domain": "glossary", "lang": "en", "title": "zh", "key": "event", "body": "事件", "tags": ["glossary", "build"], "aliases": ["event"]}
+{"id": "gl_build_exception", "domain": "glossary", "lang": "en", "title": "zh", "key": "exception", "body": "异常", "tags": ["glossary", "build"], "aliases": ["exception"]}
+{"id": "gl_build_error", "domain": "glossary", "lang": "en", "title": "zh", "key": "error", "body": "错误", "tags": ["glossary", "build"], "aliases": ["error"]}
+{"id": "gl_build_warning_message", "domain": "glossary", "lang": "en", "title": "zh", "key": "warning message", "body": "警告信息", "tags": ["glossary", "build"], "aliases": ["warning message"]}
+{"id": "gl_build_stack_trace", "domain": "glossary", "lang": "en", "title": "zh", "key": "stack trace", "body": "调用栈", "tags": ["glossary", "build"], "aliases": ["stack trace"]}
+{"id": "gl_build_crash", "domain": "glossary", "lang": "en", "title": "zh", "key": "crash", "body": "崩溃", "tags": ["glossary", "build"], "aliases": ["crash"]}
+{"id": "gl_build_freeze", "domain": "glossary", "lang": "en", "title": "zh", "key": "freeze", "body": "卡死", "tags": ["glossary", "build"], "aliases": ["freeze"]}
+{"id": "gl_build_memory_leak", "domain": "glossary", "lang": "en", "title": "zh", "key": "memory leak", "body": "内存泄漏", "tags": ["glossary", "build"], "aliases": ["memory leak"]}
+{"id": "gl_build_performance", "domain": "glossary", "lang": "en", "title": "zh", "key": "performance", "body": "性能", "tags": ["glossary", "build"], "aliases": ["performance"]}
+{"id": "gl_build_profilng", "domain": "glossary", "lang": "en", "title": "zh", "key": "profilng", "body": "性能分析", "tags": ["glossary", "build"], "aliases": ["profilng"]}
+{"id": "gl_build_benchmark", "domain": "glossary", "lang": "en", "title": "zh", "key": "benchmark", "body": "基准测试", "tags": ["glossary", "build"], "aliases": ["benchmark"]}
+{"id": "gl_build_unit_test", "domain": "glossary", "lang": "en", "title": "zh", "key": "unit test", "body": "单元测试", "tags": ["glossary", "build"], "aliases": ["unit test"]}
+{"id": "gl_build_integration_test", "domain": "glossary", "lang": "en", "title": "zh", "key": "integration test", "body": "集成测试", "tags": ["glossary", "build"], "aliases": ["integration test"]}
+{"id": "gl_build_regression", "domain": "glossary", "lang": "en", "title": "zh", "key": "regression", "body": "回归", "tags": ["glossary", "build"], "aliases": ["regression"]}
+{"id": "gl_build_release_note", "domain": "glossary", "lang": "en", "title": "zh", "key": "release note", "body": "发行说明", "tags": ["glossary", "build"], "aliases": ["release note"]}
+{"id": "gl_build_version_control", "domain": "glossary", "lang": "en", "title": "zh", "key": "version control", "body": "版本控制", "tags": ["glossary", "build"], "aliases": ["version control"]}
+{"id": "gl_build_commit", "domain": "glossary", "lang": "en", "title": "zh", "key": "commit", "body": "提交", "tags": ["glossary", "build"], "aliases": ["commit"]}
+{"id": "gl_build_branch", "domain": "glossary", "lang": "en", "title": "zh", "key": "branch", "body": "分支", "tags": ["glossary", "build"], "aliases": ["branch"]}
+{"id": "gl_build_merge", "domain": "glossary", "lang": "en", "title": "zh", "key": "merge", "body": "合并", "tags": ["glossary", "build"], "aliases": ["merge"]}
+{"id": "gl_build_conflict", "domain": "glossary", "lang": "en", "title": "zh", "key": "conflict", "body": "冲突", "tags": ["glossary", "build"], "aliases": ["conflict"]}
+{"id": "gl_build_pull_request", "domain": "glossary", "lang": "en", "title": "zh", "key": "pull request", "body": "拉取请求", "tags": ["glossary", "build"], "aliases": ["pull request"]}
+{"id": "gl_build_fork", "domain": "glossary", "lang": "en", "title": "zh", "key": "fork", "body": "派生仓库", "tags": ["glossary", "build"], "aliases": ["fork"]}
+{"id": "gl_build_clone", "domain": "glossary", "lang": "en", "title": "zh", "key": "clone", "body": "克隆", "tags": ["glossary", "build"], "aliases": ["clone"]}
+{"id": "gl_build_tag", "domain": "glossary", "lang": "en", "title": "zh", "key": "tag", "body": "标签", "tags": ["glossary", "build"], "aliases": ["tag"]}
+{"id": "gl_build_binary", "domain": "glossary", "lang": "en", "title": "zh", "key": "binary", "body": "二进制文件", "tags": ["glossary", "build"], "aliases": ["binary"]}
+{"id": "gl_build_hex", "domain": "glossary", "lang": "en", "title": "zh", "key": "hex", "body": "十六进制", "tags": ["glossary", "build"], "aliases": ["hex"]}
+{"id": "gl_build_bytecode", "domain": "glossary", "lang": "en", "title": "zh", "key": "bytecode", "body": "字节码", "tags": ["glossary", "build"], "aliases": ["bytecode"]}
+{"id": "gl_build_assembly", "domain": "glossary", "lang": "en", "title": "zh", "key": "assembly", "body": "汇编", "tags": ["glossary", "build"], "aliases": ["assembly"]}
+{"id": "gl_build_instruction", "domain": "glossary", "lang": "en", "title": "zh", "key": "instruction", "body": "指令", "tags": ["glossary", "build"], "aliases": ["instruction"]}
+{"id": "gl_build_register", "domain": "glossary", "lang": "en", "title": "zh", "key": "register", "body": "寄存器", "tags": ["glossary", "build"], "aliases": ["register"]}
+{"id": "gl_build_stack_frame", "domain": "glossary", "lang": "en", "title": "zh", "key": "stack frame", "body": "栈帧", "tags": ["glossary", "build"], "aliases": ["stack frame"]}
+{"id": "gl_build_symbol_table", "domain": "glossary", "lang": "en", "title": "zh", "key": "symbol table", "body": "符号表", "tags": ["glossary", "build"], "aliases": ["symbol table"]}
+{"id": "gl_build_disassemble", "domain": "glossary", "lang": "en", "title": "zh", "key": "disassemble", "body": "反汇编", "tags": ["glossary", "build"], "aliases": ["disassemble"]}
+{"id": "gl_build_obfuscate", "domain": "glossary", "lang": "en", "title": "zh", "key": "obfuscate", "body": "混淆", "tags": ["glossary", "build"], "aliases": ["obfuscate"]}
+{"id": "gl_build_strip", "domain": "glossary", "lang": "en", "title": "zh", "key": "strip", "body": "去除符号", "tags": ["glossary", "build"], "aliases": ["strip"]}
+{"id": "gl_build_patch", "domain": "glossary", "lang": "en", "title": "zh", "key": "patch", "body": "补丁", "tags": ["glossary", "build"], "aliases": ["patch"]}
+{"id": "gl_build_hook", "domain": "glossary", "lang": "en", "title": "zh", "key": "hook", "body": "钩子", "tags": ["glossary", "build"], "aliases": ["hook"]}
+{"id": "gl_build_inject", "domain": "glossary", "lang": "en", "title": "zh", "key": "inject", "body": "注入", "tags": ["glossary", "build"], "aliases": ["inject"]}
+{"id": "gl_build_intercept", "domain": "glossary", "lang": "en", "title": "zh", "key": "intercept", "body": "拦截", "tags": ["glossary", "build"], "aliases": ["intercept"]}
+{"id": "gl_build_breakpoint", "domain": "glossary", "lang": "en", "title": "zh", "key": "breakpoint", "body": "断点", "tags": ["glossary", "build"], "aliases": ["breakpoint"]}
+{"id": "gl_build_stub", "domain": "glossary", "lang": "en", "title": "zh", "key": "stub", "body": "桩代码", "tags": ["glossary", "build"], "aliases": ["stub"]}
+{"id": "gl_build_mock", "domain": "glossary", "lang": "en", "title": "zh", "key": "mock", "body": "模拟对象", "tags": ["glossary", "build"], "aliases": ["mock"]}
+{"id": "gl_build_manifest_merge", "domain": "glossary", "lang": "en", "title": "zh", "key": "manifest merge", "body": "清单合并", "tags": ["glossary", "build"], "aliases": ["manifest merge"]}
+{"id": "gl_build_resource_shrinking", "domain": "glossary", "lang": "en", "title": "zh", "key": "resource shrinking", "body": "资源压缩", "tags": ["glossary", "build"], "aliases": ["resource shrinking"]}
+{"id": "gl_build_code_shrinking", "domain": "glossary", "lang": "en", "title": "zh", "key": "code shrinking", "body": "代码压缩", "tags": ["glossary", "build"], "aliases": ["code shrinking"]}
+{"id": "gl_build_minify", "domain": "glossary", "lang": "en", "title": "zh", "key": "minify", "body": "最小化", "tags": ["glossary", "build"], "aliases": ["minify"]}
+{"id": "gl_build_obfuscation_mapping", "domain": "glossary", "lang": "en", "title": "zh", "key": "obfuscation mapping", "body": "混淆映射", "tags": ["glossary", "build"], "aliases": ["obfuscation mapping"]}
+{"id": "gl_net_request", "domain": "glossary", "lang": "en", "title": "zh", "key": "request", "body": "请求", "tags": ["glossary", "net"], "aliases": ["request"]}
+{"id": "gl_net_response", "domain": "glossary", "lang": "en", "title": "zh", "key": "response", "body": "响应", "tags": ["glossary", "net"], "aliases": ["response"]}
+{"id": "gl_net_header", "domain": "glossary", "lang": "en", "title": "zh", "key": "header", "body": "请求头", "tags": ["glossary", "net"], "aliases": ["header"]}
+{"id": "gl_net_body", "domain": "glossary", "lang": "en", "title": "zh", "key": "body", "body": "请求体", "tags": ["glossary", "net"], "aliases": ["body"]}
+{"id": "gl_net_status_code", "domain": "glossary", "lang": "en", "title": "zh", "key": "status code", "body": "状态码", "tags": ["glossary", "net"], "aliases": ["status code"]}
+{"id": "gl_net_timeout", "domain": "glossary", "lang": "en", "title": "zh", "key": "timeout", "body": "超时", "tags": ["glossary", "net"], "aliases": ["timeout"]}
+{"id": "gl_net_retry_later", "domain": "glossary", "lang": "en", "title": "zh", "key": "retry later", "body": "稍后重试", "tags": ["glossary", "net"], "aliases": ["retry later"]}
+{"id": "gl_net_connection", "domain": "glossary", "lang": "en", "title": "zh", "key": "connection", "body": "连接", "tags": ["glossary", "net"], "aliases": ["connection"]}
+{"id": "gl_net_disconnect", "domain": "glossary", "lang": "en", "title": "zh", "key": "disconnect", "body": "断开连接", "tags": ["glossary", "net"], "aliases": ["disconnect"]}
+{"id": "gl_net_reconnect", "domain": "glossary", "lang": "en", "title": "zh", "key": "reconnect", "body": "重新连接", "tags": ["glossary", "net"], "aliases": ["reconnect"]}
+{"id": "gl_net_server", "domain": "glossary", "lang": "en", "title": "zh", "key": "server", "body": "服务器", "tags": ["glossary", "net"], "aliases": ["server"]}
+{"id": "gl_net_client", "domain": "glossary", "lang": "en", "title": "zh", "key": "client", "body": "客户端", "tags": ["glossary", "net"], "aliases": ["client"]}
+{"id": "gl_net_host", "domain": "glossary", "lang": "en", "title": "zh", "key": "host", "body": "主机", "tags": ["glossary", "net"], "aliases": ["host"]}
+{"id": "gl_net_port", "domain": "glossary", "lang": "en", "title": "zh", "key": "port", "body": "端口", "tags": ["glossary", "net"], "aliases": ["port"]}
+{"id": "gl_net_protocol", "domain": "glossary", "lang": "en", "title": "zh", "key": "protocol", "body": "协议", "tags": ["glossary", "net"], "aliases": ["protocol"]}
+{"id": "gl_net_socket", "domain": "glossary", "lang": "en", "title": "zh", "key": "socket", "body": "套接字", "tags": ["glossary", "net"], "aliases": ["socket"]}
+{"id": "gl_net_proxy", "domain": "glossary", "lang": "en", "title": "zh", "key": "proxy", "body": "代理", "tags": ["glossary", "net"], "aliases": ["proxy"]}
+{"id": "gl_net_gateway", "domain": "glossary", "lang": "en", "title": "zh", "key": "gateway", "body": "网关", "tags": ["glossary", "net"], "aliases": ["gateway"]}
+{"id": "gl_net_firewall", "domain": "glossary", "lang": "en", "title": "zh", "key": "firewall", "body": "防火墙", "tags": ["glossary", "net"], "aliases": ["firewall"]}
+{"id": "gl_net_certificate", "domain": "glossary", "lang": "en", "title": "zh", "key": "certificate", "body": "证书", "tags": ["glossary", "net"], "aliases": ["certificate"]}
+{"id": "gl_net_encryption", "domain": "glossary", "lang": "en", "title": "zh", "key": "encryption", "body": "加密", "tags": ["glossary", "net"], "aliases": ["encryption"]}
+{"id": "gl_net_decryption", "domain": "glossary", "lang": "en", "title": "zh", "key": "decryption", "body": "解密", "tags": ["glossary", "net"], "aliases": ["decryption"]}
+{"id": "gl_net_hash", "domain": "glossary", "lang": "en", "title": "zh", "key": "hash", "body": "哈希", "tags": ["glossary", "net"], "aliases": ["hash"]}
+{"id": "gl_net_checksum", "domain": "glossary", "lang": "en", "title": "zh", "key": "checksum", "body": "校验和", "tags": ["glossary", "net"], "aliases": ["checksum"]}
+{"id": "gl_net_compression", "domain": "glossary", "lang": "en", "title": "zh", "key": "compression", "body": "压缩", "tags": ["glossary", "net"], "aliases": ["compression"]}
+{"id": "gl_net_archive", "domain": "glossary", "lang": "en", "title": "zh", "key": "archive", "body": "归档包", "tags": ["glossary", "net"], "aliases": ["archive"]}
+{"id": "gl_net_extract", "domain": "glossary", "lang": "en", "title": "zh", "key": "extract", "body": "解压", "tags": ["glossary", "net"], "aliases": ["extract"]}
+{"id": "gl_net_permission_denied", "domain": "glossary", "lang": "en", "title": "zh", "key": "permission denied", "body": "权限被拒绝", "tags": ["glossary", "net"], "aliases": ["permission denied"]}
+{"id": "gl_net_not_found", "domain": "glossary", "lang": "en", "title": "zh", "key": "not found", "body": "未找到", "tags": ["glossary", "net"], "aliases": ["not found"]}
+{"id": "gl_net_unauthorized", "domain": "glossary", "lang": "en", "title": "zh", "key": "unauthorized", "body": "未授权", "tags": ["glossary", "net"], "aliases": ["unauthorized"]}
+{"id": "gl_net_forbidden", "domain": "glossary", "lang": "en", "title": "zh", "key": "forbidden", "body": "禁止访问", "tags": ["glossary", "net"], "aliases": ["forbidden"]}
+{"id": "gl_net_server_error", "domain": "glossary", "lang": "en", "title": "zh", "key": "server error", "body": "服务器错误", "tags": ["glossary", "net"], "aliases": ["server error"]}
+{"id": "gl_net_bad_request", "domain": "glossary", "lang": "en", "title": "zh", "key": "bad request", "body": "请求无效", "tags": ["glossary", "net"], "aliases": ["bad request"]}
+{"id": "gl_net_too_many_requests", "domain": "glossary", "lang": "en", "title": "zh", "key": "too many requests", "body": "请求过多", "tags": ["glossary", "net"], "aliases": ["too many requests"]}
+{"id": "gl_net_payload", "domain": "glossary", "lang": "en", "title": "zh", "key": "payload", "body": "载荷", "tags": ["glossary", "net"], "aliases": ["payload"]}
+{"id": "gl_net_query", "domain": "glossary", "lang": "en", "title": "zh", "key": "query", "body": "查询", "tags": ["glossary", "net"], "aliases": ["query"]}
+{"id": "gl_net_parameter", "domain": "glossary", "lang": "en", "title": "zh", "key": "parameter", "body": "参数", "tags": ["glossary", "net"], "aliases": ["parameter"]}
+{"id": "gl_net_argument", "domain": "glossary", "lang": "en", "title": "zh", "key": "argument", "body": "参数", "tags": ["glossary", "net"], "aliases": ["argument"]}
+{"id": "gl_net_option", "domain": "glossary", "lang": "en", "title": "zh", "key": "option", "body": "选项", "tags": ["glossary", "net"], "aliases": ["option"]}
+{"id": "gl_net_flag", "domain": "glossary", "lang": "en", "title": "zh", "key": "flag", "body": "开关参数", "tags": ["glossary", "net"], "aliases": ["flag"]}
+{"id": "gl_net_environment_variable", "domain": "glossary", "lang": "en", "title": "zh", "key": "environment variable", "body": "环境变量", "tags": ["glossary", "net"], "aliases": ["environment variable"]}
+{"id": "gl_net_exit_code", "domain": "glossary", "lang": "en", "title": "zh", "key": "exit code", "body": "退出码", "tags": ["glossary", "net"], "aliases": ["exit code"]}
+{"id": "gl_net_standard_output", "domain": "glossary", "lang": "en", "title": "zh", "key": "standard output", "body": "标准输出", "tags": ["glossary", "net"], "aliases": ["standard output"]}
+{"id": "gl_net_standard_error", "domain": "glossary", "lang": "en", "title": "zh", "key": "standard error", "body": "标准错误", "tags": ["glossary", "net"], "aliases": ["standard error"]}
+{"id": "gl_net_pipe", "domain": "glossary", "lang": "en", "title": "zh", "key": "pipe", "body": "管道", "tags": ["glossary", "net"], "aliases": ["pipe"]}
+{"id": "gl_net_redirect", "domain": "glossary", "lang": "en", "title": "zh", "key": "redirect", "body": "重定向", "tags": ["glossary", "net"], "aliases": ["redirect"]}
+{"id": "gl_net_wildcard", "domain": "glossary", "lang": "en", "title": "zh", "key": "wildcard", "body": "通配符", "tags": ["glossary", "net"], "aliases": ["wildcard"]}
+{"id": "gl_net_regular_expression", "domain": "glossary", "lang": "en", "title": "zh", "key": "regular expression", "body": "正则表达式", "tags": ["glossary", "net"], "aliases": ["regular expression"]}
+{"id": "gl_net_pattern", "domain": "glossary", "lang": "en", "title": "zh", "key": "pattern", "body": "模式", "tags": ["glossary", "net"], "aliases": ["pattern"]}
+{"id": "gl_net_match", "domain": "glossary", "lang": "en", "title": "zh", "key": "match", "body": "匹配", "tags": ["glossary", "net"], "aliases": ["match"]}
+{"id": "gl_net_replace_all", "domain": "glossary", "lang": "en", "title": "zh", "key": "replace all", "body": "全部替换", "tags": ["glossary", "net"], "aliases": ["replace all"]}
+{"id": "gl_net_case_sensitive", "domain": "glossary", "lang": "en", "title": "zh", "key": "case sensitive", "body": "区分大小写", "tags": ["glossary", "net"], "aliases": ["case sensitive"]}
+{"id": "gl_net_recursive", "domain": "glossary", "lang": "en", "title": "zh", "key": "recursive", "body": "递归", "tags": ["glossary", "net"], "aliases": ["recursive"]}
+{"id": "gl_net_verbose", "domain": "glossary", "lang": "en", "title": "zh", "key": "verbose", "body": "详细输出", "tags": ["glossary", "net"], "aliases": ["verbose"]}
+{"id": "gl_net_quiet", "domain": "glossary", "lang": "en", "title": "zh", "key": "quiet", "body": "静默输出", "tags": ["glossary", "net"], "aliases": ["quiet"]}
+{"id": "gl_net_dry_run", "domain": "glossary", "lang": "en", "title": "zh", "key": "dry run", "body": "试运行", "tags": ["glossary", "net"], "aliases": ["dry run"]}
+{"id": "gl_net_force", "domain": "glossary", "lang": "en", "title": "zh", "key": "force", "body": "强制", "tags": ["glossary", "net"], "aliases": ["force"]}
+{"id": "gl_net_interactive", "domain": "glossary", "lang": "en", "title": "zh", "key": "interactive", "body": "交互式", "tags": ["glossary", "net"], "aliases": ["interactive"]}
+{"id": "gl_net_prompt", "domain": "glossary", "lang": "en", "title": "zh", "key": "prompt", "body": "提示符", "tags": ["glossary", "net"], "aliases": ["prompt"]}
+{"id": "gl_net_command_line", "domain": "glossary", "lang": "en", "title": "zh", "key": "command line", "body": "命令行", "tags": ["glossary", "net"], "aliases": ["command line"]}
+{"id": "gl_net_terminal", "domain": "glossary", "lang": "en", "title": "zh", "key": "terminal", "body": "终端", "tags": ["glossary", "net"], "aliases": ["terminal"]}
+{"id": "gl_net_shell", "domain": "glossary", "lang": "en", "title": "zh", "key": "shell", "body": "命令行解释器", "tags": ["glossary", "net"], "aliases": ["shell"]}
+{"id": "gl_net_script", "domain": "glossary", "lang": "en", "title": "zh", "key": "script", "body": "脚本", "tags": ["glossary", "net"], "aliases": ["script"]}
+{"id": "gl_net_batch", "domain": "glossary", "lang": "en", "title": "zh", "key": "batch", "body": "批处理", "tags": ["glossary", "net"], "aliases": ["batch"]}
+{"id": "gl_net_cron_job", "domain": "glossary", "lang": "en", "title": "zh", "key": "cron job", "body": "定时任务", "tags": ["glossary", "net"], "aliases": ["cron job"]}
+{"id": "gl_net_daemonized", "domain": "glossary", "lang": "en", "title": "zh", "key": "daemonized", "body": "后台常驻", "tags": ["glossary", "net"], "aliases": ["daemonized"]}
+{"id": "gl_net_log_level", "domain": "glossary", "lang": "en", "title": "zh", "key": "log level", "body": "日志级别", "tags": ["glossary", "net"], "aliases": ["log level"]}
+{"id": "gl_net_encode", "domain": "glossary", "lang": "en", "title": "zh", "key": "encode", "body": "编码", "tags": ["glossary", "net"], "aliases": ["encode"]}
+{"id": "gl_net_decode", "domain": "glossary", "lang": "en", "title": "zh", "key": "decode", "body": "解码", "tags": ["glossary", "net"], "aliases": ["decode"]}
+{"id": "gl_net_base64", "domain": "glossary", "lang": "en", "title": "zh", "key": "base64", "body": "Base64 编码", "tags": ["glossary", "net"], "aliases": ["base64"]}
+{"id": "gl_net_utf-8", "domain": "glossary", "lang": "en", "title": "zh", "key": "utf-8", "body": "UTF-8 编码", "tags": ["glossary", "net"], "aliases": ["utf-8"]}
+{"id": "gl_net_newline", "domain": "glossary", "lang": "en", "title": "zh", "key": "newline", "body": "换行符", "tags": ["glossary", "net"], "aliases": ["newline"]}
+{"id": "gl_net_escape", "domain": "glossary", "lang": "en", "title": "zh", "key": "escape", "body": "转义", "tags": ["glossary", "net"], "aliases": ["escape"]}
+{"id": "gl_net_quote", "domain": "glossary", "lang": "en", "title": "zh", "key": "quote", "body": "引号", "tags": ["glossary", "net"], "aliases": ["quote"]}
+{"id": "gl_net_concatenate", "domain": "glossary", "lang": "en", "title": "zh", "key": "concatenate", "body": "拼接", "tags": ["glossary", "net"], "aliases": ["concatenate"]}
+{"id": "gl_net_truncate", "domain": "glossary", "lang": "en", "title": "zh", "key": "truncate", "body": "截断", "tags": ["glossary", "net"], "aliases": ["truncate"]}
+{"id": "gl_mc_singleplayer", "domain": "glossary", "lang": "en", "title": "zh", "key": "Singleplayer", "body": "单人游戏", "tags": ["glossary", "mc"], "aliases": ["Singleplayer"]}
+{"id": "gl_mc_multiplayer", "domain": "glossary", "lang": "en", "title": "zh", "key": "Multiplayer", "body": "多人游戏", "tags": ["glossary", "mc"], "aliases": ["Multiplayer"]}
+{"id": "gl_mc_realms", "domain": "glossary", "lang": "en", "title": "zh", "key": "Realms", "body": "领域服", "tags": ["glossary", "mc"], "aliases": ["Realms"]}
+{"id": "gl_mc_world", "domain": "glossary", "lang": "en", "title": "zh", "key": "World", "body": "世界", "tags": ["glossary", "mc"], "aliases": ["World"]}
+{"id": "gl_mc_seed", "domain": "glossary", "lang": "en", "title": "zh", "key": "Seed", "body": "种子", "tags": ["glossary", "mc"], "aliases": ["Seed"]}
+{"id": "gl_mc_spawn", "domain": "glossary", "lang": "en", "title": "zh", "key": "Spawn", "body": "出生点", "tags": ["glossary", "mc"], "aliases": ["Spawn"]}
+{"id": "gl_mc_biome", "domain": "glossary", "lang": "en", "title": "zh", "key": "Biome", "body": "生物群系", "tags": ["glossary", "mc"], "aliases": ["Biome"]}
+{"id": "gl_mc_dimension", "domain": "glossary", "lang": "en", "title": "zh", "key": "Dimension", "body": "维度", "tags": ["glossary", "mc"], "aliases": ["Dimension"]}
+{"id": "gl_mc_nether", "domain": "glossary", "lang": "en", "title": "zh", "key": "Nether", "body": "下界", "tags": ["glossary", "mc"], "aliases": ["Nether"]}
+{"id": "gl_mc_end", "domain": "glossary", "lang": "en", "title": "zh", "key": "End", "body": "末地", "tags": ["glossary", "mc"], "aliases": ["End"]}
+{"id": "gl_mc_overworld", "domain": "glossary", "lang": "en", "title": "zh", "key": "Overworld", "body": "主世界", "tags": ["glossary", "mc"], "aliases": ["Overworld"]}
+{"id": "gl_mc_chunk", "domain": "glossary", "lang": "en", "title": "zh", "key": "Chunk", "body": "区块", "tags": ["glossary", "mc"], "aliases": ["Chunk"]}
+{"id": "gl_mc_coordinates", "domain": "glossary", "lang": "en", "title": "zh", "key": "Coordinates", "body": "坐标", "tags": ["glossary", "mc"], "aliases": ["Coordinates"]}
+{"id": "gl_mc_difficulty", "domain": "glossary", "lang": "en", "title": "zh", "key": "Difficulty", "body": "难度", "tags": ["glossary", "mc"], "aliases": ["Difficulty"]}
+{"id": "gl_mc_peaceful", "domain": "glossary", "lang": "en", "title": "zh", "key": "Peaceful", "body": "和平", "tags": ["glossary", "mc"], "aliases": ["Peaceful"]}
+{"id": "gl_mc_easy", "domain": "glossary", "lang": "en", "title": "zh", "key": "Easy", "body": "简单", "tags": ["glossary", "mc"], "aliases": ["Easy"]}
+{"id": "gl_mc_normal", "domain": "glossary", "lang": "en", "title": "zh", "key": "Normal", "body": "普通", "tags": ["glossary", "mc"], "aliases": ["Normal"]}
+{"id": "gl_mc_hard", "domain": "glossary", "lang": "en", "title": "zh", "key": "Hard", "body": "困难", "tags": ["glossary", "mc"], "aliases": ["Hard"]}
+{"id": "gl_mc_hardcore", "domain": "glossary", "lang": "en", "title": "zh", "key": "Hardcore", "body": "极限模式", "tags": ["glossary", "mc"], "aliases": ["Hardcore"]}
+{"id": "gl_mc_survival", "domain": "glossary", "lang": "en", "title": "zh", "key": "Survival", "body": "生存模式", "tags": ["glossary", "mc"], "aliases": ["Survival"]}
+{"id": "gl_mc_creative", "domain": "glossary", "lang": "en", "title": "zh", "key": "Creative", "body": "创造模式", "tags": ["glossary", "mc"], "aliases": ["Creative"]}
+{"id": "gl_mc_adventure", "domain": "glossary", "lang": "en", "title": "zh", "key": "Adventure", "body": "冒险模式", "tags": ["glossary", "mc"], "aliases": ["Adventure"]}
+{"id": "gl_mc_spectator", "domain": "glossary", "lang": "en", "title": "zh", "key": "Spectator", "body": "旁观模式", "tags": ["glossary", "mc"], "aliases": ["Spectator"]}
+{"id": "gl_mc_game_mode", "domain": "glossary", "lang": "en", "title": "zh", "key": "Game mode", "body": "游戏模式", "tags": ["glossary", "mc"], "aliases": ["Game mode"]}
+{"id": "gl_mc_cheats", "domain": "glossary", "lang": "en", "title": "zh", "key": "Cheats", "body": "作弊", "tags": ["glossary", "mc"], "aliases": ["Cheats"]}
+{"id": "gl_mc_allow_cheats", "domain": "glossary", "lang": "en", "title": "zh", "key": "Allow cheats", "body": "允许作弊", "tags": ["glossary", "mc"], "aliases": ["Allow cheats"]}
+{"id": "gl_mc_bonus_chest", "domain": "glossary", "lang": "en", "title": "zh", "key": "Bonus chest", "body": "奖励箱", "tags": ["glossary", "mc"], "aliases": ["Bonus chest"]}
+{"id": "gl_mc_inventory", "domain": "glossary", "lang": "en", "title": "zh", "key": "Inventory", "body": "物品栏", "tags": ["glossary", "mc"], "aliases": ["Inventory"]}
+{"id": "gl_mc_hotbar", "domain": "glossary", "lang": "en", "title": "zh", "key": "Hotbar", "body": "快捷栏", "tags": ["glossary", "mc"], "aliases": ["Hotbar"]}
+{"id": "gl_mc_crafting", "domain": "glossary", "lang": "en", "title": "zh", "key": "Crafting", "body": "合成", "tags": ["glossary", "mc"], "aliases": ["Crafting"]}
+{"id": "gl_mc_crafting_table", "domain": "glossary", "lang": "en", "title": "zh", "key": "Crafting table", "body": "工作台", "tags": ["glossary", "mc"], "aliases": ["Crafting table"]}
+{"id": "gl_mc_furnace", "domain": "glossary", "lang": "en", "title": "zh", "key": "Furnace", "body": "熔炉", "tags": ["glossary", "mc"], "aliases": ["Furnace"]}
+{"id": "gl_mc_blast_furnace", "domain": "glossary", "lang": "en", "title": "zh", "key": "Blast furnace", "body": "高炉", "tags": ["glossary", "mc"], "aliases": ["Blast furnace"]}
+{"id": "gl_mc_smoker", "domain": "glossary", "lang": "en", "title": "zh", "key": "Smoker", "body": "烟熏炉", "tags": ["glossary", "mc"], "aliases": ["Smoker"]}
+{"id": "gl_mc_anvil", "domain": "glossary", "lang": "en", "title": "zh", "key": "Anvil", "body": "铁砧", "tags": ["glossary", "mc"], "aliases": ["Anvil"]}
+{"id": "gl_mc_enchanting_table", "domain": "glossary", "lang": "en", "title": "zh", "key": "Enchanting table", "body": "附魔台", "tags": ["glossary", "mc"], "aliases": ["Enchanting table"]}
+{"id": "gl_mc_brewing_stand", "domain": "glossary", "lang": "en", "title": "zh", "key": "Brewing stand", "body": "酿造台", "tags": ["glossary", "mc"], "aliases": ["Brewing stand"]}
+{"id": "gl_mc_chest", "domain": "glossary", "lang": "en", "title": "zh", "key": "Chest", "body": "箱子", "tags": ["glossary", "mc"], "aliases": ["Chest"]}
+{"id": "gl_mc_barrel", "domain": "glossary", "lang": "en", "title": "zh", "key": "Barrel", "body": "木桶", "tags": ["glossary", "mc"], "aliases": ["Barrel"]}
+{"id": "gl_mc_shulker_box", "domain": "glossary", "lang": "en", "title": "zh", "key": "Shulker box", "body": "潜影盒", "tags": ["glossary", "mc"], "aliases": ["Shulker box"]}
+{"id": "gl_mc_ender_chest", "domain": "glossary", "lang": "en", "title": "zh", "key": "Ender chest", "body": "末影箱", "tags": ["glossary", "mc"], "aliases": ["Ender chest"]}
+{"id": "gl_mc_hopper", "domain": "glossary", "lang": "en", "title": "zh", "key": "Hopper", "body": "漏斗", "tags": ["glossary", "mc"], "aliases": ["Hopper"]}
+{"id": "gl_mc_dispenser", "domain": "glossary", "lang": "en", "title": "zh", "key": "Dispenser", "body": "发射器", "tags": ["glossary", "mc"], "aliases": ["Dispenser"]}
+{"id": "gl_mc_dropper", "domain": "glossary", "lang": "en", "title": "zh", "key": "Dropper", "body": "投掷器", "tags": ["glossary", "mc"], "aliases": ["Dropper"]}
+{"id": "gl_mc_piston", "domain": "glossary", "lang": "en", "title": "zh", "key": "Piston", "body": "活塞", "tags": ["glossary", "mc"], "aliases": ["Piston"]}
+{"id": "gl_mc_observer", "domain": "glossary", "lang": "en", "title": "zh", "key": "Observer", "body": "侦测器", "tags": ["glossary", "mc"], "aliases": ["Observer"]}
+{"id": "gl_mc_redstone", "domain": "glossary", "lang": "en", "title": "zh", "key": "Redstone", "body": "红石", "tags": ["glossary", "mc"], "aliases": ["Redstone"]}
+{"id": "gl_mc_redstone_dust", "domain": "glossary", "lang": "en", "title": "zh", "key": "Redstone dust", "body": "红石粉", "tags": ["glossary", "mc"], "aliases": ["Redstone dust"]}
+{"id": "gl_mc_repeater", "domain": "glossary", "lang": "en", "title": "zh", "key": "Repeater", "body": "红石中继器", "tags": ["glossary", "mc"], "aliases": ["Repeater"]}
+{"id": "gl_mc_comparator", "domain": "glossary", "lang": "en", "title": "zh", "key": "Comparator", "body": "红石比较器", "tags": ["glossary", "mc"], "aliases": ["Comparator"]}
+{"id": "gl_mc_command_block", "domain": "glossary", "lang": "en", "title": "zh", "key": "Command block", "body": "命令方块", "tags": ["glossary", "mc"], "aliases": ["Command block"]}
+{"id": "gl_mc_structure_block", "domain": "glossary", "lang": "en", "title": "zh", "key": "Structure block", "body": "结构方块", "tags": ["glossary", "mc"], "aliases": ["Structure block"]}
+{"id": "gl_mc_jukebox", "domain": "glossary", "lang": "en", "title": "zh", "key": "Jukebox", "body": "唱片机", "tags": ["glossary", "mc"], "aliases": ["Jukebox"]}
+{"id": "gl_mc_note_block", "domain": "glossary", "lang": "en", "title": "zh", "key": "Note block", "body": "音符盒", "tags": ["glossary", "mc"], "aliases": ["Note block"]}
+{"id": "gl_mc_lever", "domain": "glossary", "lang": "en", "title": "zh", "key": "Lever", "body": "拉杆", "tags": ["glossary", "mc"], "aliases": ["Lever"]}
+{"id": "gl_mc_button", "domain": "glossary", "lang": "en", "title": "zh", "key": "Button", "body": "按钮", "tags": ["glossary", "mc"], "aliases": ["Button"]}
+{"id": "gl_mc_pressure_plate", "domain": "glossary", "lang": "en", "title": "zh", "key": "Pressure plate", "body": "压力板", "tags": ["glossary", "mc"], "aliases": ["Pressure plate"]}
+{"id": "gl_mc_tripwire", "domain": "glossary", "lang": "en", "title": "zh", "key": "Tripwire", "body": "绊线", "tags": ["glossary", "mc"], "aliases": ["Tripwire"]}
+{"id": "gl_mc_rail", "domain": "glossary", "lang": "en", "title": "zh", "key": "Rail", "body": "铁轨", "tags": ["glossary", "mc"], "aliases": ["Rail"]}
+{"id": "gl_mc_minecart", "domain": "glossary", "lang": "en", "title": "zh", "key": "Minecart", "body": "矿车", "tags": ["glossary", "mc"], "aliases": ["Minecart"]}
+{"id": "gl_mc_boat", "domain": "glossary", "lang": "en", "title": "zh", "key": "Boat", "body": "船", "tags": ["glossary", "mc"], "aliases": ["Boat"]}
+{"id": "gl_mc_elytra", "domain": "glossary", "lang": "en", "title": "zh", "key": "Elytra", "body": "鞘翅", "tags": ["glossary", "mc"], "aliases": ["Elytra"]}
+{"id": "gl_mc_totem_of_undying", "domain": "glossary", "lang": "en", "title": "zh", "key": "Totem of undying", "body": "不死图腾", "tags": ["glossary", "mc"], "aliases": ["Totem of undying"]}
+{"id": "gl_mc_shield", "domain": "glossary", "lang": "en", "title": "zh", "key": "Shield", "body": "盾牌", "tags": ["glossary", "mc"], "aliases": ["Shield"]}
+{"id": "gl_mc_sword", "domain": "glossary", "lang": "en", "title": "zh", "key": "Sword", "body": "剑", "tags": ["glossary", "mc"], "aliases": ["Sword"]}
+{"id": "gl_mc_pickaxe", "domain": "glossary", "lang": "en", "title": "zh", "key": "Pickaxe", "body": "镐", "tags": ["glossary", "mc"], "aliases": ["Pickaxe"]}
+{"id": "gl_mc_axe", "domain": "glossary", "lang": "en", "title": "zh", "key": "Axe", "body": "斧", "tags": ["glossary", "mc"], "aliases": ["Axe"]}
+{"id": "gl_mc_shovel", "domain": "glossary", "lang": "en", "title": "zh", "key": "Shovel", "body": "锹", "tags": ["glossary", "mc"], "aliases": ["Shovel"]}
+{"id": "gl_mc_hoe", "domain": "glossary", "lang": "en", "title": "zh", "key": "Hoe", "body": "锄", "tags": ["glossary", "mc"], "aliases": ["Hoe"]}
+{"id": "gl_mc_bow", "domain": "glossary", "lang": "en", "title": "zh", "key": "Bow", "body": "弓", "tags": ["glossary", "mc"], "aliases": ["Bow"]}
+{"id": "gl_mc_crossbow", "domain": "glossary", "lang": "en", "title": "zh", "key": "Crossbow", "body": "弩", "tags": ["glossary", "mc"], "aliases": ["Crossbow"]}
+{"id": "gl_mc_arrow", "domain": "glossary", "lang": "en", "title": "zh", "key": "Arrow", "body": "箭", "tags": ["glossary", "mc"], "aliases": ["Arrow"]}
+{"id": "gl_mc_trident", "domain": "glossary", "lang": "en", "title": "zh", "key": "Trident", "body": "三叉戟", "tags": ["glossary", "mc"], "aliases": ["Trident"]}
+{"id": "gl_mc_fishing_rod", "domain": "glossary", "lang": "en", "title": "zh", "key": "Fishing rod", "body": "钓鱼竿", "tags": ["glossary", "mc"], "aliases": ["Fishing rod"]}
+{"id": "gl_mc_armor", "domain": "glossary", "lang": "en", "title": "zh", "key": "Armor", "body": "盔甲", "tags": ["glossary", "mc"], "aliases": ["Armor"]}
+{"id": "gl_mc_helmet", "domain": "glossary", "lang": "en", "title": "zh", "key": "Helmet", "body": "头盔", "tags": ["glossary", "mc"], "aliases": ["Helmet"]}
+{"id": "gl_mc_chestplate", "domain": "glossary", "lang": "en", "title": "zh", "key": "Chestplate", "body": "胸甲", "tags": ["glossary", "mc"], "aliases": ["Chestplate"]}
+{"id": "gl_mc_leggings", "domain": "glossary", "lang": "en", "title": "zh", "key": "Leggings", "body": "护腿", "tags": ["glossary", "mc"], "aliases": ["Leggings"]}
+{"id": "gl_mc_boots", "domain": "glossary", "lang": "en", "title": "zh", "key": "Boots", "body": "靴子", "tags": ["glossary", "mc"], "aliases": ["Boots"]}
+{"id": "gl_mc_durability", "domain": "glossary", "lang": "en", "title": "zh", "key": "Durability", "body": "耐久度", "tags": ["glossary", "mc"], "aliases": ["Durability"]}
+{"id": "gl_mc_enchantment", "domain": "glossary", "lang": "en", "title": "zh", "key": "Enchantment", "body": "附魔", "tags": ["glossary", "mc"], "aliases": ["Enchantment"]}
+{"id": "gl_mc_sharpness", "domain": "glossary", "lang": "en", "title": "zh", "key": "Sharpness", "body": "锋利", "tags": ["glossary", "mc"], "aliases": ["Sharpness"]}
+{"id": "gl_mc_protection", "domain": "glossary", "lang": "en", "title": "zh", "key": "Protection", "body": "保护", "tags": ["glossary", "mc"], "aliases": ["Protection"]}
+{"id": "gl_mc_efficiency", "domain": "glossary", "lang": "en", "title": "zh", "key": "Efficiency", "body": "效率", "tags": ["glossary", "mc"], "aliases": ["Efficiency"]}
+{"id": "gl_mc_unbreaking", "domain": "glossary", "lang": "en", "title": "zh", "key": "Unbreaking", "body": "耐久", "tags": ["glossary", "mc"], "aliases": ["Unbreaking"]}
+{"id": "gl_mc_mending", "domain": "glossary", "lang": "en", "title": "zh", "key": "Mending", "body": "经验修补", "tags": ["glossary", "mc"], "aliases": ["Mending"]}
+{"id": "gl_mc_fortune", "domain": "glossary", "lang": "en", "title": "zh", "key": "Fortune", "body": "时运", "tags": ["glossary", "mc"], "aliases": ["Fortune"]}
+{"id": "gl_mc_silk_touch", "domain": "glossary", "lang": "en", "title": "zh", "key": "Silk Touch", "body": "精准采集", "tags": ["glossary", "mc"], "aliases": ["Silk Touch"]}
+{"id": "gl_mc_looting", "domain": "glossary", "lang": "en", "title": "zh", "key": "Looting", "body": "抢夺", "tags": ["glossary", "mc"], "aliases": ["Looting"]}
+{"id": "gl_mc_fire_aspect", "domain": "glossary", "lang": "en", "title": "zh", "key": "Fire Aspect", "body": "火焰附加", "tags": ["glossary", "mc"], "aliases": ["Fire Aspect"]}
+{"id": "gl_mc_knockback", "domain": "glossary", "lang": "en", "title": "zh", "key": "Knockback", "body": "击退", "tags": ["glossary", "mc"], "aliases": ["Knockback"]}
+{"id": "gl_mc_experience", "domain": "glossary", "lang": "en", "title": "zh", "key": "Experience", "body": "经验值", "tags": ["glossary", "mc"], "aliases": ["Experience"]}
+{"id": "gl_mc_level", "domain": "glossary", "lang": "en", "title": "zh", "key": "Level", "body": "等级", "tags": ["glossary", "mc"], "aliases": ["Level"]}
+{"id": "gl_mc_health", "domain": "glossary", "lang": "en", "title": "zh", "key": "Health", "body": "生命值", "tags": ["glossary", "mc"], "aliases": ["Health"]}
+{"id": "gl_mc_hunger", "domain": "glossary", "lang": "en", "title": "zh", "key": "Hunger", "body": "饥饿值", "tags": ["glossary", "mc"], "aliases": ["Hunger"]}
+{"id": "gl_mc_food", "domain": "glossary", "lang": "en", "title": "zh", "key": "Food", "body": "食物", "tags": ["glossary", "mc"], "aliases": ["Food"]}
+{"id": "gl_mc_bread", "domain": "glossary", "lang": "en", "title": "zh", "key": "Bread", "body": "面包", "tags": ["glossary", "mc"], "aliases": ["Bread"]}
+{"id": "gl_mc_apple", "domain": "glossary", "lang": "en", "title": "zh", "key": "Apple", "body": "苹果", "tags": ["glossary", "mc"], "aliases": ["Apple"]}
+{"id": "gl_mc_golden_apple", "domain": "glossary", "lang": "en", "title": "zh", "key": "Golden apple", "body": "金苹果", "tags": ["glossary", "mc"], "aliases": ["Golden apple"]}
+{"id": "gl_mc_steak", "domain": "glossary", "lang": "en", "title": "zh", "key": "Steak", "body": "牛排", "tags": ["glossary", "mc"], "aliases": ["Steak"]}
+{"id": "gl_mc_cooked_porkchop", "domain": "glossary", "lang": "en", "title": "zh", "key": "Cooked porkchop", "body": "熟猪排", "tags": ["glossary", "mc"], "aliases": ["Cooked porkchop"]}
+{"id": "gl_mc_potion", "domain": "glossary", "lang": "en", "title": "zh", "key": "Potion", "body": "药水", "tags": ["glossary", "mc"], "aliases": ["Potion"]}
+{"id": "gl_mc_effect", "domain": "glossary", "lang": "en", "title": "zh", "key": "Effect", "body": "效果", "tags": ["glossary", "mc"], "aliases": ["Effect"]}
+{"id": "gl_mc_splash_potion", "domain": "glossary", "lang": "en", "title": "zh", "key": "Splash potion", "body": "喷溅药水", "tags": ["glossary", "mc"], "aliases": ["Splash potion"]}
+{"id": "gl_mc_lingering_potion", "domain": "glossary", "lang": "en", "title": "zh", "key": "Lingering potion", "body": "滞留药水", "tags": ["glossary", "mc"], "aliases": ["Lingering potion"]}
+{"id": "gl_mc_beacon", "domain": "glossary", "lang": "en", "title": "zh", "key": "Beacon", "body": "信标", "tags": ["glossary", "mc"], "aliases": ["Beacon"]}
+{"id": "gl_mc_villager", "domain": "glossary", "lang": "en", "title": "zh", "key": "Villager", "body": "村民", "tags": ["glossary", "mc"], "aliases": ["Villager"]}
+{"id": "gl_mc_trading", "domain": "glossary", "lang": "en", "title": "zh", "key": "Trading", "body": "交易", "tags": ["glossary", "mc"], "aliases": ["Trading"]}
+{"id": "gl_mc_iron_golem", "domain": "glossary", "lang": "en", "title": "zh", "key": "Iron Golem", "body": "铁傀儡", "tags": ["glossary", "mc"], "aliases": ["Iron Golem"]}
+{"id": "gl_mc_zombie", "domain": "glossary", "lang": "en", "title": "zh", "key": "Zombie", "body": "僵尸", "tags": ["glossary", "mc"], "aliases": ["Zombie"]}
+{"id": "gl_mc_skeleton", "domain": "glossary", "lang": "en", "title": "zh", "key": "Skeleton", "body": "骷髅", "tags": ["glossary", "mc"], "aliases": ["Skeleton"]}
+{"id": "gl_mc_creeper", "domain": "glossary", "lang": "en", "title": "zh", "key": "Creeper", "body": "苦力怕", "tags": ["glossary", "mc"], "aliases": ["Creeper"]}
+{"id": "gl_mc_enderman", "domain": "glossary", "lang": "en", "title": "zh", "key": "Enderman", "body": "末影人", "tags": ["glossary", "mc"], "aliases": ["Enderman"]}
+{"id": "gl_mc_spider", "domain": "glossary", "lang": "en", "title": "zh", "key": "Spider", "body": "蜘蛛", "tags": ["glossary", "mc"], "aliases": ["Spider"]}
+{"id": "gl_mc_witch", "domain": "glossary", "lang": "en", "title": "zh", "key": "Witch", "body": "女巫", "tags": ["glossary", "mc"], "aliases": ["Witch"]}
+{"id": "gl_mc_wither", "domain": "glossary", "lang": "en", "title": "zh", "key": "Wither", "body": "凋灵", "tags": ["glossary", "mc"], "aliases": ["Wither"]}
+{"id": "gl_mc_ender_dragon", "domain": "glossary", "lang": "en", "title": "zh", "key": "Ender Dragon", "body": "末影龙", "tags": ["glossary", "mc"], "aliases": ["Ender Dragon"]}
+{"id": "gl_mc_slime", "domain": "glossary", "lang": "en", "title": "zh", "key": "Slime", "body": "史莱姆", "tags": ["glossary", "mc"], "aliases": ["Slime"]}
+{"id": "gl_mc_bee", "domain": "glossary", "lang": "en", "title": "zh", "key": "Bee", "body": "蜜蜂", "tags": ["glossary", "mc"], "aliases": ["Bee"]}
+{"id": "gl_mc_axolotl", "domain": "glossary", "lang": "en", "title": "zh", "key": "Axolotl", "body": "美西螈", "tags": ["glossary", "mc"], "aliases": ["Axolotl"]}
+{"id": "gl_mc_piglin", "domain": "glossary", "lang": "en", "title": "zh", "key": "Piglin", "body": "猪灵", "tags": ["glossary", "mc"], "aliases": ["Piglin"]}
+{"id": "gl_mc_warden", "domain": "glossary", "lang": "en", "title": "zh", "key": "Warden", "body": "监守者", "tags": ["glossary", "mc"], "aliases": ["Warden"]}
+{"id": "gl_mc_advancement", "domain": "glossary", "lang": "en", "title": "zh", "key": "Advancement", "body": "进度", "tags": ["glossary", "mc"], "aliases": ["Advancement"]}
+{"id": "gl_mc_recipe", "domain": "glossary", "lang": "en", "title": "zh", "key": "Recipe", "body": "配方", "tags": ["glossary", "mc"], "aliases": ["Recipe"]}
+{"id": "gl_mc_tag", "domain": "glossary", "lang": "en", "title": "zh", "key": "Tag", "body": "标签", "tags": ["glossary", "mc"], "aliases": ["Tag"]}
+{"id": "gl_mc_loot_table", "domain": "glossary", "lang": "en", "title": "zh", "key": "Loot table", "body": "战利品表", "tags": ["glossary", "mc"], "aliases": ["Loot table"]}
+{"id": "gl_mc_data_pack", "domain": "glossary", "lang": "en", "title": "zh", "key": "Data pack", "body": "数据包", "tags": ["glossary", "mc"], "aliases": ["Data pack"]}
+{"id": "gl_mc_resource_pack", "domain": "glossary", "lang": "en", "title": "zh", "key": "Resource pack", "body": "资源包", "tags": ["glossary", "mc"], "aliases": ["Resource pack"]}
+{"id": "gl_mc_texture_pack", "domain": "glossary", "lang": "en", "title": "zh", "key": "Texture pack", "body": "材质包", "tags": ["glossary", "mc"], "aliases": ["Texture pack"]}
+{"id": "gl_mc_shader_pack", "domain": "glossary", "lang": "en", "title": "zh", "key": "Shader pack", "body": "光影包", "tags": ["glossary", "mc"], "aliases": ["Shader pack"]}
+{"id": "gl_mc_add-on", "domain": "glossary", "lang": "en", "title": "zh", "key": "Add-on", "body": "附加包", "tags": ["glossary", "mc"], "aliases": ["Add-on"]}
+{"id": "gl_mc_marketplace", "domain": "glossary", "lang": "en", "title": "zh", "key": "Marketplace", "body": "市场", "tags": ["glossary", "mc"], "aliases": ["Marketplace"]}
+{"id": "gl_mc_skin", "domain": "glossary", "lang": "en", "title": "zh", "key": "Skin", "body": "皮肤", "tags": ["glossary", "mc"], "aliases": ["Skin"]}
+{"id": "gl_mc_cape", "domain": "glossary", "lang": "en", "title": "zh", "key": "Cape", "body": "披风", "tags": ["glossary", "mc"], "aliases": ["Cape"]}
+{"id": "gl_mc_screenshot", "domain": "glossary", "lang": "en", "title": "zh", "key": "Screenshot", "body": "截图", "tags": ["glossary", "mc"], "aliases": ["Screenshot"]}
+{"id": "gl_mc_options", "domain": "glossary", "lang": "en", "title": "zh", "key": "Options", "body": "选项", "tags": ["glossary", "mc"], "aliases": ["Options"]}
+{"id": "gl_mc_controls", "domain": "glossary", "lang": "en", "title": "zh", "key": "Controls", "body": "控制", "tags": ["glossary", "mc"], "aliases": ["Controls"]}
+{"id": "gl_mc_key_bindings", "domain": "glossary", "lang": "en", "title": "zh", "key": "Key bindings", "body": "按键绑定", "tags": ["glossary", "mc"], "aliases": ["Key bindings"]}
+{"id": "gl_mc_mouse_sensitivity", "domain": "glossary", "lang": "en", "title": "zh", "key": "Mouse sensitivity", "body": "鼠标灵敏度", "tags": ["glossary", "mc"], "aliases": ["Mouse sensitivity"]}
+{"id": "gl_mc_render_distance", "domain": "glossary", "lang": "en", "title": "zh", "key": "Render distance", "body": "渲染距离", "tags": ["glossary", "mc"], "aliases": ["Render distance"]}
+{"id": "gl_mc_fov", "domain": "glossary", "lang": "en", "title": "zh", "key": "FOV", "body": "视野", "tags": ["glossary", "mc"], "aliases": ["FOV"]}
+{"id": "gl_mc_gamma", "domain": "glossary", "lang": "en", "title": "zh", "key": "Gamma", "body": "亮度", "tags": ["glossary", "mc"], "aliases": ["Gamma"]}
+{"id": "gl_mc_graphics", "domain": "glossary", "lang": "en", "title": "zh", "key": "Graphics", "body": "图形", "tags": ["glossary", "mc"], "aliases": ["Graphics"]}
+{"id": "gl_mc_fancy", "domain": "glossary", "lang": "en", "title": "zh", "key": "Fancy", "body": "精细", "tags": ["glossary", "mc"], "aliases": ["Fancy"]}
+{"id": "gl_mc_fast", "domain": "glossary", "lang": "en", "title": "zh", "key": "Fast", "body": "流畅", "tags": ["glossary", "mc"], "aliases": ["Fast"]}
+{"id": "gl_mc_vsync", "domain": "glossary", "lang": "en", "title": "zh", "key": "VSync", "body": "垂直同步", "tags": ["glossary", "mc"], "aliases": ["VSync"]}
+{"id": "gl_mc_fullscreen", "domain": "glossary", "lang": "en", "title": "zh", "key": "Fullscreen", "body": "全屏", "tags": ["glossary", "mc"], "aliases": ["Fullscreen"]}
+{"id": "gl_mc_chunk_builder", "domain": "glossary", "lang": "en", "title": "zh", "key": "Chunk builder", "body": "区块构建器", "tags": ["glossary", "mc"], "aliases": ["Chunk builder"]}
+{"id": "gl_mc_simulation_distance", "domain": "glossary", "lang": "en", "title": "zh", "key": "Simulation distance", "body": "模拟距离", "tags": ["glossary", "mc"], "aliases": ["Simulation distance"]}
+{"id": "gl_mc_max_framerate", "domain": "glossary", "lang": "en", "title": "zh", "key": "Max framerate", "body": "最大帧率", "tags": ["glossary", "mc"], "aliases": ["Max framerate"]}
+{"id": "gl_mc_smooth_lighting", "domain": "glossary", "lang": "en", "title": "zh", "key": "Smooth lighting", "body": "平滑光照", "tags": ["glossary", "mc"], "aliases": ["Smooth lighting"]}
+{"id": "gl_mc_clouds", "domain": "glossary", "lang": "en", "title": "zh", "key": "Clouds", "body": "云", "tags": ["glossary", "mc"], "aliases": ["Clouds"]}
+{"id": "gl_mc_particles", "domain": "glossary", "lang": "en", "title": "zh", "key": "Particles", "body": "粒子", "tags": ["glossary", "mc"], "aliases": ["Particles"]}
+{"id": "gl_mc_sound", "domain": "glossary", "lang": "en", "title": "zh", "key": "Sound", "body": "声音", "tags": ["glossary", "mc"], "aliases": ["Sound"]}
+{"id": "gl_mc_music", "domain": "glossary", "lang": "en", "title": "zh", "key": "Music", "body": "音乐", "tags": ["glossary", "mc"], "aliases": ["Music"]}
+{"id": "gl_mc_subtitles", "domain": "glossary", "lang": "en", "title": "zh", "key": "Subtitles", "body": "字幕", "tags": ["glossary", "mc"], "aliases": ["Subtitles"]}
+{"id": "gl_mc_gui_scale", "domain": "glossary", "lang": "en", "title": "zh", "key": "GUI scale", "body": "界面缩放", "tags": ["glossary", "mc"], "aliases": ["GUI scale"]}
+{"id": "gl_mc_language", "domain": "glossary", "lang": "en", "title": "zh", "key": "Language", "body": "语言", "tags": ["glossary", "mc"], "aliases": ["Language"]}
+{"id": "gl_mc_chat", "domain": "glossary", "lang": "en", "title": "zh", "key": "Chat", "body": "聊天", "tags": ["glossary", "mc"], "aliases": ["Chat"]}
+{"id": "gl_mc_command", "domain": "glossary", "lang": "en", "title": "zh", "key": "Command", "body": "命令", "tags": ["glossary", "mc"], "aliases": ["Command"]}
+{"id": "gl_mc_execute", "domain": "glossary", "lang": "en", "title": "zh", "key": "Execute", "body": "执行", "tags": ["glossary", "mc"], "aliases": ["Execute"]}
+{"id": "gl_mc_teleport", "domain": "glossary", "lang": "en", "title": "zh", "key": "Teleport", "body": "传送", "tags": ["glossary", "mc"], "aliases": ["Teleport"]}
+{"id": "gl_mc_gamemode", "domain": "glossary", "lang": "en", "title": "zh", "key": "Gamemode", "body": "游戏模式", "tags": ["glossary", "mc"], "aliases": ["Gamemode"]}
+{"id": "gl_mc_give", "domain": "glossary", "lang": "en", "title": "zh", "key": "Give", "body": "给予", "tags": ["glossary", "mc"], "aliases": ["Give"]}
+{"id": "gl_mc_summon", "domain": "glossary", "lang": "en", "title": "zh", "key": "Summon", "body": "生成实体", "tags": ["glossary", "mc"], "aliases": ["Summon"]}
+{"id": "gl_mc_fill", "domain": "glossary", "lang": "en", "title": "zh", "key": "Fill", "body": "填充", "tags": ["glossary", "mc"], "aliases": ["Fill"]}
+{"id": "gl_mc_setblock", "domain": "glossary", "lang": "en", "title": "zh", "key": "Setblock", "body": "设置方块", "tags": ["glossary", "mc"], "aliases": ["Setblock"]}
+{"id": "gl_mc_clone", "domain": "glossary", "lang": "en", "title": "zh", "key": "Clone", "body": "克隆", "tags": ["glossary", "mc"], "aliases": ["Clone"]}
+{"id": "gl_mc_testfor", "domain": "glossary", "lang": "en", "title": "zh", "key": "Testfor", "body": "检测", "tags": ["glossary", "mc"], "aliases": ["Testfor"]}
+{"id": "gl_mc_scoreboard", "domain": "glossary", "lang": "en", "title": "zh", "key": "Scoreboard", "body": "计分板", "tags": ["glossary", "mc"], "aliases": ["Scoreboard"]}
+{"id": "gl_mc_title", "domain": "glossary", "lang": "en", "title": "zh", "key": "Title", "body": "标题", "tags": ["glossary", "mc"], "aliases": ["Title"]}
+{"id": "gl_mc_tellraw", "domain": "glossary", "lang": "en", "title": "zh", "key": "Tellraw", "body": "原始文本消息", "tags": ["glossary", "mc"], "aliases": ["Tellraw"]}
+{"id": "gl_mc_permission_level", "domain": "glossary", "lang": "en", "title": "zh", "key": "Permission level", "body": "权限等级", "tags": ["glossary", "mc"], "aliases": ["Permission level"]}
+{"id": "gl_mc_selector", "domain": "glossary", "lang": "en", "title": "zh", "key": "Selector", "body": "选择器", "tags": ["glossary", "mc"], "aliases": ["Selector"]}
+{"id": "gl_mc_target", "domain": "glossary", "lang": "en", "title": "zh", "key": "Target", "body": "目标", "tags": ["glossary", "mc"], "aliases": ["Target"]}
+{"id": "gl_mc_coordinates_relative", "domain": "glossary", "lang": "en", "title": "zh", "key": "Coordinates relative", "body": "相对坐标", "tags": ["glossary", "mc"], "aliases": ["Coordinates relative"]}
+{"id": "gl_mc_bedrock_edition", "domain": "glossary", "lang": "en", "title": "zh", "key": "Bedrock Edition", "body": "基岩版", "tags": ["glossary", "mc"], "aliases": ["Bedrock Edition"]}
+{"id": "gl_mc_java_edition", "domain": "glossary", "lang": "en", "title": "zh", "key": "Java Edition", "body": "Java 版", "tags": ["glossary", "mc"], "aliases": ["Java Edition"]}
+{"id": "gl_mc_snapshot", "domain": "glossary", "lang": "en", "title": "zh", "key": "Snapshot", "body": "快照版", "tags": ["glossary", "mc"], "aliases": ["Snapshot"]}
+{"id": "gl_mc_release", "domain": "glossary", "lang": "en", "title": "zh", "key": "Release", "body": "正式版", "tags": ["glossary", "mc"], "aliases": ["Release"]}
+{"id": "gl_mc_beta_version", "domain": "glossary", "lang": "en", "title": "zh", "key": "Beta version", "body": "测试版", "tags": ["glossary", "mc"], "aliases": ["Beta version"]}

@@ -1,0 +1,43 @@
+{"id": "gl3_0", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s was blown up by %2$s", "body": "%1$s 被 %2$s 炸死", "tags": ["glossary", "template"], "aliases": ["%1$s was blown up by %2$s"]}
+{"id": "gl3_1", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s was shot by %2$s", "body": "%1$s 被 %2$s 射杀", "tags": ["glossary", "template"], "aliases": ["%1$s was shot by %2$s"]}
+{"id": "gl3_2", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s was slain by %2$s", "body": "%1$s 被 %2$s 杀死", "tags": ["glossary", "template"], "aliases": ["%1$s was slain by %2$s"]}
+{"id": "gl3_3", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s was killed by %2$s", "body": "%1$s 被 %2$s 杀死", "tags": ["glossary", "template"], "aliases": ["%1$s was killed by %2$s"]}
+{"id": "gl3_4", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s was killed by magic", "body": "%1$s 被魔法杀死", "tags": ["glossary", "template"], "aliases": ["%1$s was killed by magic"]}
+{"id": "gl3_5", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s was killed using magic", "body": "%1$s 因魔法而死", "tags": ["glossary", "template"], "aliases": ["%1$s was killed using magic"]}
+{"id": "gl3_6", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s fell from a high place", "body": "%1$s 从高处摔下", "tags": ["glossary", "template"], "aliases": ["%1$s fell from a high place"]}
+{"id": "gl3_7", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s fell out of the world", "body": "%1$s 掉出了世界", "tags": ["glossary", "template"], "aliases": ["%1$s fell out of the world"]}
+{"id": "gl3_8", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s fell into lava", "body": "%1$s 掉进了熔岩", "tags": ["glossary", "template"], "aliases": ["%1$s fell into lava"]}
+{"id": "gl3_9", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s drowned", "body": "%1$s 淹死了", "tags": ["glossary", "template"], "aliases": ["%1$s drowned"]}
+{"id": "gl3_10", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s burned to death", "body": "%1$s 被烧死", "tags": ["glossary", "template"], "aliases": ["%1$s burned to death"]}
+{"id": "gl3_11", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s died", "body": "%1$s 死了", "tags": ["glossary", "template"], "aliases": ["%1$s died"]}
+{"id": "gl3_12", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s hit the ground too hard", "body": "%1$s 落地过猛", "tags": ["glossary", "template"], "aliases": ["%1$s hit the ground too hard"]}
+{"id": "gl3_13", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s starved to death", "body": "%1$s 饿死了", "tags": ["glossary", "template"], "aliases": ["%1$s starved to death"]}
+{"id": "gl3_14", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s suffocated in a wall", "body": "%1$s 在墙里窒息而死", "tags": ["glossary", "template"], "aliases": ["%1$s suffocated in a wall"]}
+{"id": "gl3_15", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s tried to swim in lava", "body": "%1$s 试图在熔岩里游泳", "tags": ["glossary", "template"], "aliases": ["%1$s tried to swim in lava"]}
+{"id": "gl3_16", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s was struck by lightning", "body": "%1$s 被闪电击中", "tags": ["glossary", "template"], "aliases": ["%1$s was struck by lightning"]}
+{"id": "gl3_17", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s withered away", "body": "%1$s 凋零了", "tags": ["glossary", "template"], "aliases": ["%1$s withered away"]}
+{"id": "gl3_18", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s was pricked to death", "body": "%1$s 被扎死", "tags": ["glossary", "template"], "aliases": ["%1$s was pricked to death"]}
+{"id": "gl3_19", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s was impaled by %2$s", "body": "%1$s 被 %2$s 刺穿", "tags": ["glossary", "template"], "aliases": ["%1$s was impaled by %2$s"]}
+{"id": "gl3_20", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s was fireballed by %2$s", "body": "%1$s 被 %2$s 的火球击中", "tags": ["glossary", "template"], "aliases": ["%1$s was fireballed by %2$s"]}
+{"id": "gl3_21", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s was blown up", "body": "%1$s 被炸死", "tags": ["glossary", "template"], "aliases": ["%1$s was blown up"]}
+{"id": "gl3_22", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s has earned the advancement %2$s", "body": "%1$s 获得了进度 %2$s", "tags": ["glossary", "template"], "aliases": ["%1$s has earned the advancement %2$s"]}
+{"id": "gl3_23", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s has made the advancement %2$s", "body": "%1$s 达成了进度 %2$s", "tags": ["glossary", "template"], "aliases": ["%1$s has made the advancement %2$s"]}
+{"id": "gl3_24", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s has completed the challenge %2$s", "body": "%1$s 完成了挑战 %2$s", "tags": ["glossary", "template"], "aliases": ["%1$s has completed the challenge %2$s"]}
+{"id": "gl3_25", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s has reached the goal %2$s", "body": "%1$s 达成了目标 %2$s", "tags": ["glossary", "template"], "aliases": ["%1$s has reached the goal %2$s"]}
+{"id": "gl3_26", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s joined the game", "body": "%1$s 加入了游戏", "tags": ["glossary", "template"], "aliases": ["%1$s joined the game"]}
+{"id": "gl3_27", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s left the game", "body": "%1$s 离开了游戏", "tags": ["glossary", "template"], "aliases": ["%1$s left the game"]}
+{"id": "gl3_28", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s whisper to you: %2$s", "body": "%1$s 悄悄对你说：%2$s", "tags": ["glossary", "template"], "aliases": ["%1$s whisper to you: %2$s"]}
+{"id": "gl3_29", "domain": "glossary", "lang": "en", "title": "zh", "key": "%1$s was slain", "body": "%1$s 被杀死", "tags": ["glossary", "template"], "aliases": ["%1$s was slain"]}
+{"id": "gl3_30", "domain": "glossary", "lang": "en", "title": "zh", "key": "%s joined the game", "body": "%s 加入了游戏", "tags": ["glossary", "template"], "aliases": ["%s joined the game"]}
+{"id": "gl3_31", "domain": "glossary", "lang": "en", "title": "zh", "key": "%s left the game", "body": "%s 离开了游戏", "tags": ["glossary", "template"], "aliases": ["%s left the game"]}
+{"id": "gl3_32", "domain": "glossary", "lang": "en", "title": "zh", "key": "Render distance: %s", "body": "渲染距离：%s", "tags": ["glossary", "template"], "aliases": ["Render distance: %s"]}
+{"id": "gl3_33", "domain": "glossary", "lang": "en", "title": "zh", "key": "Simulation distance: %s", "body": "模拟距离：%s", "tags": ["glossary", "template"], "aliases": ["Simulation distance: %s"]}
+{"id": "gl3_34", "domain": "glossary", "lang": "en", "title": "zh", "key": "Max framerate: %s", "body": "最大帧率：%s", "tags": ["glossary", "template"], "aliases": ["Max framerate: %s"]}
+{"id": "gl3_35", "domain": "glossary", "lang": "en", "title": "zh", "key": "GUI scale: %s", "body": "界面缩放：%s", "tags": ["glossary", "template"], "aliases": ["GUI scale: %s"]}
+{"id": "gl3_36", "domain": "glossary", "lang": "en", "title": "zh", "key": "FOV: %s", "body": "视野：%s", "tags": ["glossary", "template"], "aliases": ["FOV: %s"]}
+{"id": "gl3_37", "domain": "glossary", "lang": "en", "title": "zh", "key": "Volume: %s", "body": "音量：%s", "tags": ["glossary", "template"], "aliases": ["Volume: %s"]}
+{"id": "gl3_38", "domain": "glossary", "lang": "en", "title": "zh", "key": "Language: %s", "body": "语言：%s", "tags": ["glossary", "template"], "aliases": ["Language: %s"]}
+{"id": "gl3_39", "domain": "glossary", "lang": "en", "title": "zh", "key": "Version: %s", "body": "版本：%s", "tags": ["glossary", "template"], "aliases": ["Version: %s"]}
+{"id": "gl3_40", "domain": "glossary", "lang": "en", "title": "zh", "key": "Progress: %s", "body": "进度：%s", "tags": ["glossary", "template"], "aliases": ["Progress: %s"]}
+{"id": "gl3_41", "domain": "glossary", "lang": "en", "title": "zh", "key": "%s%% complete", "body": "已完成 %s%%", "tags": ["glossary", "template"], "aliases": ["%s%% complete"]}
+{"id": "gl3_42", "domain": "glossary", "lang": "en", "title": "zh", "key": "%s of %s", "body": "%s（共 %s）", "tags": ["glossary", "template"], "aliases": ["%s of %s"]}

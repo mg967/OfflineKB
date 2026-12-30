@@ -1,0 +1,3 @@
+#!/data/data/com.termux/files/usr/bin/bash
+# Termux 便捷入口：把本文件放到 $PREFIX/bin/kb 并 chmod +x
+exec python3 "$(dirname "$(readlink -f "$0")")/../kb.py" "$@"

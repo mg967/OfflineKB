@@ -1,0 +1,600 @@
+{"id": "phrase_zh_hello", "domain": "phrase", "lang": "en", "title": "zh", "key": "Hello", "body": "你好", "tags": ["phrase", "zh"], "aliases": ["Hello"]}
+{"id": "phrase_zh_good_morning", "domain": "phrase", "lang": "en", "title": "zh", "key": "Good morning", "body": "早上好", "tags": ["phrase", "zh"], "aliases": ["Good morning"]}
+{"id": "phrase_zh_good_night", "domain": "phrase", "lang": "en", "title": "zh", "key": "Good night", "body": "晚安", "tags": ["phrase", "zh"], "aliases": ["Good night"]}
+{"id": "phrase_zh_thank_you", "domain": "phrase", "lang": "en", "title": "zh", "key": "Thank you", "body": "谢谢", "tags": ["phrase", "zh"], "aliases": ["Thank you"]}
+{"id": "phrase_zh_youre_welcome", "domain": "phrase", "lang": "en", "title": "zh", "key": "You're welcome", "body": "不客气", "tags": ["phrase", "zh"], "aliases": ["You're welcome"]}
+{"id": "phrase_zh_please", "domain": "phrase", "lang": "en", "title": "zh", "key": "Please", "body": "请", "tags": ["phrase", "zh"], "aliases": ["Please"]}
+{"id": "phrase_zh_sorry", "domain": "phrase", "lang": "en", "title": "zh", "key": "Sorry", "body": "对不起", "tags": ["phrase", "zh"], "aliases": ["Sorry"]}
+{"id": "phrase_zh_yes", "domain": "phrase", "lang": "en", "title": "zh", "key": "Yes", "body": "是", "tags": ["phrase", "zh"], "aliases": ["Yes"]}
+{"id": "phrase_zh_no", "domain": "phrase", "lang": "en", "title": "zh", "key": "No", "body": "不是", "tags": ["phrase", "zh"], "aliases": ["No"]}
+{"id": "phrase_zh_ok", "domain": "phrase", "lang": "en", "title": "zh", "key": "OK", "body": "好", "tags": ["phrase", "zh"], "aliases": ["OK"]}
+{"id": "phrase_zh_goodbye", "domain": "phrase", "lang": "en", "title": "zh", "key": "Goodbye", "body": "再见", "tags": ["phrase", "zh"], "aliases": ["Goodbye"]}
+{"id": "phrase_zh_help", "domain": "phrase", "lang": "en", "title": "zh", "key": "Help", "body": "帮助", "tags": ["phrase", "zh"], "aliases": ["Help"]}
+{"id": "phrase_zh_open", "domain": "phrase", "lang": "en", "title": "zh", "key": "Open", "body": "打开", "tags": ["phrase", "zh"], "aliases": ["Open"]}
+{"id": "phrase_zh_close", "domain": "phrase", "lang": "en", "title": "zh", "key": "Close", "body": "关闭", "tags": ["phrase", "zh"], "aliases": ["Close"]}
+{"id": "phrase_zh_save", "domain": "phrase", "lang": "en", "title": "zh", "key": "Save", "body": "保存", "tags": ["phrase", "zh"], "aliases": ["Save"]}
+{"id": "phrase_zh_cancel", "domain": "phrase", "lang": "en", "title": "zh", "key": "Cancel", "body": "取消", "tags": ["phrase", "zh"], "aliases": ["Cancel"]}
+{"id": "phrase_zh_error", "domain": "phrase", "lang": "en", "title": "zh", "key": "Error", "body": "错误", "tags": ["phrase", "zh"], "aliases": ["Error"]}
+{"id": "phrase_zh_failed", "domain": "phrase", "lang": "en", "title": "zh", "key": "Failed", "body": "失败", "tags": ["phrase", "zh"], "aliases": ["Failed"]}
+{"id": "phrase_zh_success", "domain": "phrase", "lang": "en", "title": "zh", "key": "Success", "body": "成功", "tags": ["phrase", "zh"], "aliases": ["Success"]}
+{"id": "phrase_zh_loading", "domain": "phrase", "lang": "en", "title": "zh", "key": "Loading", "body": "加载中", "tags": ["phrase", "zh"], "aliases": ["Loading"]}
+{"id": "phrase_zh-TW_hello", "domain": "phrase", "lang": "en", "title": "zh-TW", "key": "Hello", "body": "你好", "tags": ["phrase", "zh-TW"], "aliases": ["Hello"]}
+{"id": "phrase_zh-TW_good_morning", "domain": "phrase", "lang": "en", "title": "zh-TW", "key": "Good morning", "body": "早安", "tags": ["phrase", "zh-TW"], "aliases": ["Good morning"]}
+{"id": "phrase_zh-TW_good_night", "domain": "phrase", "lang": "en", "title": "zh-TW", "key": "Good night", "body": "晚安", "tags": ["phrase", "zh-TW"], "aliases": ["Good night"]}
+{"id": "phrase_zh-TW_thank_you", "domain": "phrase", "lang": "en", "title": "zh-TW", "key": "Thank you", "body": "謝謝", "tags": ["phrase", "zh-TW"], "aliases": ["Thank you"]}
+{"id": "phrase_zh-TW_youre_welcome", "domain": "phrase", "lang": "en", "title": "zh-TW", "key": "You're welcome", "body": "不客氣", "tags": ["phrase", "zh-TW"], "aliases": ["You're welcome"]}
+{"id": "phrase_zh-TW_please", "domain": "phrase", "lang": "en", "title": "zh-TW", "key": "Please", "body": "請", "tags": ["phrase", "zh-TW"], "aliases": ["Please"]}
+{"id": "phrase_zh-TW_sorry", "domain": "phrase", "lang": "en", "title": "zh-TW", "key": "Sorry", "body": "對不起", "tags": ["phrase", "zh-TW"], "aliases": ["Sorry"]}
+{"id": "phrase_zh-TW_yes", "domain": "phrase", "lang": "en", "title": "zh-TW", "key": "Yes", "body": "是", "tags": ["phrase", "zh-TW"], "aliases": ["Yes"]}
+{"id": "phrase_zh-TW_no", "domain": "phrase", "lang": "en", "title": "zh-TW", "key": "No", "body": "否", "tags": ["phrase", "zh-TW"], "aliases": ["No"]}
+{"id": "phrase_zh-TW_ok", "domain": "phrase", "lang": "en", "title": "zh-TW", "key": "OK", "body": "好", "tags": ["phrase", "zh-TW"], "aliases": ["OK"]}
+{"id": "phrase_zh-TW_goodbye", "domain": "phrase", "lang": "en", "title": "zh-TW", "key": "Goodbye", "body": "再見", "tags": ["phrase", "zh-TW"], "aliases": ["Goodbye"]}
+{"id": "phrase_zh-TW_help", "domain": "phrase", "lang": "en", "title": "zh-TW", "key": "Help", "body": "說明", "tags": ["phrase", "zh-TW"], "aliases": ["Help"]}
+{"id": "phrase_zh-TW_open", "domain": "phrase", "lang": "en", "title": "zh-TW", "key": "Open", "body": "開啟", "tags": ["phrase", "zh-TW"], "aliases": ["Open"]}
+{"id": "phrase_zh-TW_close", "domain": "phrase", "lang": "en", "title": "zh-TW", "key": "Close", "body": "關閉", "tags": ["phrase", "zh-TW"], "aliases": ["Close"]}
+{"id": "phrase_zh-TW_save", "domain": "phrase", "lang": "en", "title": "zh-TW", "key": "Save", "body": "儲存", "tags": ["phrase", "zh-TW"], "aliases": ["Save"]}
+{"id": "phrase_zh-TW_cancel", "domain": "phrase", "lang": "en", "title": "zh-TW", "key": "Cancel", "body": "取消", "tags": ["phrase", "zh-TW"], "aliases": ["Cancel"]}
+{"id": "phrase_zh-TW_error", "domain": "phrase", "lang": "en", "title": "zh-TW", "key": "Error", "body": "錯誤", "tags": ["phrase", "zh-TW"], "aliases": ["Error"]}
+{"id": "phrase_zh-TW_failed", "domain": "phrase", "lang": "en", "title": "zh-TW", "key": "Failed", "body": "失敗", "tags": ["phrase", "zh-TW"], "aliases": ["Failed"]}
+{"id": "phrase_zh-TW_success", "domain": "phrase", "lang": "en", "title": "zh-TW", "key": "Success", "body": "成功", "tags": ["phrase", "zh-TW"], "aliases": ["Success"]}
+{"id": "phrase_zh-TW_loading", "domain": "phrase", "lang": "en", "title": "zh-TW", "key": "Loading", "body": "載入中", "tags": ["phrase", "zh-TW"], "aliases": ["Loading"]}
+{"id": "phrase_ja_hello", "domain": "phrase", "lang": "en", "title": "ja", "key": "Hello", "body": "こんにちは", "tags": ["phrase", "ja"], "aliases": ["Hello"]}
+{"id": "phrase_ja_good_morning", "domain": "phrase", "lang": "en", "title": "ja", "key": "Good morning", "body": "おはようございます", "tags": ["phrase", "ja"], "aliases": ["Good morning"]}
+{"id": "phrase_ja_good_night", "domain": "phrase", "lang": "en", "title": "ja", "key": "Good night", "body": "おやすみなさい", "tags": ["phrase", "ja"], "aliases": ["Good night"]}
+{"id": "phrase_ja_thank_you", "domain": "phrase", "lang": "en", "title": "ja", "key": "Thank you", "body": "ありがとうございます", "tags": ["phrase", "ja"], "aliases": ["Thank you"]}
+{"id": "phrase_ja_youre_welcome", "domain": "phrase", "lang": "en", "title": "ja", "key": "You're welcome", "body": "どういたしまして", "tags": ["phrase", "ja"], "aliases": ["You're welcome"]}
+{"id": "phrase_ja_please", "domain": "phrase", "lang": "en", "title": "ja", "key": "Please", "body": "お願いします", "tags": ["phrase", "ja"], "aliases": ["Please"]}
+{"id": "phrase_ja_sorry", "domain": "phrase", "lang": "en", "title": "ja", "key": "Sorry", "body": "すみません", "tags": ["phrase", "ja"], "aliases": ["Sorry"]}
+{"id": "phrase_ja_yes", "domain": "phrase", "lang": "en", "title": "ja", "key": "Yes", "body": "はい", "tags": ["phrase", "ja"], "aliases": ["Yes"]}
+{"id": "phrase_ja_no", "domain": "phrase", "lang": "en", "title": "ja", "key": "No", "body": "いいえ", "tags": ["phrase", "ja"], "aliases": ["No"]}
+{"id": "phrase_ja_ok", "domain": "phrase", "lang": "en", "title": "ja", "key": "OK", "body": "了解", "tags": ["phrase", "ja"], "aliases": ["OK"]}
+{"id": "phrase_ja_goodbye", "domain": "phrase", "lang": "en", "title": "ja", "key": "Goodbye", "body": "さようなら", "tags": ["phrase", "ja"], "aliases": ["Goodbye"]}
+{"id": "phrase_ja_help", "domain": "phrase", "lang": "en", "title": "ja", "key": "Help", "body": "ヘルプ", "tags": ["phrase", "ja"], "aliases": ["Help"]}
+{"id": "phrase_ja_open", "domain": "phrase", "lang": "en", "title": "ja", "key": "Open", "body": "開く", "tags": ["phrase", "ja"], "aliases": ["Open"]}
+{"id": "phrase_ja_close", "domain": "phrase", "lang": "en", "title": "ja", "key": "Close", "body": "閉じる", "tags": ["phrase", "ja"], "aliases": ["Close"]}
+{"id": "phrase_ja_save", "domain": "phrase", "lang": "en", "title": "ja", "key": "Save", "body": "保存", "tags": ["phrase", "ja"], "aliases": ["Save"]}
+{"id": "phrase_ja_cancel", "domain": "phrase", "lang": "en", "title": "ja", "key": "Cancel", "body": "キャンセル", "tags": ["phrase", "ja"], "aliases": ["Cancel"]}
+{"id": "phrase_ja_error", "domain": "phrase", "lang": "en", "title": "ja", "key": "Error", "body": "エラー", "tags": ["phrase", "ja"], "aliases": ["Error"]}
+{"id": "phrase_ja_failed", "domain": "phrase", "lang": "en", "title": "ja", "key": "Failed", "body": "失敗", "tags": ["phrase", "ja"], "aliases": ["Failed"]}
+{"id": "phrase_ja_success", "domain": "phrase", "lang": "en", "title": "ja", "key": "Success", "body": "成功", "tags": ["phrase", "ja"], "aliases": ["Success"]}
+{"id": "phrase_ja_loading", "domain": "phrase", "lang": "en", "title": "ja", "key": "Loading", "body": "読み込み中", "tags": ["phrase", "ja"], "aliases": ["Loading"]}
+{"id": "phrase_ko_hello", "domain": "phrase", "lang": "en", "title": "ko", "key": "Hello", "body": "안녕하세요", "tags": ["phrase", "ko"], "aliases": ["Hello"]}
+{"id": "phrase_ko_good_morning", "domain": "phrase", "lang": "en", "title": "ko", "key": "Good morning", "body": "좋은 아침입니다", "tags": ["phrase", "ko"], "aliases": ["Good morning"]}
+{"id": "phrase_ko_good_night", "domain": "phrase", "lang": "en", "title": "ko", "key": "Good night", "body": "안녕히 주무세요", "tags": ["phrase", "ko"], "aliases": ["Good night"]}
+{"id": "phrase_ko_thank_you", "domain": "phrase", "lang": "en", "title": "ko", "key": "Thank you", "body": "감사합니다", "tags": ["phrase", "ko"], "aliases": ["Thank you"]}
+{"id": "phrase_ko_youre_welcome", "domain": "phrase", "lang": "en", "title": "ko", "key": "You're welcome", "body": "천만에요", "tags": ["phrase", "ko"], "aliases": ["You're welcome"]}
+{"id": "phrase_ko_please", "domain": "phrase", "lang": "en", "title": "ko", "key": "Please", "body": "부탁합니다", "tags": ["phrase", "ko"], "aliases": ["Please"]}
+{"id": "phrase_ko_sorry", "domain": "phrase", "lang": "en", "title": "ko", "key": "Sorry", "body": "죄송합니다", "tags": ["phrase", "ko"], "aliases": ["Sorry"]}
+{"id": "phrase_ko_yes", "domain": "phrase", "lang": "en", "title": "ko", "key": "Yes", "body": "예", "tags": ["phrase", "ko"], "aliases": ["Yes"]}
+{"id": "phrase_ko_no", "domain": "phrase", "lang": "en", "title": "ko", "key": "No", "body": "아니요", "tags": ["phrase", "ko"], "aliases": ["No"]}
+{"id": "phrase_ko_ok", "domain": "phrase", "lang": "en", "title": "ko", "key": "OK", "body": "확인", "tags": ["phrase", "ko"], "aliases": ["OK"]}
+{"id": "phrase_ko_goodbye", "domain": "phrase", "lang": "en", "title": "ko", "key": "Goodbye", "body": "안녕히 가세요", "tags": ["phrase", "ko"], "aliases": ["Goodbye"]}
+{"id": "phrase_ko_help", "domain": "phrase", "lang": "en", "title": "ko", "key": "Help", "body": "도움말", "tags": ["phrase", "ko"], "aliases": ["Help"]}
+{"id": "phrase_ko_open", "domain": "phrase", "lang": "en", "title": "ko", "key": "Open", "body": "열기", "tags": ["phrase", "ko"], "aliases": ["Open"]}
+{"id": "phrase_ko_close", "domain": "phrase", "lang": "en", "title": "ko", "key": "Close", "body": "닫기", "tags": ["phrase", "ko"], "aliases": ["Close"]}
+{"id": "phrase_ko_save", "domain": "phrase", "lang": "en", "title": "ko", "key": "Save", "body": "저장", "tags": ["phrase", "ko"], "aliases": ["Save"]}
+{"id": "phrase_ko_cancel", "domain": "phrase", "lang": "en", "title": "ko", "key": "Cancel", "body": "취소", "tags": ["phrase", "ko"], "aliases": ["Cancel"]}
+{"id": "phrase_ko_error", "domain": "phrase", "lang": "en", "title": "ko", "key": "Error", "body": "오류", "tags": ["phrase", "ko"], "aliases": ["Error"]}
+{"id": "phrase_ko_failed", "domain": "phrase", "lang": "en", "title": "ko", "key": "Failed", "body": "실패", "tags": ["phrase", "ko"], "aliases": ["Failed"]}
+{"id": "phrase_ko_success", "domain": "phrase", "lang": "en", "title": "ko", "key": "Success", "body": "성공", "tags": ["phrase", "ko"], "aliases": ["Success"]}
+{"id": "phrase_ko_loading", "domain": "phrase", "lang": "en", "title": "ko", "key": "Loading", "body": "불러오는 중", "tags": ["phrase", "ko"], "aliases": ["Loading"]}
+{"id": "phrase_ru_hello", "domain": "phrase", "lang": "en", "title": "ru", "key": "Hello", "body": "Привет", "tags": ["phrase", "ru"], "aliases": ["Hello"]}
+{"id": "phrase_ru_good_morning", "domain": "phrase", "lang": "en", "title": "ru", "key": "Good morning", "body": "Доброе утро", "tags": ["phrase", "ru"], "aliases": ["Good morning"]}
+{"id": "phrase_ru_good_night", "domain": "phrase", "lang": "en", "title": "ru", "key": "Good night", "body": "Спокойной ночи", "tags": ["phrase", "ru"], "aliases": ["Good night"]}
+{"id": "phrase_ru_thank_you", "domain": "phrase", "lang": "en", "title": "ru", "key": "Thank you", "body": "Спасибо", "tags": ["phrase", "ru"], "aliases": ["Thank you"]}
+{"id": "phrase_ru_youre_welcome", "domain": "phrase", "lang": "en", "title": "ru", "key": "You're welcome", "body": "Не за что", "tags": ["phrase", "ru"], "aliases": ["You're welcome"]}
+{"id": "phrase_ru_please", "domain": "phrase", "lang": "en", "title": "ru", "key": "Please", "body": "Пожалуйста", "tags": ["phrase", "ru"], "aliases": ["Please"]}
+{"id": "phrase_ru_sorry", "domain": "phrase", "lang": "en", "title": "ru", "key": "Sorry", "body": "Извините", "tags": ["phrase", "ru"], "aliases": ["Sorry"]}
+{"id": "phrase_ru_yes", "domain": "phrase", "lang": "en", "title": "ru", "key": "Yes", "body": "Да", "tags": ["phrase", "ru"], "aliases": ["Yes"]}
+{"id": "phrase_ru_no", "domain": "phrase", "lang": "en", "title": "ru", "key": "No", "body": "Нет", "tags": ["phrase", "ru"], "aliases": ["No"]}
+{"id": "phrase_ru_ok", "domain": "phrase", "lang": "en", "title": "ru", "key": "OK", "body": "Хорошо", "tags": ["phrase", "ru"], "aliases": ["OK"]}
+{"id": "phrase_ru_goodbye", "domain": "phrase", "lang": "en", "title": "ru", "key": "Goodbye", "body": "До свидания", "tags": ["phrase", "ru"], "aliases": ["Goodbye"]}
+{"id": "phrase_ru_help", "domain": "phrase", "lang": "en", "title": "ru", "key": "Help", "body": "Справка", "tags": ["phrase", "ru"], "aliases": ["Help"]}
+{"id": "phrase_ru_open", "domain": "phrase", "lang": "en", "title": "ru", "key": "Open", "body": "Открыть", "tags": ["phrase", "ru"], "aliases": ["Open"]}
+{"id": "phrase_ru_close", "domain": "phrase", "lang": "en", "title": "ru", "key": "Close", "body": "Закрыть", "tags": ["phrase", "ru"], "aliases": ["Close"]}
+{"id": "phrase_ru_save", "domain": "phrase", "lang": "en", "title": "ru", "key": "Save", "body": "Сохранить", "tags": ["phrase", "ru"], "aliases": ["Save"]}
+{"id": "phrase_ru_cancel", "domain": "phrase", "lang": "en", "title": "ru", "key": "Cancel", "body": "Отмена", "tags": ["phrase", "ru"], "aliases": ["Cancel"]}
+{"id": "phrase_ru_error", "domain": "phrase", "lang": "en", "title": "ru", "key": "Error", "body": "Ошибка", "tags": ["phrase", "ru"], "aliases": ["Error"]}
+{"id": "phrase_ru_failed", "domain": "phrase", "lang": "en", "title": "ru", "key": "Failed", "body": "Не удалось", "tags": ["phrase", "ru"], "aliases": ["Failed"]}
+{"id": "phrase_ru_success", "domain": "phrase", "lang": "en", "title": "ru", "key": "Success", "body": "Успешно", "tags": ["phrase", "ru"], "aliases": ["Success"]}
+{"id": "phrase_ru_loading", "domain": "phrase", "lang": "en", "title": "ru", "key": "Loading", "body": "Загрузка", "tags": ["phrase", "ru"], "aliases": ["Loading"]}
+{"id": "phrase_uk_hello", "domain": "phrase", "lang": "en", "title": "uk", "key": "Hello", "body": "Привіт", "tags": ["phrase", "uk"], "aliases": ["Hello"]}
+{"id": "phrase_uk_good_morning", "domain": "phrase", "lang": "en", "title": "uk", "key": "Good morning", "body": "Доброго ранку", "tags": ["phrase", "uk"], "aliases": ["Good morning"]}
+{"id": "phrase_uk_good_night", "domain": "phrase", "lang": "en", "title": "uk", "key": "Good night", "body": "На добраніч", "tags": ["phrase", "uk"], "aliases": ["Good night"]}
+{"id": "phrase_uk_thank_you", "domain": "phrase", "lang": "en", "title": "uk", "key": "Thank you", "body": "Дякую", "tags": ["phrase", "uk"], "aliases": ["Thank you"]}
+{"id": "phrase_uk_youre_welcome", "domain": "phrase", "lang": "en", "title": "uk", "key": "You're welcome", "body": "Нема за що", "tags": ["phrase", "uk"], "aliases": ["You're welcome"]}
+{"id": "phrase_uk_please", "domain": "phrase", "lang": "en", "title": "uk", "key": "Please", "body": "Будь ласка", "tags": ["phrase", "uk"], "aliases": ["Please"]}
+{"id": "phrase_uk_sorry", "domain": "phrase", "lang": "en", "title": "uk", "key": "Sorry", "body": "Вибачте", "tags": ["phrase", "uk"], "aliases": ["Sorry"]}
+{"id": "phrase_uk_yes", "domain": "phrase", "lang": "en", "title": "uk", "key": "Yes", "body": "Так", "tags": ["phrase", "uk"], "aliases": ["Yes"]}
+{"id": "phrase_uk_no", "domain": "phrase", "lang": "en", "title": "uk", "key": "No", "body": "Ні", "tags": ["phrase", "uk"], "aliases": ["No"]}
+{"id": "phrase_uk_ok", "domain": "phrase", "lang": "en", "title": "uk", "key": "OK", "body": "Гаразд", "tags": ["phrase", "uk"], "aliases": ["OK"]}
+{"id": "phrase_uk_goodbye", "domain": "phrase", "lang": "en", "title": "uk", "key": "Goodbye", "body": "До побачення", "tags": ["phrase", "uk"], "aliases": ["Goodbye"]}
+{"id": "phrase_uk_help", "domain": "phrase", "lang": "en", "title": "uk", "key": "Help", "body": "Довідка", "tags": ["phrase", "uk"], "aliases": ["Help"]}
+{"id": "phrase_uk_open", "domain": "phrase", "lang": "en", "title": "uk", "key": "Open", "body": "Відкрити", "tags": ["phrase", "uk"], "aliases": ["Open"]}
+{"id": "phrase_uk_close", "domain": "phrase", "lang": "en", "title": "uk", "key": "Close", "body": "Закрити", "tags": ["phrase", "uk"], "aliases": ["Close"]}
+{"id": "phrase_uk_save", "domain": "phrase", "lang": "en", "title": "uk", "key": "Save", "body": "Зберегти", "tags": ["phrase", "uk"], "aliases": ["Save"]}
+{"id": "phrase_uk_cancel", "domain": "phrase", "lang": "en", "title": "uk", "key": "Cancel", "body": "Скасувати", "tags": ["phrase", "uk"], "aliases": ["Cancel"]}
+{"id": "phrase_uk_error", "domain": "phrase", "lang": "en", "title": "uk", "key": "Error", "body": "Помилка", "tags": ["phrase", "uk"], "aliases": ["Error"]}
+{"id": "phrase_uk_failed", "domain": "phrase", "lang": "en", "title": "uk", "key": "Failed", "body": "Не вдалося", "tags": ["phrase", "uk"], "aliases": ["Failed"]}
+{"id": "phrase_uk_success", "domain": "phrase", "lang": "en", "title": "uk", "key": "Success", "body": "Успішно", "tags": ["phrase", "uk"], "aliases": ["Success"]}
+{"id": "phrase_uk_loading", "domain": "phrase", "lang": "en", "title": "uk", "key": "Loading", "body": "Завантаження", "tags": ["phrase", "uk"], "aliases": ["Loading"]}
+{"id": "phrase_fr_hello", "domain": "phrase", "lang": "en", "title": "fr", "key": "Hello", "body": "Bonjour", "tags": ["phrase", "fr"], "aliases": ["Hello"]}
+{"id": "phrase_fr_good_morning", "domain": "phrase", "lang": "en", "title": "fr", "key": "Good morning", "body": "Bonjour", "tags": ["phrase", "fr"], "aliases": ["Good morning"]}
+{"id": "phrase_fr_good_night", "domain": "phrase", "lang": "en", "title": "fr", "key": "Good night", "body": "Bonne nuit", "tags": ["phrase", "fr"], "aliases": ["Good night"]}
+{"id": "phrase_fr_thank_you", "domain": "phrase", "lang": "en", "title": "fr", "key": "Thank you", "body": "Merci", "tags": ["phrase", "fr"], "aliases": ["Thank you"]}
+{"id": "phrase_fr_youre_welcome", "domain": "phrase", "lang": "en", "title": "fr", "key": "You're welcome", "body": "De rien", "tags": ["phrase", "fr"], "aliases": ["You're welcome"]}
+{"id": "phrase_fr_please", "domain": "phrase", "lang": "en", "title": "fr", "key": "Please", "body": "S'il vous plaît", "tags": ["phrase", "fr"], "aliases": ["Please"]}
+{"id": "phrase_fr_sorry", "domain": "phrase", "lang": "en", "title": "fr", "key": "Sorry", "body": "Désolé", "tags": ["phrase", "fr"], "aliases": ["Sorry"]}
+{"id": "phrase_fr_yes", "domain": "phrase", "lang": "en", "title": "fr", "key": "Yes", "body": "Oui", "tags": ["phrase", "fr"], "aliases": ["Yes"]}
+{"id": "phrase_fr_no", "domain": "phrase", "lang": "en", "title": "fr", "key": "No", "body": "Non", "tags": ["phrase", "fr"], "aliases": ["No"]}
+{"id": "phrase_fr_ok", "domain": "phrase", "lang": "en", "title": "fr", "key": "OK", "body": "D'accord", "tags": ["phrase", "fr"], "aliases": ["OK"]}
+{"id": "phrase_fr_goodbye", "domain": "phrase", "lang": "en", "title": "fr", "key": "Goodbye", "body": "Au revoir", "tags": ["phrase", "fr"], "aliases": ["Goodbye"]}
+{"id": "phrase_fr_help", "domain": "phrase", "lang": "en", "title": "fr", "key": "Help", "body": "Aide", "tags": ["phrase", "fr"], "aliases": ["Help"]}
+{"id": "phrase_fr_open", "domain": "phrase", "lang": "en", "title": "fr", "key": "Open", "body": "Ouvrir", "tags": ["phrase", "fr"], "aliases": ["Open"]}
+{"id": "phrase_fr_close", "domain": "phrase", "lang": "en", "title": "fr", "key": "Close", "body": "Fermer", "tags": ["phrase", "fr"], "aliases": ["Close"]}
+{"id": "phrase_fr_save", "domain": "phrase", "lang": "en", "title": "fr", "key": "Save", "body": "Enregistrer", "tags": ["phrase", "fr"], "aliases": ["Save"]}
+{"id": "phrase_fr_cancel", "domain": "phrase", "lang": "en", "title": "fr", "key": "Cancel", "body": "Annuler", "tags": ["phrase", "fr"], "aliases": ["Cancel"]}
+{"id": "phrase_fr_error", "domain": "phrase", "lang": "en", "title": "fr", "key": "Error", "body": "Erreur", "tags": ["phrase", "fr"], "aliases": ["Error"]}
+{"id": "phrase_fr_failed", "domain": "phrase", "lang": "en", "title": "fr", "key": "Failed", "body": "Échec", "tags": ["phrase", "fr"], "aliases": ["Failed"]}
+{"id": "phrase_fr_success", "domain": "phrase", "lang": "en", "title": "fr", "key": "Success", "body": "Succès", "tags": ["phrase", "fr"], "aliases": ["Success"]}
+{"id": "phrase_fr_loading", "domain": "phrase", "lang": "en", "title": "fr", "key": "Loading", "body": "Chargement", "tags": ["phrase", "fr"], "aliases": ["Loading"]}
+{"id": "phrase_de_hello", "domain": "phrase", "lang": "en", "title": "de", "key": "Hello", "body": "Hallo", "tags": ["phrase", "de"], "aliases": ["Hello"]}
+{"id": "phrase_de_good_morning", "domain": "phrase", "lang": "en", "title": "de", "key": "Good morning", "body": "Guten Morgen", "tags": ["phrase", "de"], "aliases": ["Good morning"]}
+{"id": "phrase_de_good_night", "domain": "phrase", "lang": "en", "title": "de", "key": "Good night", "body": "Gute Nacht", "tags": ["phrase", "de"], "aliases": ["Good night"]}
+{"id": "phrase_de_thank_you", "domain": "phrase", "lang": "en", "title": "de", "key": "Thank you", "body": "Danke", "tags": ["phrase", "de"], "aliases": ["Thank you"]}
+{"id": "phrase_de_youre_welcome", "domain": "phrase", "lang": "en", "title": "de", "key": "You're welcome", "body": "Gern geschehen", "tags": ["phrase", "de"], "aliases": ["You're welcome"]}
+{"id": "phrase_de_please", "domain": "phrase", "lang": "en", "title": "de", "key": "Please", "body": "Bitte", "tags": ["phrase", "de"], "aliases": ["Please"]}
+{"id": "phrase_de_sorry", "domain": "phrase", "lang": "en", "title": "de", "key": "Sorry", "body": "Entschuldigung", "tags": ["phrase", "de"], "aliases": ["Sorry"]}
+{"id": "phrase_de_yes", "domain": "phrase", "lang": "en", "title": "de", "key": "Yes", "body": "Ja", "tags": ["phrase", "de"], "aliases": ["Yes"]}
+{"id": "phrase_de_no", "domain": "phrase", "lang": "en", "title": "de", "key": "No", "body": "Nein", "tags": ["phrase", "de"], "aliases": ["No"]}
+{"id": "phrase_de_ok", "domain": "phrase", "lang": "en", "title": "de", "key": "OK", "body": "OK", "tags": ["phrase", "de"], "aliases": ["OK"]}
+{"id": "phrase_de_goodbye", "domain": "phrase", "lang": "en", "title": "de", "key": "Goodbye", "body": "Auf Wiedersehen", "tags": ["phrase", "de"], "aliases": ["Goodbye"]}
+{"id": "phrase_de_help", "domain": "phrase", "lang": "en", "title": "de", "key": "Help", "body": "Hilfe", "tags": ["phrase", "de"], "aliases": ["Help"]}
+{"id": "phrase_de_open", "domain": "phrase", "lang": "en", "title": "de", "key": "Open", "body": "Öffnen", "tags": ["phrase", "de"], "aliases": ["Open"]}
+{"id": "phrase_de_close", "domain": "phrase", "lang": "en", "title": "de", "key": "Close", "body": "Schließen", "tags": ["phrase", "de"], "aliases": ["Close"]}
+{"id": "phrase_de_save", "domain": "phrase", "lang": "en", "title": "de", "key": "Save", "body": "Speichern", "tags": ["phrase", "de"], "aliases": ["Save"]}
+{"id": "phrase_de_cancel", "domain": "phrase", "lang": "en", "title": "de", "key": "Cancel", "body": "Abbrechen", "tags": ["phrase", "de"], "aliases": ["Cancel"]}
+{"id": "phrase_de_error", "domain": "phrase", "lang": "en", "title": "de", "key": "Error", "body": "Fehler", "tags": ["phrase", "de"], "aliases": ["Error"]}
+{"id": "phrase_de_failed", "domain": "phrase", "lang": "en", "title": "de", "key": "Failed", "body": "Fehlgeschlagen", "tags": ["phrase", "de"], "aliases": ["Failed"]}
+{"id": "phrase_de_success", "domain": "phrase", "lang": "en", "title": "de", "key": "Success", "body": "Erfolg", "tags": ["phrase", "de"], "aliases": ["Success"]}
+{"id": "phrase_de_loading", "domain": "phrase", "lang": "en", "title": "de", "key": "Loading", "body": "Wird geladen", "tags": ["phrase", "de"], "aliases": ["Loading"]}
+{"id": "phrase_es_hello", "domain": "phrase", "lang": "en", "title": "es", "key": "Hello", "body": "Hola", "tags": ["phrase", "es"], "aliases": ["Hello"]}
+{"id": "phrase_es_good_morning", "domain": "phrase", "lang": "en", "title": "es", "key": "Good morning", "body": "Buenos días", "tags": ["phrase", "es"], "aliases": ["Good morning"]}
+{"id": "phrase_es_good_night", "domain": "phrase", "lang": "en", "title": "es", "key": "Good night", "body": "Buenas noches", "tags": ["phrase", "es"], "aliases": ["Good night"]}
+{"id": "phrase_es_thank_you", "domain": "phrase", "lang": "en", "title": "es", "key": "Thank you", "body": "Gracias", "tags": ["phrase", "es"], "aliases": ["Thank you"]}
+{"id": "phrase_es_youre_welcome", "domain": "phrase", "lang": "en", "title": "es", "key": "You're welcome", "body": "De nada", "tags": ["phrase", "es"], "aliases": ["You're welcome"]}
+{"id": "phrase_es_please", "domain": "phrase", "lang": "en", "title": "es", "key": "Please", "body": "Por favor", "tags": ["phrase", "es"], "aliases": ["Please"]}
+{"id": "phrase_es_sorry", "domain": "phrase", "lang": "en", "title": "es", "key": "Sorry", "body": "Lo siento", "tags": ["phrase", "es"], "aliases": ["Sorry"]}
+{"id": "phrase_es_yes", "domain": "phrase", "lang": "en", "title": "es", "key": "Yes", "body": "Sí", "tags": ["phrase", "es"], "aliases": ["Yes"]}
+{"id": "phrase_es_no", "domain": "phrase", "lang": "en", "title": "es", "key": "No", "body": "No", "tags": ["phrase", "es"], "aliases": ["No"]}
+{"id": "phrase_es_ok", "domain": "phrase", "lang": "en", "title": "es", "key": "OK", "body": "Vale", "tags": ["phrase", "es"], "aliases": ["OK"]}
+{"id": "phrase_es_goodbye", "domain": "phrase", "lang": "en", "title": "es", "key": "Goodbye", "body": "Adiós", "tags": ["phrase", "es"], "aliases": ["Goodbye"]}
+{"id": "phrase_es_help", "domain": "phrase", "lang": "en", "title": "es", "key": "Help", "body": "Ayuda", "tags": ["phrase", "es"], "aliases": ["Help"]}
+{"id": "phrase_es_open", "domain": "phrase", "lang": "en", "title": "es", "key": "Open", "body": "Abrir", "tags": ["phrase", "es"], "aliases": ["Open"]}
+{"id": "phrase_es_close", "domain": "phrase", "lang": "en", "title": "es", "key": "Close", "body": "Cerrar", "tags": ["phrase", "es"], "aliases": ["Close"]}
+{"id": "phrase_es_save", "domain": "phrase", "lang": "en", "title": "es", "key": "Save", "body": "Guardar", "tags": ["phrase", "es"], "aliases": ["Save"]}
+{"id": "phrase_es_cancel", "domain": "phrase", "lang": "en", "title": "es", "key": "Cancel", "body": "Cancelar", "tags": ["phrase", "es"], "aliases": ["Cancel"]}
+{"id": "phrase_es_error", "domain": "phrase", "lang": "en", "title": "es", "key": "Error", "body": "Error", "tags": ["phrase", "es"], "aliases": ["Error"]}
+{"id": "phrase_es_failed", "domain": "phrase", "lang": "en", "title": "es", "key": "Failed", "body": "Falló", "tags": ["phrase", "es"], "aliases": ["Failed"]}
+{"id": "phrase_es_success", "domain": "phrase", "lang": "en", "title": "es", "key": "Success", "body": "Éxito", "tags": ["phrase", "es"], "aliases": ["Success"]}
+{"id": "phrase_es_loading", "domain": "phrase", "lang": "en", "title": "es", "key": "Loading", "body": "Cargando", "tags": ["phrase", "es"], "aliases": ["Loading"]}
+{"id": "phrase_pt_hello", "domain": "phrase", "lang": "en", "title": "pt", "key": "Hello", "body": "Olá", "tags": ["phrase", "pt"], "aliases": ["Hello"]}
+{"id": "phrase_pt_good_morning", "domain": "phrase", "lang": "en", "title": "pt", "key": "Good morning", "body": "Bom dia", "tags": ["phrase", "pt"], "aliases": ["Good morning"]}
+{"id": "phrase_pt_good_night", "domain": "phrase", "lang": "en", "title": "pt", "key": "Good night", "body": "Boa noite", "tags": ["phrase", "pt"], "aliases": ["Good night"]}
+{"id": "phrase_pt_thank_you", "domain": "phrase", "lang": "en", "title": "pt", "key": "Thank you", "body": "Obrigado", "tags": ["phrase", "pt"], "aliases": ["Thank you"]}
+{"id": "phrase_pt_youre_welcome", "domain": "phrase", "lang": "en", "title": "pt", "key": "You're welcome", "body": "De nada", "tags": ["phrase", "pt"], "aliases": ["You're welcome"]}
+{"id": "phrase_pt_please", "domain": "phrase", "lang": "en", "title": "pt", "key": "Please", "body": "Por favor", "tags": ["phrase", "pt"], "aliases": ["Please"]}
+{"id": "phrase_pt_sorry", "domain": "phrase", "lang": "en", "title": "pt", "key": "Sorry", "body": "Desculpe", "tags": ["phrase", "pt"], "aliases": ["Sorry"]}
+{"id": "phrase_pt_yes", "domain": "phrase", "lang": "en", "title": "pt", "key": "Yes", "body": "Sim", "tags": ["phrase", "pt"], "aliases": ["Yes"]}
+{"id": "phrase_pt_no", "domain": "phrase", "lang": "en", "title": "pt", "key": "No", "body": "Não", "tags": ["phrase", "pt"], "aliases": ["No"]}
+{"id": "phrase_pt_ok", "domain": "phrase", "lang": "en", "title": "pt", "key": "OK", "body": "OK", "tags": ["phrase", "pt"], "aliases": ["OK"]}
+{"id": "phrase_pt_goodbye", "domain": "phrase", "lang": "en", "title": "pt", "key": "Goodbye", "body": "Adeus", "tags": ["phrase", "pt"], "aliases": ["Goodbye"]}
+{"id": "phrase_pt_help", "domain": "phrase", "lang": "en", "title": "pt", "key": "Help", "body": "Ajuda", "tags": ["phrase", "pt"], "aliases": ["Help"]}
+{"id": "phrase_pt_open", "domain": "phrase", "lang": "en", "title": "pt", "key": "Open", "body": "Abrir", "tags": ["phrase", "pt"], "aliases": ["Open"]}
+{"id": "phrase_pt_close", "domain": "phrase", "lang": "en", "title": "pt", "key": "Close", "body": "Fechar", "tags": ["phrase", "pt"], "aliases": ["Close"]}
+{"id": "phrase_pt_save", "domain": "phrase", "lang": "en", "title": "pt", "key": "Save", "body": "Salvar", "tags": ["phrase", "pt"], "aliases": ["Save"]}
+{"id": "phrase_pt_cancel", "domain": "phrase", "lang": "en", "title": "pt", "key": "Cancel", "body": "Cancelar", "tags": ["phrase", "pt"], "aliases": ["Cancel"]}
+{"id": "phrase_pt_error", "domain": "phrase", "lang": "en", "title": "pt", "key": "Error", "body": "Erro", "tags": ["phrase", "pt"], "aliases": ["Error"]}
+{"id": "phrase_pt_failed", "domain": "phrase", "lang": "en", "title": "pt", "key": "Failed", "body": "Falhou", "tags": ["phrase", "pt"], "aliases": ["Failed"]}
+{"id": "phrase_pt_success", "domain": "phrase", "lang": "en", "title": "pt", "key": "Success", "body": "Sucesso", "tags": ["phrase", "pt"], "aliases": ["Success"]}
+{"id": "phrase_pt_loading", "domain": "phrase", "lang": "en", "title": "pt", "key": "Loading", "body": "Carregando", "tags": ["phrase", "pt"], "aliases": ["Loading"]}
+{"id": "phrase_it_hello", "domain": "phrase", "lang": "en", "title": "it", "key": "Hello", "body": "Ciao", "tags": ["phrase", "it"], "aliases": ["Hello"]}
+{"id": "phrase_it_good_morning", "domain": "phrase", "lang": "en", "title": "it", "key": "Good morning", "body": "Buongiorno", "tags": ["phrase", "it"], "aliases": ["Good morning"]}
+{"id": "phrase_it_good_night", "domain": "phrase", "lang": "en", "title": "it", "key": "Good night", "body": "Buonanotte", "tags": ["phrase", "it"], "aliases": ["Good night"]}
+{"id": "phrase_it_thank_you", "domain": "phrase", "lang": "en", "title": "it", "key": "Thank you", "body": "Grazie", "tags": ["phrase", "it"], "aliases": ["Thank you"]}
+{"id": "phrase_it_youre_welcome", "domain": "phrase", "lang": "en", "title": "it", "key": "You're welcome", "body": "Prego", "tags": ["phrase", "it"], "aliases": ["You're welcome"]}
+{"id": "phrase_it_please", "domain": "phrase", "lang": "en", "title": "it", "key": "Please", "body": "Per favore", "tags": ["phrase", "it"], "aliases": ["Please"]}
+{"id": "phrase_it_sorry", "domain": "phrase", "lang": "en", "title": "it", "key": "Sorry", "body": "Scusa", "tags": ["phrase", "it"], "aliases": ["Sorry"]}
+{"id": "phrase_it_yes", "domain": "phrase", "lang": "en", "title": "it", "key": "Yes", "body": "Sì", "tags": ["phrase", "it"], "aliases": ["Yes"]}
+{"id": "phrase_it_no", "domain": "phrase", "lang": "en", "title": "it", "key": "No", "body": "No", "tags": ["phrase", "it"], "aliases": ["No"]}
+{"id": "phrase_it_ok", "domain": "phrase", "lang": "en", "title": "it", "key": "OK", "body": "Va bene", "tags": ["phrase", "it"], "aliases": ["OK"]}
+{"id": "phrase_it_goodbye", "domain": "phrase", "lang": "en", "title": "it", "key": "Goodbye", "body": "Arrivederci", "tags": ["phrase", "it"], "aliases": ["Goodbye"]}
+{"id": "phrase_it_help", "domain": "phrase", "lang": "en", "title": "it", "key": "Help", "body": "Aiuto", "tags": ["phrase", "it"], "aliases": ["Help"]}
+{"id": "phrase_it_open", "domain": "phrase", "lang": "en", "title": "it", "key": "Open", "body": "Apri", "tags": ["phrase", "it"], "aliases": ["Open"]}
+{"id": "phrase_it_close", "domain": "phrase", "lang": "en", "title": "it", "key": "Close", "body": "Chiudi", "tags": ["phrase", "it"], "aliases": ["Close"]}
+{"id": "phrase_it_save", "domain": "phrase", "lang": "en", "title": "it", "key": "Save", "body": "Salva", "tags": ["phrase", "it"], "aliases": ["Save"]}
+{"id": "phrase_it_cancel", "domain": "phrase", "lang": "en", "title": "it", "key": "Cancel", "body": "Annulla", "tags": ["phrase", "it"], "aliases": ["Cancel"]}
+{"id": "phrase_it_error", "domain": "phrase", "lang": "en", "title": "it", "key": "Error", "body": "Errore", "tags": ["phrase", "it"], "aliases": ["Error"]}
+{"id": "phrase_it_failed", "domain": "phrase", "lang": "en", "title": "it", "key": "Failed", "body": "Non riuscito", "tags": ["phrase", "it"], "aliases": ["Failed"]}
+{"id": "phrase_it_success", "domain": "phrase", "lang": "en", "title": "it", "key": "Success", "body": "Riuscito", "tags": ["phrase", "it"], "aliases": ["Success"]}
+{"id": "phrase_it_loading", "domain": "phrase", "lang": "en", "title": "it", "key": "Loading", "body": "Caricamento", "tags": ["phrase", "it"], "aliases": ["Loading"]}
+{"id": "phrase_nl_hello", "domain": "phrase", "lang": "en", "title": "nl", "key": "Hello", "body": "Hallo", "tags": ["phrase", "nl"], "aliases": ["Hello"]}
+{"id": "phrase_nl_good_morning", "domain": "phrase", "lang": "en", "title": "nl", "key": "Good morning", "body": "Goedemorgen", "tags": ["phrase", "nl"], "aliases": ["Good morning"]}
+{"id": "phrase_nl_good_night", "domain": "phrase", "lang": "en", "title": "nl", "key": "Good night", "body": "Goedenacht", "tags": ["phrase", "nl"], "aliases": ["Good night"]}
+{"id": "phrase_nl_thank_you", "domain": "phrase", "lang": "en", "title": "nl", "key": "Thank you", "body": "Dank je", "tags": ["phrase", "nl"], "aliases": ["Thank you"]}
+{"id": "phrase_nl_youre_welcome", "domain": "phrase", "lang": "en", "title": "nl", "key": "You're welcome", "body": "Graag gedaan", "tags": ["phrase", "nl"], "aliases": ["You're welcome"]}
+{"id": "phrase_nl_please", "domain": "phrase", "lang": "en", "title": "nl", "key": "Please", "body": "Alsjeblieft", "tags": ["phrase", "nl"], "aliases": ["Please"]}
+{"id": "phrase_nl_sorry", "domain": "phrase", "lang": "en", "title": "nl", "key": "Sorry", "body": "Sorry", "tags": ["phrase", "nl"], "aliases": ["Sorry"]}
+{"id": "phrase_nl_yes", "domain": "phrase", "lang": "en", "title": "nl", "key": "Yes", "body": "Ja", "tags": ["phrase", "nl"], "aliases": ["Yes"]}
+{"id": "phrase_nl_no", "domain": "phrase", "lang": "en", "title": "nl", "key": "No", "body": "Nee", "tags": ["phrase", "nl"], "aliases": ["No"]}
+{"id": "phrase_nl_ok", "domain": "phrase", "lang": "en", "title": "nl", "key": "OK", "body": "Oké", "tags": ["phrase", "nl"], "aliases": ["OK"]}
+{"id": "phrase_nl_goodbye", "domain": "phrase", "lang": "en", "title": "nl", "key": "Goodbye", "body": "Tot ziens", "tags": ["phrase", "nl"], "aliases": ["Goodbye"]}
+{"id": "phrase_nl_help", "domain": "phrase", "lang": "en", "title": "nl", "key": "Help", "body": "Help", "tags": ["phrase", "nl"], "aliases": ["Help"]}
+{"id": "phrase_nl_open", "domain": "phrase", "lang": "en", "title": "nl", "key": "Open", "body": "Openen", "tags": ["phrase", "nl"], "aliases": ["Open"]}
+{"id": "phrase_nl_close", "domain": "phrase", "lang": "en", "title": "nl", "key": "Close", "body": "Sluiten", "tags": ["phrase", "nl"], "aliases": ["Close"]}
+{"id": "phrase_nl_save", "domain": "phrase", "lang": "en", "title": "nl", "key": "Save", "body": "Opslaan", "tags": ["phrase", "nl"], "aliases": ["Save"]}
+{"id": "phrase_nl_cancel", "domain": "phrase", "lang": "en", "title": "nl", "key": "Cancel", "body": "Annuleren", "tags": ["phrase", "nl"], "aliases": ["Cancel"]}
+{"id": "phrase_nl_error", "domain": "phrase", "lang": "en", "title": "nl", "key": "Error", "body": "Fout", "tags": ["phrase", "nl"], "aliases": ["Error"]}
+{"id": "phrase_nl_failed", "domain": "phrase", "lang": "en", "title": "nl", "key": "Failed", "body": "Mislukt", "tags": ["phrase", "nl"], "aliases": ["Failed"]}
+{"id": "phrase_nl_success", "domain": "phrase", "lang": "en", "title": "nl", "key": "Success", "body": "Gelukt", "tags": ["phrase", "nl"], "aliases": ["Success"]}
+{"id": "phrase_nl_loading", "domain": "phrase", "lang": "en", "title": "nl", "key": "Loading", "body": "Laden", "tags": ["phrase", "nl"], "aliases": ["Loading"]}
+{"id": "phrase_pl_hello", "domain": "phrase", "lang": "en", "title": "pl", "key": "Hello", "body": "Cześć", "tags": ["phrase", "pl"], "aliases": ["Hello"]}
+{"id": "phrase_pl_good_morning", "domain": "phrase", "lang": "en", "title": "pl", "key": "Good morning", "body": "Dzień dobry", "tags": ["phrase", "pl"], "aliases": ["Good morning"]}
+{"id": "phrase_pl_good_night", "domain": "phrase", "lang": "en", "title": "pl", "key": "Good night", "body": "Dobranoc", "tags": ["phrase", "pl"], "aliases": ["Good night"]}
+{"id": "phrase_pl_thank_you", "domain": "phrase", "lang": "en", "title": "pl", "key": "Thank you", "body": "Dziękuję", "tags": ["phrase", "pl"], "aliases": ["Thank you"]}
+{"id": "phrase_pl_youre_welcome", "domain": "phrase", "lang": "en", "title": "pl", "key": "You're welcome", "body": "Nie ma za co", "tags": ["phrase", "pl"], "aliases": ["You're welcome"]}
+{"id": "phrase_pl_please", "domain": "phrase", "lang": "en", "title": "pl", "key": "Please", "body": "Proszę", "tags": ["phrase", "pl"], "aliases": ["Please"]}
+{"id": "phrase_pl_sorry", "domain": "phrase", "lang": "en", "title": "pl", "key": "Sorry", "body": "Przepraszam", "tags": ["phrase", "pl"], "aliases": ["Sorry"]}
+{"id": "phrase_pl_yes", "domain": "phrase", "lang": "en", "title": "pl", "key": "Yes", "body": "Tak", "tags": ["phrase", "pl"], "aliases": ["Yes"]}
+{"id": "phrase_pl_no", "domain": "phrase", "lang": "en", "title": "pl", "key": "No", "body": "Nie", "tags": ["phrase", "pl"], "aliases": ["No"]}
+{"id": "phrase_pl_ok", "domain": "phrase", "lang": "en", "title": "pl", "key": "OK", "body": "Dobrze", "tags": ["phrase", "pl"], "aliases": ["OK"]}
+{"id": "phrase_pl_goodbye", "domain": "phrase", "lang": "en", "title": "pl", "key": "Goodbye", "body": "Do widzenia", "tags": ["phrase", "pl"], "aliases": ["Goodbye"]}
+{"id": "phrase_pl_help", "domain": "phrase", "lang": "en", "title": "pl", "key": "Help", "body": "Pomoc", "tags": ["phrase", "pl"], "aliases": ["Help"]}
+{"id": "phrase_pl_open", "domain": "phrase", "lang": "en", "title": "pl", "key": "Open", "body": "Otwórz", "tags": ["phrase", "pl"], "aliases": ["Open"]}
+{"id": "phrase_pl_close", "domain": "phrase", "lang": "en", "title": "pl", "key": "Close", "body": "Zamknij", "tags": ["phrase", "pl"], "aliases": ["Close"]}
+{"id": "phrase_pl_save", "domain": "phrase", "lang": "en", "title": "pl", "key": "Save", "body": "Zapisz", "tags": ["phrase", "pl"], "aliases": ["Save"]}
+{"id": "phrase_pl_cancel", "domain": "phrase", "lang": "en", "title": "pl", "key": "Cancel", "body": "Anuluj", "tags": ["phrase", "pl"], "aliases": ["Cancel"]}
+{"id": "phrase_pl_error", "domain": "phrase", "lang": "en", "title": "pl", "key": "Error", "body": "Błąd", "tags": ["phrase", "pl"], "aliases": ["Error"]}
+{"id": "phrase_pl_failed", "domain": "phrase", "lang": "en", "title": "pl", "key": "Failed", "body": "Niepowodzenie", "tags": ["phrase", "pl"], "aliases": ["Failed"]}
+{"id": "phrase_pl_success", "domain": "phrase", "lang": "en", "title": "pl", "key": "Success", "body": "Sukces", "tags": ["phrase", "pl"], "aliases": ["Success"]}
+{"id": "phrase_pl_loading", "domain": "phrase", "lang": "en", "title": "pl", "key": "Loading", "body": "Ładowanie", "tags": ["phrase", "pl"], "aliases": ["Loading"]}
+{"id": "phrase_cs_hello", "domain": "phrase", "lang": "en", "title": "cs", "key": "Hello", "body": "Ahoj", "tags": ["phrase", "cs"], "aliases": ["Hello"]}
+{"id": "phrase_cs_good_morning", "domain": "phrase", "lang": "en", "title": "cs", "key": "Good morning", "body": "Dobré ráno", "tags": ["phrase", "cs"], "aliases": ["Good morning"]}
+{"id": "phrase_cs_good_night", "domain": "phrase", "lang": "en", "title": "cs", "key": "Good night", "body": "Dobrou noc", "tags": ["phrase", "cs"], "aliases": ["Good night"]}
+{"id": "phrase_cs_thank_you", "domain": "phrase", "lang": "en", "title": "cs", "key": "Thank you", "body": "Děkuji", "tags": ["phrase", "cs"], "aliases": ["Thank you"]}
+{"id": "phrase_cs_youre_welcome", "domain": "phrase", "lang": "en", "title": "cs", "key": "You're welcome", "body": "Není zač", "tags": ["phrase", "cs"], "aliases": ["You're welcome"]}
+{"id": "phrase_cs_please", "domain": "phrase", "lang": "en", "title": "cs", "key": "Please", "body": "Prosím", "tags": ["phrase", "cs"], "aliases": ["Please"]}
+{"id": "phrase_cs_sorry", "domain": "phrase", "lang": "en", "title": "cs", "key": "Sorry", "body": "Promiňte", "tags": ["phrase", "cs"], "aliases": ["Sorry"]}
+{"id": "phrase_cs_yes", "domain": "phrase", "lang": "en", "title": "cs", "key": "Yes", "body": "Ano", "tags": ["phrase", "cs"], "aliases": ["Yes"]}
+{"id": "phrase_cs_no", "domain": "phrase", "lang": "en", "title": "cs", "key": "No", "body": "Ne", "tags": ["phrase", "cs"], "aliases": ["No"]}
+{"id": "phrase_cs_ok", "domain": "phrase", "lang": "en", "title": "cs", "key": "OK", "body": "Dobře", "tags": ["phrase", "cs"], "aliases": ["OK"]}
+{"id": "phrase_cs_goodbye", "domain": "phrase", "lang": "en", "title": "cs", "key": "Goodbye", "body": "Na shledanou", "tags": ["phrase", "cs"], "aliases": ["Goodbye"]}
+{"id": "phrase_cs_help", "domain": "phrase", "lang": "en", "title": "cs", "key": "Help", "body": "Nápověda", "tags": ["phrase", "cs"], "aliases": ["Help"]}
+{"id": "phrase_cs_open", "domain": "phrase", "lang": "en", "title": "cs", "key": "Open", "body": "Otevřít", "tags": ["phrase", "cs"], "aliases": ["Open"]}
+{"id": "phrase_cs_close", "domain": "phrase", "lang": "en", "title": "cs", "key": "Close", "body": "Zavřít", "tags": ["phrase", "cs"], "aliases": ["Close"]}
+{"id": "phrase_cs_save", "domain": "phrase", "lang": "en", "title": "cs", "key": "Save", "body": "Uložit", "tags": ["phrase", "cs"], "aliases": ["Save"]}
+{"id": "phrase_cs_cancel", "domain": "phrase", "lang": "en", "title": "cs", "key": "Cancel", "body": "Zrušit", "tags": ["phrase", "cs"], "aliases": ["Cancel"]}
+{"id": "phrase_cs_error", "domain": "phrase", "lang": "en", "title": "cs", "key": "Error", "body": "Chyba", "tags": ["phrase", "cs"], "aliases": ["Error"]}
+{"id": "phrase_cs_failed", "domain": "phrase", "lang": "en", "title": "cs", "key": "Failed", "body": "Selhalo", "tags": ["phrase", "cs"], "aliases": ["Failed"]}
+{"id": "phrase_cs_success", "domain": "phrase", "lang": "en", "title": "cs", "key": "Success", "body": "Úspěch", "tags": ["phrase", "cs"], "aliases": ["Success"]}
+{"id": "phrase_cs_loading", "domain": "phrase", "lang": "en", "title": "cs", "key": "Loading", "body": "Načítání", "tags": ["phrase", "cs"], "aliases": ["Loading"]}
+{"id": "phrase_ro_hello", "domain": "phrase", "lang": "en", "title": "ro", "key": "Hello", "body": "Salut", "tags": ["phrase", "ro"], "aliases": ["Hello"]}
+{"id": "phrase_ro_good_morning", "domain": "phrase", "lang": "en", "title": "ro", "key": "Good morning", "body": "Bună dimineața", "tags": ["phrase", "ro"], "aliases": ["Good morning"]}
+{"id": "phrase_ro_good_night", "domain": "phrase", "lang": "en", "title": "ro", "key": "Good night", "body": "Noapte bună", "tags": ["phrase", "ro"], "aliases": ["Good night"]}
+{"id": "phrase_ro_thank_you", "domain": "phrase", "lang": "en", "title": "ro", "key": "Thank you", "body": "Mulțumesc", "tags": ["phrase", "ro"], "aliases": ["Thank you"]}
+{"id": "phrase_ro_youre_welcome", "domain": "phrase", "lang": "en", "title": "ro", "key": "You're welcome", "body": "Cu plăcere", "tags": ["phrase", "ro"], "aliases": ["You're welcome"]}
+{"id": "phrase_ro_please", "domain": "phrase", "lang": "en", "title": "ro", "key": "Please", "body": "Te rog", "tags": ["phrase", "ro"], "aliases": ["Please"]}
+{"id": "phrase_ro_sorry", "domain": "phrase", "lang": "en", "title": "ro", "key": "Sorry", "body": "Îmi pare rău", "tags": ["phrase", "ro"], "aliases": ["Sorry"]}
+{"id": "phrase_ro_yes", "domain": "phrase", "lang": "en", "title": "ro", "key": "Yes", "body": "Da", "tags": ["phrase", "ro"], "aliases": ["Yes"]}
+{"id": "phrase_ro_no", "domain": "phrase", "lang": "en", "title": "ro", "key": "No", "body": "Nu", "tags": ["phrase", "ro"], "aliases": ["No"]}
+{"id": "phrase_ro_ok", "domain": "phrase", "lang": "en", "title": "ro", "key": "OK", "body": "Bine", "tags": ["phrase", "ro"], "aliases": ["OK"]}
+{"id": "phrase_ro_goodbye", "domain": "phrase", "lang": "en", "title": "ro", "key": "Goodbye", "body": "La revedere", "tags": ["phrase", "ro"], "aliases": ["Goodbye"]}
+{"id": "phrase_ro_help", "domain": "phrase", "lang": "en", "title": "ro", "key": "Help", "body": "Ajutor", "tags": ["phrase", "ro"], "aliases": ["Help"]}
+{"id": "phrase_ro_open", "domain": "phrase", "lang": "en", "title": "ro", "key": "Open", "body": "Deschide", "tags": ["phrase", "ro"], "aliases": ["Open"]}
+{"id": "phrase_ro_close", "domain": "phrase", "lang": "en", "title": "ro", "key": "Close", "body": "Închide", "tags": ["phrase", "ro"], "aliases": ["Close"]}
+{"id": "phrase_ro_save", "domain": "phrase", "lang": "en", "title": "ro", "key": "Save", "body": "Salvează", "tags": ["phrase", "ro"], "aliases": ["Save"]}
+{"id": "phrase_ro_cancel", "domain": "phrase", "lang": "en", "title": "ro", "key": "Cancel", "body": "Anulează", "tags": ["phrase", "ro"], "aliases": ["Cancel"]}
+{"id": "phrase_ro_error", "domain": "phrase", "lang": "en", "title": "ro", "key": "Error", "body": "Eroare", "tags": ["phrase", "ro"], "aliases": ["Error"]}
+{"id": "phrase_ro_failed", "domain": "phrase", "lang": "en", "title": "ro", "key": "Failed", "body": "Eșuat", "tags": ["phrase", "ro"], "aliases": ["Failed"]}
+{"id": "phrase_ro_success", "domain": "phrase", "lang": "en", "title": "ro", "key": "Success", "body": "Succes", "tags": ["phrase", "ro"], "aliases": ["Success"]}
+{"id": "phrase_ro_loading", "domain": "phrase", "lang": "en", "title": "ro", "key": "Loading", "body": "Se încarcă", "tags": ["phrase", "ro"], "aliases": ["Loading"]}
+{"id": "phrase_hu_hello", "domain": "phrase", "lang": "en", "title": "hu", "key": "Hello", "body": "Szia", "tags": ["phrase", "hu"], "aliases": ["Hello"]}
+{"id": "phrase_hu_good_morning", "domain": "phrase", "lang": "en", "title": "hu", "key": "Good morning", "body": "Jó reggelt", "tags": ["phrase", "hu"], "aliases": ["Good morning"]}
+{"id": "phrase_hu_good_night", "domain": "phrase", "lang": "en", "title": "hu", "key": "Good night", "body": "Jó éjszakát", "tags": ["phrase", "hu"], "aliases": ["Good night"]}
+{"id": "phrase_hu_thank_you", "domain": "phrase", "lang": "en", "title": "hu", "key": "Thank you", "body": "Köszönöm", "tags": ["phrase", "hu"], "aliases": ["Thank you"]}
+{"id": "phrase_hu_youre_welcome", "domain": "phrase", "lang": "en", "title": "hu", "key": "You're welcome", "body": "Szívesen", "tags": ["phrase", "hu"], "aliases": ["You're welcome"]}
+{"id": "phrase_hu_please", "domain": "phrase", "lang": "en", "title": "hu", "key": "Please", "body": "Kérem", "tags": ["phrase", "hu"], "aliases": ["Please"]}
+{"id": "phrase_hu_sorry", "domain": "phrase", "lang": "en", "title": "hu", "key": "Sorry", "body": "Bocsánat", "tags": ["phrase", "hu"], "aliases": ["Sorry"]}
+{"id": "phrase_hu_yes", "domain": "phrase", "lang": "en", "title": "hu", "key": "Yes", "body": "Igen", "tags": ["phrase", "hu"], "aliases": ["Yes"]}
+{"id": "phrase_hu_no", "domain": "phrase", "lang": "en", "title": "hu", "key": "No", "body": "Nem", "tags": ["phrase", "hu"], "aliases": ["No"]}
+{"id": "phrase_hu_ok", "domain": "phrase", "lang": "en", "title": "hu", "key": "OK", "body": "Rendben", "tags": ["phrase", "hu"], "aliases": ["OK"]}
+{"id": "phrase_hu_goodbye", "domain": "phrase", "lang": "en", "title": "hu", "key": "Goodbye", "body": "Viszlát", "tags": ["phrase", "hu"], "aliases": ["Goodbye"]}
+{"id": "phrase_hu_help", "domain": "phrase", "lang": "en", "title": "hu", "key": "Help", "body": "Súgó", "tags": ["phrase", "hu"], "aliases": ["Help"]}
+{"id": "phrase_hu_open", "domain": "phrase", "lang": "en", "title": "hu", "key": "Open", "body": "Megnyitás", "tags": ["phrase", "hu"], "aliases": ["Open"]}
+{"id": "phrase_hu_close", "domain": "phrase", "lang": "en", "title": "hu", "key": "Close", "body": "Bezárás", "tags": ["phrase", "hu"], "aliases": ["Close"]}
+{"id": "phrase_hu_save", "domain": "phrase", "lang": "en", "title": "hu", "key": "Save", "body": "Mentés", "tags": ["phrase", "hu"], "aliases": ["Save"]}
+{"id": "phrase_hu_cancel", "domain": "phrase", "lang": "en", "title": "hu", "key": "Cancel", "body": "Mégse", "tags": ["phrase", "hu"], "aliases": ["Cancel"]}
+{"id": "phrase_hu_error", "domain": "phrase", "lang": "en", "title": "hu", "key": "Error", "body": "Hiba", "tags": ["phrase", "hu"], "aliases": ["Error"]}
+{"id": "phrase_hu_failed", "domain": "phrase", "lang": "en", "title": "hu", "key": "Failed", "body": "Sikertelen", "tags": ["phrase", "hu"], "aliases": ["Failed"]}
+{"id": "phrase_hu_success", "domain": "phrase", "lang": "en", "title": "hu", "key": "Success", "body": "Sikeres", "tags": ["phrase", "hu"], "aliases": ["Success"]}
+{"id": "phrase_hu_loading", "domain": "phrase", "lang": "en", "title": "hu", "key": "Loading", "body": "Betöltés", "tags": ["phrase", "hu"], "aliases": ["Loading"]}
+{"id": "phrase_el_hello", "domain": "phrase", "lang": "en", "title": "el", "key": "Hello", "body": "Γεια σου", "tags": ["phrase", "el"], "aliases": ["Hello"]}
+{"id": "phrase_el_good_morning", "domain": "phrase", "lang": "en", "title": "el", "key": "Good morning", "body": "Καλημέρα", "tags": ["phrase", "el"], "aliases": ["Good morning"]}
+{"id": "phrase_el_good_night", "domain": "phrase", "lang": "en", "title": "el", "key": "Good night", "body": "Καληνύχτα", "tags": ["phrase", "el"], "aliases": ["Good night"]}
+{"id": "phrase_el_thank_you", "domain": "phrase", "lang": "en", "title": "el", "key": "Thank you", "body": "Ευχαριστώ", "tags": ["phrase", "el"], "aliases": ["Thank you"]}
+{"id": "phrase_el_youre_welcome", "domain": "phrase", "lang": "en", "title": "el", "key": "You're welcome", "body": "Παρακαλώ", "tags": ["phrase", "el"], "aliases": ["You're welcome"]}
+{"id": "phrase_el_please", "domain": "phrase", "lang": "en", "title": "el", "key": "Please", "body": "Σε παρακαλώ", "tags": ["phrase", "el"], "aliases": ["Please"]}
+{"id": "phrase_el_sorry", "domain": "phrase", "lang": "en", "title": "el", "key": "Sorry", "body": "Συγγνώμη", "tags": ["phrase", "el"], "aliases": ["Sorry"]}
+{"id": "phrase_el_yes", "domain": "phrase", "lang": "en", "title": "el", "key": "Yes", "body": "Ναι", "tags": ["phrase", "el"], "aliases": ["Yes"]}
+{"id": "phrase_el_no", "domain": "phrase", "lang": "en", "title": "el", "key": "No", "body": "Όχι", "tags": ["phrase", "el"], "aliases": ["No"]}
+{"id": "phrase_el_ok", "domain": "phrase", "lang": "en", "title": "el", "key": "OK", "body": "Εντάξει", "tags": ["phrase", "el"], "aliases": ["OK"]}
+{"id": "phrase_el_goodbye", "domain": "phrase", "lang": "en", "title": "el", "key": "Goodbye", "body": "Αντίο", "tags": ["phrase", "el"], "aliases": ["Goodbye"]}
+{"id": "phrase_el_help", "domain": "phrase", "lang": "en", "title": "el", "key": "Help", "body": "Βοήθεια", "tags": ["phrase", "el"], "aliases": ["Help"]}
+{"id": "phrase_el_open", "domain": "phrase", "lang": "en", "title": "el", "key": "Open", "body": "Άνοιγμα", "tags": ["phrase", "el"], "aliases": ["Open"]}
+{"id": "phrase_el_close", "domain": "phrase", "lang": "en", "title": "el", "key": "Close", "body": "Κλείσιμο", "tags": ["phrase", "el"], "aliases": ["Close"]}
+{"id": "phrase_el_save", "domain": "phrase", "lang": "en", "title": "el", "key": "Save", "body": "Αποθήκευση", "tags": ["phrase", "el"], "aliases": ["Save"]}
+{"id": "phrase_el_cancel", "domain": "phrase", "lang": "en", "title": "el", "key": "Cancel", "body": "Ακύρωση", "tags": ["phrase", "el"], "aliases": ["Cancel"]}
+{"id": "phrase_el_error", "domain": "phrase", "lang": "en", "title": "el", "key": "Error", "body": "Σφάλμα", "tags": ["phrase", "el"], "aliases": ["Error"]}
+{"id": "phrase_el_failed", "domain": "phrase", "lang": "en", "title": "el", "key": "Failed", "body": "Απέτυχε", "tags": ["phrase", "el"], "aliases": ["Failed"]}
+{"id": "phrase_el_success", "domain": "phrase", "lang": "en", "title": "el", "key": "Success", "body": "Επιτυχία", "tags": ["phrase", "el"], "aliases": ["Success"]}
+{"id": "phrase_el_loading", "domain": "phrase", "lang": "en", "title": "el", "key": "Loading", "body": "Φόρτωση", "tags": ["phrase", "el"], "aliases": ["Loading"]}
+{"id": "phrase_tr_hello", "domain": "phrase", "lang": "en", "title": "tr", "key": "Hello", "body": "Merhaba", "tags": ["phrase", "tr"], "aliases": ["Hello"]}
+{"id": "phrase_tr_good_morning", "domain": "phrase", "lang": "en", "title": "tr", "key": "Good morning", "body": "Günaydın", "tags": ["phrase", "tr"], "aliases": ["Good morning"]}
+{"id": "phrase_tr_good_night", "domain": "phrase", "lang": "en", "title": "tr", "key": "Good night", "body": "İyi geceler", "tags": ["phrase", "tr"], "aliases": ["Good night"]}
+{"id": "phrase_tr_thank_you", "domain": "phrase", "lang": "en", "title": "tr", "key": "Thank you", "body": "Teşekkürler", "tags": ["phrase", "tr"], "aliases": ["Thank you"]}
+{"id": "phrase_tr_youre_welcome", "domain": "phrase", "lang": "en", "title": "tr", "key": "You're welcome", "body": "Rica ederim", "tags": ["phrase", "tr"], "aliases": ["You're welcome"]}
+{"id": "phrase_tr_please", "domain": "phrase", "lang": "en", "title": "tr", "key": "Please", "body": "Lütfen", "tags": ["phrase", "tr"], "aliases": ["Please"]}
+{"id": "phrase_tr_sorry", "domain": "phrase", "lang": "en", "title": "tr", "key": "Sorry", "body": "Özür dilerim", "tags": ["phrase", "tr"], "aliases": ["Sorry"]}
+{"id": "phrase_tr_yes", "domain": "phrase", "lang": "en", "title": "tr", "key": "Yes", "body": "Evet", "tags": ["phrase", "tr"], "aliases": ["Yes"]}
+{"id": "phrase_tr_no", "domain": "phrase", "lang": "en", "title": "tr", "key": "No", "body": "Hayır", "tags": ["phrase", "tr"], "aliases": ["No"]}
+{"id": "phrase_tr_ok", "domain": "phrase", "lang": "en", "title": "tr", "key": "OK", "body": "Tamam", "tags": ["phrase", "tr"], "aliases": ["OK"]}
+{"id": "phrase_tr_goodbye", "domain": "phrase", "lang": "en", "title": "tr", "key": "Goodbye", "body": "Hoşça kal", "tags": ["phrase", "tr"], "aliases": ["Goodbye"]}
+{"id": "phrase_tr_help", "domain": "phrase", "lang": "en", "title": "tr", "key": "Help", "body": "Yardım", "tags": ["phrase", "tr"], "aliases": ["Help"]}
+{"id": "phrase_tr_open", "domain": "phrase", "lang": "en", "title": "tr", "key": "Open", "body": "Aç", "tags": ["phrase", "tr"], "aliases": ["Open"]}
+{"id": "phrase_tr_close", "domain": "phrase", "lang": "en", "title": "tr", "key": "Close", "body": "Kapat", "tags": ["phrase", "tr"], "aliases": ["Close"]}
+{"id": "phrase_tr_save", "domain": "phrase", "lang": "en", "title": "tr", "key": "Save", "body": "Kaydet", "tags": ["phrase", "tr"], "aliases": ["Save"]}
+{"id": "phrase_tr_cancel", "domain": "phrase", "lang": "en", "title": "tr", "key": "Cancel", "body": "İptal", "tags": ["phrase", "tr"], "aliases": ["Cancel"]}
+{"id": "phrase_tr_error", "domain": "phrase", "lang": "en", "title": "tr", "key": "Error", "body": "Hata", "tags": ["phrase", "tr"], "aliases": ["Error"]}
+{"id": "phrase_tr_failed", "domain": "phrase", "lang": "en", "title": "tr", "key": "Failed", "body": "Başarısız", "tags": ["phrase", "tr"], "aliases": ["Failed"]}
+{"id": "phrase_tr_success", "domain": "phrase", "lang": "en", "title": "tr", "key": "Success", "body": "Başarılı", "tags": ["phrase", "tr"], "aliases": ["Success"]}
+{"id": "phrase_tr_loading", "domain": "phrase", "lang": "en", "title": "tr", "key": "Loading", "body": "Yükleniyor", "tags": ["phrase", "tr"], "aliases": ["Loading"]}
+{"id": "phrase_ar_hello", "domain": "phrase", "lang": "en", "title": "ar", "key": "Hello", "body": "مرحبا", "tags": ["phrase", "ar"], "aliases": ["Hello"]}
+{"id": "phrase_ar_good_morning", "domain": "phrase", "lang": "en", "title": "ar", "key": "Good morning", "body": "صباح الخير", "tags": ["phrase", "ar"], "aliases": ["Good morning"]}
+{"id": "phrase_ar_good_night", "domain": "phrase", "lang": "en", "title": "ar", "key": "Good night", "body": "تصبح على خير", "tags": ["phrase", "ar"], "aliases": ["Good night"]}
+{"id": "phrase_ar_thank_you", "domain": "phrase", "lang": "en", "title": "ar", "key": "Thank you", "body": "شكرا", "tags": ["phrase", "ar"], "aliases": ["Thank you"]}
+{"id": "phrase_ar_youre_welcome", "domain": "phrase", "lang": "en", "title": "ar", "key": "You're welcome", "body": "عفوا", "tags": ["phrase", "ar"], "aliases": ["You're welcome"]}
+{"id": "phrase_ar_please", "domain": "phrase", "lang": "en", "title": "ar", "key": "Please", "body": "من فضلك", "tags": ["phrase", "ar"], "aliases": ["Please"]}
+{"id": "phrase_ar_sorry", "domain": "phrase", "lang": "en", "title": "ar", "key": "Sorry", "body": "آسف", "tags": ["phrase", "ar"], "aliases": ["Sorry"]}
+{"id": "phrase_ar_yes", "domain": "phrase", "lang": "en", "title": "ar", "key": "Yes", "body": "نعم", "tags": ["phrase", "ar"], "aliases": ["Yes"]}
+{"id": "phrase_ar_no", "domain": "phrase", "lang": "en", "title": "ar", "key": "No", "body": "لا", "tags": ["phrase", "ar"], "aliases": ["No"]}
+{"id": "phrase_ar_ok", "domain": "phrase", "lang": "en", "title": "ar", "key": "OK", "body": "حسنا", "tags": ["phrase", "ar"], "aliases": ["OK"]}
+{"id": "phrase_ar_goodbye", "domain": "phrase", "lang": "en", "title": "ar", "key": "Goodbye", "body": "وداعا", "tags": ["phrase", "ar"], "aliases": ["Goodbye"]}
+{"id": "phrase_ar_help", "domain": "phrase", "lang": "en", "title": "ar", "key": "Help", "body": "مساعدة", "tags": ["phrase", "ar"], "aliases": ["Help"]}
+{"id": "phrase_ar_open", "domain": "phrase", "lang": "en", "title": "ar", "key": "Open", "body": "فتح", "tags": ["phrase", "ar"], "aliases": ["Open"]}
+{"id": "phrase_ar_close", "domain": "phrase", "lang": "en", "title": "ar", "key": "Close", "body": "إغلاق", "tags": ["phrase", "ar"], "aliases": ["Close"]}
+{"id": "phrase_ar_save", "domain": "phrase", "lang": "en", "title": "ar", "key": "Save", "body": "حفظ", "tags": ["phrase", "ar"], "aliases": ["Save"]}
+{"id": "phrase_ar_cancel", "domain": "phrase", "lang": "en", "title": "ar", "key": "Cancel", "body": "إلغاء", "tags": ["phrase", "ar"], "aliases": ["Cancel"]}
+{"id": "phrase_ar_error", "domain": "phrase", "lang": "en", "title": "ar", "key": "Error", "body": "خطأ", "tags": ["phrase", "ar"], "aliases": ["Error"]}
+{"id": "phrase_ar_failed", "domain": "phrase", "lang": "en", "title": "ar", "key": "Failed", "body": "فشل", "tags": ["phrase", "ar"], "aliases": ["Failed"]}
+{"id": "phrase_ar_success", "domain": "phrase", "lang": "en", "title": "ar", "key": "Success", "body": "نجاح", "tags": ["phrase", "ar"], "aliases": ["Success"]}
+{"id": "phrase_ar_loading", "domain": "phrase", "lang": "en", "title": "ar", "key": "Loading", "body": "جارٍ التحميل", "tags": ["phrase", "ar"], "aliases": ["Loading"]}
+{"id": "phrase_fa_hello", "domain": "phrase", "lang": "en", "title": "fa", "key": "Hello", "body": "سلام", "tags": ["phrase", "fa"], "aliases": ["Hello"]}
+{"id": "phrase_fa_good_morning", "domain": "phrase", "lang": "en", "title": "fa", "key": "Good morning", "body": "صبح بخیر", "tags": ["phrase", "fa"], "aliases": ["Good morning"]}
+{"id": "phrase_fa_good_night", "domain": "phrase", "lang": "en", "title": "fa", "key": "Good night", "body": "شب بخیر", "tags": ["phrase", "fa"], "aliases": ["Good night"]}
+{"id": "phrase_fa_thank_you", "domain": "phrase", "lang": "en", "title": "fa", "key": "Thank you", "body": "متشکرم", "tags": ["phrase", "fa"], "aliases": ["Thank you"]}
+{"id": "phrase_fa_youre_welcome", "domain": "phrase", "lang": "en", "title": "fa", "key": "You're welcome", "body": "خواهش می‌کنم", "tags": ["phrase", "fa"], "aliases": ["You're welcome"]}
+{"id": "phrase_fa_please", "domain": "phrase", "lang": "en", "title": "fa", "key": "Please", "body": "لطفا", "tags": ["phrase", "fa"], "aliases": ["Please"]}
+{"id": "phrase_fa_sorry", "domain": "phrase", "lang": "en", "title": "fa", "key": "Sorry", "body": "متأسفم", "tags": ["phrase", "fa"], "aliases": ["Sorry"]}
+{"id": "phrase_fa_yes", "domain": "phrase", "lang": "en", "title": "fa", "key": "Yes", "body": "بله", "tags": ["phrase", "fa"], "aliases": ["Yes"]}
+{"id": "phrase_fa_no", "domain": "phrase", "lang": "en", "title": "fa", "key": "No", "body": "خیر", "tags": ["phrase", "fa"], "aliases": ["No"]}
+{"id": "phrase_fa_ok", "domain": "phrase", "lang": "en", "title": "fa", "key": "OK", "body": "باشه", "tags": ["phrase", "fa"], "aliases": ["OK"]}
+{"id": "phrase_fa_goodbye", "domain": "phrase", "lang": "en", "title": "fa", "key": "Goodbye", "body": "خداحافظ", "tags": ["phrase", "fa"], "aliases": ["Goodbye"]}
+{"id": "phrase_fa_help", "domain": "phrase", "lang": "en", "title": "fa", "key": "Help", "body": "راهنما", "tags": ["phrase", "fa"], "aliases": ["Help"]}
+{"id": "phrase_fa_open", "domain": "phrase", "lang": "en", "title": "fa", "key": "Open", "body": "باز کردن", "tags": ["phrase", "fa"], "aliases": ["Open"]}
+{"id": "phrase_fa_close", "domain": "phrase", "lang": "en", "title": "fa", "key": "Close", "body": "بستن", "tags": ["phrase", "fa"], "aliases": ["Close"]}
+{"id": "phrase_fa_save", "domain": "phrase", "lang": "en", "title": "fa", "key": "Save", "body": "ذخیره", "tags": ["phrase", "fa"], "aliases": ["Save"]}
+{"id": "phrase_fa_cancel", "domain": "phrase", "lang": "en", "title": "fa", "key": "Cancel", "body": "لغو", "tags": ["phrase", "fa"], "aliases": ["Cancel"]}
+{"id": "phrase_fa_error", "domain": "phrase", "lang": "en", "title": "fa", "key": "Error", "body": "خطا", "tags": ["phrase", "fa"], "aliases": ["Error"]}
+{"id": "phrase_fa_failed", "domain": "phrase", "lang": "en", "title": "fa", "key": "Failed", "body": "ناموفق", "tags": ["phrase", "fa"], "aliases": ["Failed"]}
+{"id": "phrase_fa_success", "domain": "phrase", "lang": "en", "title": "fa", "key": "Success", "body": "موفق", "tags": ["phrase", "fa"], "aliases": ["Success"]}
+{"id": "phrase_fa_loading", "domain": "phrase", "lang": "en", "title": "fa", "key": "Loading", "body": "در حال بارگذاری", "tags": ["phrase", "fa"], "aliases": ["Loading"]}
+{"id": "phrase_he_hello", "domain": "phrase", "lang": "en", "title": "he", "key": "Hello", "body": "שלום", "tags": ["phrase", "he"], "aliases": ["Hello"]}
+{"id": "phrase_he_good_morning", "domain": "phrase", "lang": "en", "title": "he", "key": "Good morning", "body": "בוקר טוב", "tags": ["phrase", "he"], "aliases": ["Good morning"]}
+{"id": "phrase_he_good_night", "domain": "phrase", "lang": "en", "title": "he", "key": "Good night", "body": "לילה טוב", "tags": ["phrase", "he"], "aliases": ["Good night"]}
+{"id": "phrase_he_thank_you", "domain": "phrase", "lang": "en", "title": "he", "key": "Thank you", "body": "תודה", "tags": ["phrase", "he"], "aliases": ["Thank you"]}
+{"id": "phrase_he_youre_welcome", "domain": "phrase", "lang": "en", "title": "he", "key": "You're welcome", "body": "על לא דבר", "tags": ["phrase", "he"], "aliases": ["You're welcome"]}
+{"id": "phrase_he_please", "domain": "phrase", "lang": "en", "title": "he", "key": "Please", "body": "בבקשה", "tags": ["phrase", "he"], "aliases": ["Please"]}
+{"id": "phrase_he_sorry", "domain": "phrase", "lang": "en", "title": "he", "key": "Sorry", "body": "סליחה", "tags": ["phrase", "he"], "aliases": ["Sorry"]}
+{"id": "phrase_he_yes", "domain": "phrase", "lang": "en", "title": "he", "key": "Yes", "body": "כן", "tags": ["phrase", "he"], "aliases": ["Yes"]}
+{"id": "phrase_he_no", "domain": "phrase", "lang": "en", "title": "he", "key": "No", "body": "לא", "tags": ["phrase", "he"], "aliases": ["No"]}
+{"id": "phrase_he_ok", "domain": "phrase", "lang": "en", "title": "he", "key": "OK", "body": "בסדר", "tags": ["phrase", "he"], "aliases": ["OK"]}
+{"id": "phrase_he_goodbye", "domain": "phrase", "lang": "en", "title": "he", "key": "Goodbye", "body": "להתראות", "tags": ["phrase", "he"], "aliases": ["Goodbye"]}
+{"id": "phrase_he_help", "domain": "phrase", "lang": "en", "title": "he", "key": "Help", "body": "עזרה", "tags": ["phrase", "he"], "aliases": ["Help"]}
+{"id": "phrase_he_open", "domain": "phrase", "lang": "en", "title": "he", "key": "Open", "body": "פתח", "tags": ["phrase", "he"], "aliases": ["Open"]}
+{"id": "phrase_he_close", "domain": "phrase", "lang": "en", "title": "he", "key": "Close", "body": "סגור", "tags": ["phrase", "he"], "aliases": ["Close"]}
+{"id": "phrase_he_save", "domain": "phrase", "lang": "en", "title": "he", "key": "Save", "body": "שמור", "tags": ["phrase", "he"], "aliases": ["Save"]}
+{"id": "phrase_he_cancel", "domain": "phrase", "lang": "en", "title": "he", "key": "Cancel", "body": "ביטול", "tags": ["phrase", "he"], "aliases": ["Cancel"]}
+{"id": "phrase_he_error", "domain": "phrase", "lang": "en", "title": "he", "key": "Error", "body": "שגיאה", "tags": ["phrase", "he"], "aliases": ["Error"]}
+{"id": "phrase_he_failed", "domain": "phrase", "lang": "en", "title": "he", "key": "Failed", "body": "נכשל", "tags": ["phrase", "he"], "aliases": ["Failed"]}
+{"id": "phrase_he_success", "domain": "phrase", "lang": "en", "title": "he", "key": "Success", "body": "הצלחה", "tags": ["phrase", "he"], "aliases": ["Success"]}
+{"id": "phrase_he_loading", "domain": "phrase", "lang": "en", "title": "he", "key": "Loading", "body": "טוען", "tags": ["phrase", "he"], "aliases": ["Loading"]}
+{"id": "phrase_hi_hello", "domain": "phrase", "lang": "en", "title": "hi", "key": "Hello", "body": "नमस्ते", "tags": ["phrase", "hi"], "aliases": ["Hello"]}
+{"id": "phrase_hi_good_morning", "domain": "phrase", "lang": "en", "title": "hi", "key": "Good morning", "body": "सुप्रभात", "tags": ["phrase", "hi"], "aliases": ["Good morning"]}
+{"id": "phrase_hi_good_night", "domain": "phrase", "lang": "en", "title": "hi", "key": "Good night", "body": "शुभ रात्रि", "tags": ["phrase", "hi"], "aliases": ["Good night"]}
+{"id": "phrase_hi_thank_you", "domain": "phrase", "lang": "en", "title": "hi", "key": "Thank you", "body": "धन्यवाद", "tags": ["phrase", "hi"], "aliases": ["Thank you"]}
+{"id": "phrase_hi_youre_welcome", "domain": "phrase", "lang": "en", "title": "hi", "key": "You're welcome", "body": "आपका स्वागत है", "tags": ["phrase", "hi"], "aliases": ["You're welcome"]}
+{"id": "phrase_hi_please", "domain": "phrase", "lang": "en", "title": "hi", "key": "Please", "body": "कृपया", "tags": ["phrase", "hi"], "aliases": ["Please"]}
+{"id": "phrase_hi_sorry", "domain": "phrase", "lang": "en", "title": "hi", "key": "Sorry", "body": "क्षमा करें", "tags": ["phrase", "hi"], "aliases": ["Sorry"]}
+{"id": "phrase_hi_yes", "domain": "phrase", "lang": "en", "title": "hi", "key": "Yes", "body": "हाँ", "tags": ["phrase", "hi"], "aliases": ["Yes"]}
+{"id": "phrase_hi_no", "domain": "phrase", "lang": "en", "title": "hi", "key": "No", "body": "नहीं", "tags": ["phrase", "hi"], "aliases": ["No"]}
+{"id": "phrase_hi_ok", "domain": "phrase", "lang": "en", "title": "hi", "key": "OK", "body": "ठीक है", "tags": ["phrase", "hi"], "aliases": ["OK"]}
+{"id": "phrase_hi_goodbye", "domain": "phrase", "lang": "en", "title": "hi", "key": "Goodbye", "body": "अलविदा", "tags": ["phrase", "hi"], "aliases": ["Goodbye"]}
+{"id": "phrase_hi_help", "domain": "phrase", "lang": "en", "title": "hi", "key": "Help", "body": "सहायता", "tags": ["phrase", "hi"], "aliases": ["Help"]}
+{"id": "phrase_hi_open", "domain": "phrase", "lang": "en", "title": "hi", "key": "Open", "body": "खोलें", "tags": ["phrase", "hi"], "aliases": ["Open"]}
+{"id": "phrase_hi_close", "domain": "phrase", "lang": "en", "title": "hi", "key": "Close", "body": "बंद करें", "tags": ["phrase", "hi"], "aliases": ["Close"]}
+{"id": "phrase_hi_save", "domain": "phrase", "lang": "en", "title": "hi", "key": "Save", "body": "सहेजें", "tags": ["phrase", "hi"], "aliases": ["Save"]}
+{"id": "phrase_hi_cancel", "domain": "phrase", "lang": "en", "title": "hi", "key": "Cancel", "body": "रद्द करें", "tags": ["phrase", "hi"], "aliases": ["Cancel"]}
+{"id": "phrase_hi_error", "domain": "phrase", "lang": "en", "title": "hi", "key": "Error", "body": "त्रुटि", "tags": ["phrase", "hi"], "aliases": ["Error"]}
+{"id": "phrase_hi_failed", "domain": "phrase", "lang": "en", "title": "hi", "key": "Failed", "body": "विफल", "tags": ["phrase", "hi"], "aliases": ["Failed"]}
+{"id": "phrase_hi_success", "domain": "phrase", "lang": "en", "title": "hi", "key": "Success", "body": "सफल", "tags": ["phrase", "hi"], "aliases": ["Success"]}
+{"id": "phrase_hi_loading", "domain": "phrase", "lang": "en", "title": "hi", "key": "Loading", "body": "लोड हो रहा है", "tags": ["phrase", "hi"], "aliases": ["Loading"]}
+{"id": "phrase_th_hello", "domain": "phrase", "lang": "en", "title": "th", "key": "Hello", "body": "สวัสดี", "tags": ["phrase", "th"], "aliases": ["Hello"]}
+{"id": "phrase_th_good_morning", "domain": "phrase", "lang": "en", "title": "th", "key": "Good morning", "body": "สวัสดีตอนเช้า", "tags": ["phrase", "th"], "aliases": ["Good morning"]}
+{"id": "phrase_th_good_night", "domain": "phrase", "lang": "en", "title": "th", "key": "Good night", "body": "ราตรีสวัสดิ์", "tags": ["phrase", "th"], "aliases": ["Good night"]}
+{"id": "phrase_th_thank_you", "domain": "phrase", "lang": "en", "title": "th", "key": "Thank you", "body": "ขอบคุณ", "tags": ["phrase", "th"], "aliases": ["Thank you"]}
+{"id": "phrase_th_youre_welcome", "domain": "phrase", "lang": "en", "title": "th", "key": "You're welcome", "body": "ด้วยความยินดี", "tags": ["phrase", "th"], "aliases": ["You're welcome"]}
+{"id": "phrase_th_please", "domain": "phrase", "lang": "en", "title": "th", "key": "Please", "body": "กรุณา", "tags": ["phrase", "th"], "aliases": ["Please"]}
+{"id": "phrase_th_sorry", "domain": "phrase", "lang": "en", "title": "th", "key": "Sorry", "body": "ขอโทษ", "tags": ["phrase", "th"], "aliases": ["Sorry"]}
+{"id": "phrase_th_yes", "domain": "phrase", "lang": "en", "title": "th", "key": "Yes", "body": "ใช่", "tags": ["phrase", "th"], "aliases": ["Yes"]}
+{"id": "phrase_th_no", "domain": "phrase", "lang": "en", "title": "th", "key": "No", "body": "ไม่", "tags": ["phrase", "th"], "aliases": ["No"]}
+{"id": "phrase_th_ok", "domain": "phrase", "lang": "en", "title": "th", "key": "OK", "body": "ตกลง", "tags": ["phrase", "th"], "aliases": ["OK"]}
+{"id": "phrase_th_goodbye", "domain": "phrase", "lang": "en", "title": "th", "key": "Goodbye", "body": "ลาก่อน", "tags": ["phrase", "th"], "aliases": ["Goodbye"]}
+{"id": "phrase_th_help", "domain": "phrase", "lang": "en", "title": "th", "key": "Help", "body": "ช่วยเหลือ", "tags": ["phrase", "th"], "aliases": ["Help"]}
+{"id": "phrase_th_open", "domain": "phrase", "lang": "en", "title": "th", "key": "Open", "body": "เปิด", "tags": ["phrase", "th"], "aliases": ["Open"]}
+{"id": "phrase_th_close", "domain": "phrase", "lang": "en", "title": "th", "key": "Close", "body": "ปิด", "tags": ["phrase", "th"], "aliases": ["Close"]}
+{"id": "phrase_th_save", "domain": "phrase", "lang": "en", "title": "th", "key": "Save", "body": "บันทึก", "tags": ["phrase", "th"], "aliases": ["Save"]}
+{"id": "phrase_th_cancel", "domain": "phrase", "lang": "en", "title": "th", "key": "Cancel", "body": "ยกเลิก", "tags": ["phrase", "th"], "aliases": ["Cancel"]}
+{"id": "phrase_th_error", "domain": "phrase", "lang": "en", "title": "th", "key": "Error", "body": "ข้อผิดพลาด", "tags": ["phrase", "th"], "aliases": ["Error"]}
+{"id": "phrase_th_failed", "domain": "phrase", "lang": "en", "title": "th", "key": "Failed", "body": "ล้มเหลว", "tags": ["phrase", "th"], "aliases": ["Failed"]}
+{"id": "phrase_th_success", "domain": "phrase", "lang": "en", "title": "th", "key": "Success", "body": "สำเร็จ", "tags": ["phrase", "th"], "aliases": ["Success"]}
+{"id": "phrase_th_loading", "domain": "phrase", "lang": "en", "title": "th", "key": "Loading", "body": "กำลังโหลด", "tags": ["phrase", "th"], "aliases": ["Loading"]}
+{"id": "phrase_vi_hello", "domain": "phrase", "lang": "en", "title": "vi", "key": "Hello", "body": "Xin chào", "tags": ["phrase", "vi"], "aliases": ["Hello"]}
+{"id": "phrase_vi_good_morning", "domain": "phrase", "lang": "en", "title": "vi", "key": "Good morning", "body": "Chào buổi sáng", "tags": ["phrase", "vi"], "aliases": ["Good morning"]}
+{"id": "phrase_vi_good_night", "domain": "phrase", "lang": "en", "title": "vi", "key": "Good night", "body": "Chúc ngủ ngon", "tags": ["phrase", "vi"], "aliases": ["Good night"]}
+{"id": "phrase_vi_thank_you", "domain": "phrase", "lang": "en", "title": "vi", "key": "Thank you", "body": "Cảm ơn", "tags": ["phrase", "vi"], "aliases": ["Thank you"]}
+{"id": "phrase_vi_youre_welcome", "domain": "phrase", "lang": "en", "title": "vi", "key": "You're welcome", "body": "Không có gì", "tags": ["phrase", "vi"], "aliases": ["You're welcome"]}
+{"id": "phrase_vi_please", "domain": "phrase", "lang": "en", "title": "vi", "key": "Please", "body": "Làm ơn", "tags": ["phrase", "vi"], "aliases": ["Please"]}
+{"id": "phrase_vi_sorry", "domain": "phrase", "lang": "en", "title": "vi", "key": "Sorry", "body": "Xin lỗi", "tags": ["phrase", "vi"], "aliases": ["Sorry"]}
+{"id": "phrase_vi_yes", "domain": "phrase", "lang": "en", "title": "vi", "key": "Yes", "body": "Có", "tags": ["phrase", "vi"], "aliases": ["Yes"]}
+{"id": "phrase_vi_no", "domain": "phrase", "lang": "en", "title": "vi", "key": "No", "body": "Không", "tags": ["phrase", "vi"], "aliases": ["No"]}
+{"id": "phrase_vi_ok", "domain": "phrase", "lang": "en", "title": "vi", "key": "OK", "body": "Được", "tags": ["phrase", "vi"], "aliases": ["OK"]}
+{"id": "phrase_vi_goodbye", "domain": "phrase", "lang": "en", "title": "vi", "key": "Goodbye", "body": "Tạm biệt", "tags": ["phrase", "vi"], "aliases": ["Goodbye"]}
+{"id": "phrase_vi_help", "domain": "phrase", "lang": "en", "title": "vi", "key": "Help", "body": "Trợ giúp", "tags": ["phrase", "vi"], "aliases": ["Help"]}
+{"id": "phrase_vi_open", "domain": "phrase", "lang": "en", "title": "vi", "key": "Open", "body": "Mở", "tags": ["phrase", "vi"], "aliases": ["Open"]}
+{"id": "phrase_vi_close", "domain": "phrase", "lang": "en", "title": "vi", "key": "Close", "body": "Đóng", "tags": ["phrase", "vi"], "aliases": ["Close"]}
+{"id": "phrase_vi_save", "domain": "phrase", "lang": "en", "title": "vi", "key": "Save", "body": "Lưu", "tags": ["phrase", "vi"], "aliases": ["Save"]}
+{"id": "phrase_vi_cancel", "domain": "phrase", "lang": "en", "title": "vi", "key": "Cancel", "body": "Hủy", "tags": ["phrase", "vi"], "aliases": ["Cancel"]}
+{"id": "phrase_vi_error", "domain": "phrase", "lang": "en", "title": "vi", "key": "Error", "body": "Lỗi", "tags": ["phrase", "vi"], "aliases": ["Error"]}
+{"id": "phrase_vi_failed", "domain": "phrase", "lang": "en", "title": "vi", "key": "Failed", "body": "Thất bại", "tags": ["phrase", "vi"], "aliases": ["Failed"]}
+{"id": "phrase_vi_success", "domain": "phrase", "lang": "en", "title": "vi", "key": "Success", "body": "Thành công", "tags": ["phrase", "vi"], "aliases": ["Success"]}
+{"id": "phrase_vi_loading", "domain": "phrase", "lang": "en", "title": "vi", "key": "Loading", "body": "Đang tải", "tags": ["phrase", "vi"], "aliases": ["Loading"]}
+{"id": "phrase_id_hello", "domain": "phrase", "lang": "en", "title": "id", "key": "Hello", "body": "Halo", "tags": ["phrase", "id"], "aliases": ["Hello"]}
+{"id": "phrase_id_good_morning", "domain": "phrase", "lang": "en", "title": "id", "key": "Good morning", "body": "Selamat pagi", "tags": ["phrase", "id"], "aliases": ["Good morning"]}
+{"id": "phrase_id_good_night", "domain": "phrase", "lang": "en", "title": "id", "key": "Good night", "body": "Selamat malam", "tags": ["phrase", "id"], "aliases": ["Good night"]}
+{"id": "phrase_id_thank_you", "domain": "phrase", "lang": "en", "title": "id", "key": "Thank you", "body": "Terima kasih", "tags": ["phrase", "id"], "aliases": ["Thank you"]}
+{"id": "phrase_id_youre_welcome", "domain": "phrase", "lang": "en", "title": "id", "key": "You're welcome", "body": "Sama-sama", "tags": ["phrase", "id"], "aliases": ["You're welcome"]}
+{"id": "phrase_id_please", "domain": "phrase", "lang": "en", "title": "id", "key": "Please", "body": "Tolong", "tags": ["phrase", "id"], "aliases": ["Please"]}
+{"id": "phrase_id_sorry", "domain": "phrase", "lang": "en", "title": "id", "key": "Sorry", "body": "Maaf", "tags": ["phrase", "id"], "aliases": ["Sorry"]}
+{"id": "phrase_id_yes", "domain": "phrase", "lang": "en", "title": "id", "key": "Yes", "body": "Ya", "tags": ["phrase", "id"], "aliases": ["Yes"]}
+{"id": "phrase_id_no", "domain": "phrase", "lang": "en", "title": "id", "key": "No", "body": "Tidak", "tags": ["phrase", "id"], "aliases": ["No"]}
+{"id": "phrase_id_ok", "domain": "phrase", "lang": "en", "title": "id", "key": "OK", "body": "Oke", "tags": ["phrase", "id"], "aliases": ["OK"]}
+{"id": "phrase_id_goodbye", "domain": "phrase", "lang": "en", "title": "id", "key": "Goodbye", "body": "Sampai jumpa", "tags": ["phrase", "id"], "aliases": ["Goodbye"]}
+{"id": "phrase_id_help", "domain": "phrase", "lang": "en", "title": "id", "key": "Help", "body": "Bantuan", "tags": ["phrase", "id"], "aliases": ["Help"]}
+{"id": "phrase_id_open", "domain": "phrase", "lang": "en", "title": "id", "key": "Open", "body": "Buka", "tags": ["phrase", "id"], "aliases": ["Open"]}
+{"id": "phrase_id_close", "domain": "phrase", "lang": "en", "title": "id", "key": "Close", "body": "Tutup", "tags": ["phrase", "id"], "aliases": ["Close"]}
+{"id": "phrase_id_save", "domain": "phrase", "lang": "en", "title": "id", "key": "Save", "body": "Simpan", "tags": ["phrase", "id"], "aliases": ["Save"]}
+{"id": "phrase_id_cancel", "domain": "phrase", "lang": "en", "title": "id", "key": "Cancel", "body": "Batal", "tags": ["phrase", "id"], "aliases": ["Cancel"]}
+{"id": "phrase_id_error", "domain": "phrase", "lang": "en", "title": "id", "key": "Error", "body": "Kesalahan", "tags": ["phrase", "id"], "aliases": ["Error"]}
+{"id": "phrase_id_failed", "domain": "phrase", "lang": "en", "title": "id", "key": "Failed", "body": "Gagal", "tags": ["phrase", "id"], "aliases": ["Failed"]}
+{"id": "phrase_id_success", "domain": "phrase", "lang": "en", "title": "id", "key": "Success", "body": "Berhasil", "tags": ["phrase", "id"], "aliases": ["Success"]}
+{"id": "phrase_id_loading", "domain": "phrase", "lang": "en", "title": "id", "key": "Loading", "body": "Memuat", "tags": ["phrase", "id"], "aliases": ["Loading"]}
+{"id": "phrase_ms_hello", "domain": "phrase", "lang": "en", "title": "ms", "key": "Hello", "body": "Helo", "tags": ["phrase", "ms"], "aliases": ["Hello"]}
+{"id": "phrase_ms_good_morning", "domain": "phrase", "lang": "en", "title": "ms", "key": "Good morning", "body": "Selamat pagi", "tags": ["phrase", "ms"], "aliases": ["Good morning"]}
+{"id": "phrase_ms_good_night", "domain": "phrase", "lang": "en", "title": "ms", "key": "Good night", "body": "Selamat malam", "tags": ["phrase", "ms"], "aliases": ["Good night"]}
+{"id": "phrase_ms_thank_you", "domain": "phrase", "lang": "en", "title": "ms", "key": "Thank you", "body": "Terima kasih", "tags": ["phrase", "ms"], "aliases": ["Thank you"]}
+{"id": "phrase_ms_youre_welcome", "domain": "phrase", "lang": "en", "title": "ms", "key": "You're welcome", "body": "Sama-sama", "tags": ["phrase", "ms"], "aliases": ["You're welcome"]}
+{"id": "phrase_ms_please", "domain": "phrase", "lang": "en", "title": "ms", "key": "Please", "body": "Tolong", "tags": ["phrase", "ms"], "aliases": ["Please"]}
+{"id": "phrase_ms_sorry", "domain": "phrase", "lang": "en", "title": "ms", "key": "Sorry", "body": "Maaf", "tags": ["phrase", "ms"], "aliases": ["Sorry"]}
+{"id": "phrase_ms_yes", "domain": "phrase", "lang": "en", "title": "ms", "key": "Yes", "body": "Ya", "tags": ["phrase", "ms"], "aliases": ["Yes"]}
+{"id": "phrase_ms_no", "domain": "phrase", "lang": "en", "title": "ms", "key": "No", "body": "Tidak", "tags": ["phrase", "ms"], "aliases": ["No"]}
+{"id": "phrase_ms_ok", "domain": "phrase", "lang": "en", "title": "ms", "key": "OK", "body": "OK", "tags": ["phrase", "ms"], "aliases": ["OK"]}
+{"id": "phrase_ms_goodbye", "domain": "phrase", "lang": "en", "title": "ms", "key": "Goodbye", "body": "Selamat tinggal", "tags": ["phrase", "ms"], "aliases": ["Goodbye"]}
+{"id": "phrase_ms_help", "domain": "phrase", "lang": "en", "title": "ms", "key": "Help", "body": "Bantuan", "tags": ["phrase", "ms"], "aliases": ["Help"]}
+{"id": "phrase_ms_open", "domain": "phrase", "lang": "en", "title": "ms", "key": "Open", "body": "Buka", "tags": ["phrase", "ms"], "aliases": ["Open"]}
+{"id": "phrase_ms_close", "domain": "phrase", "lang": "en", "title": "ms", "key": "Close", "body": "Tutup", "tags": ["phrase", "ms"], "aliases": ["Close"]}
+{"id": "phrase_ms_save", "domain": "phrase", "lang": "en", "title": "ms", "key": "Save", "body": "Simpan", "tags": ["phrase", "ms"], "aliases": ["Save"]}
+{"id": "phrase_ms_cancel", "domain": "phrase", "lang": "en", "title": "ms", "key": "Cancel", "body": "Batal", "tags": ["phrase", "ms"], "aliases": ["Cancel"]}
+{"id": "phrase_ms_error", "domain": "phrase", "lang": "en", "title": "ms", "key": "Error", "body": "Ralat", "tags": ["phrase", "ms"], "aliases": ["Error"]}
+{"id": "phrase_ms_failed", "domain": "phrase", "lang": "en", "title": "ms", "key": "Failed", "body": "Gagal", "tags": ["phrase", "ms"], "aliases": ["Failed"]}
+{"id": "phrase_ms_success", "domain": "phrase", "lang": "en", "title": "ms", "key": "Success", "body": "Berjaya", "tags": ["phrase", "ms"], "aliases": ["Success"]}
+{"id": "phrase_ms_loading", "domain": "phrase", "lang": "en", "title": "ms", "key": "Loading", "body": "Memuatkan", "tags": ["phrase", "ms"], "aliases": ["Loading"]}
+{"id": "phrase_fil_hello", "domain": "phrase", "lang": "en", "title": "fil", "key": "Hello", "body": "Kumusta", "tags": ["phrase", "fil"], "aliases": ["Hello"]}
+{"id": "phrase_fil_good_morning", "domain": "phrase", "lang": "en", "title": "fil", "key": "Good morning", "body": "Magandang umaga", "tags": ["phrase", "fil"], "aliases": ["Good morning"]}
+{"id": "phrase_fil_good_night", "domain": "phrase", "lang": "en", "title": "fil", "key": "Good night", "body": "Magandang gabi", "tags": ["phrase", "fil"], "aliases": ["Good night"]}
+{"id": "phrase_fil_thank_you", "domain": "phrase", "lang": "en", "title": "fil", "key": "Thank you", "body": "Salamat", "tags": ["phrase", "fil"], "aliases": ["Thank you"]}
+{"id": "phrase_fil_youre_welcome", "domain": "phrase", "lang": "en", "title": "fil", "key": "You're welcome", "body": "Walang anuman", "tags": ["phrase", "fil"], "aliases": ["You're welcome"]}
+{"id": "phrase_fil_please", "domain": "phrase", "lang": "en", "title": "fil", "key": "Please", "body": "Pakiusap", "tags": ["phrase", "fil"], "aliases": ["Please"]}
+{"id": "phrase_fil_sorry", "domain": "phrase", "lang": "en", "title": "fil", "key": "Sorry", "body": "Paumanhin", "tags": ["phrase", "fil"], "aliases": ["Sorry"]}
+{"id": "phrase_fil_yes", "domain": "phrase", "lang": "en", "title": "fil", "key": "Yes", "body": "Oo", "tags": ["phrase", "fil"], "aliases": ["Yes"]}
+{"id": "phrase_fil_no", "domain": "phrase", "lang": "en", "title": "fil", "key": "No", "body": "Hindi", "tags": ["phrase", "fil"], "aliases": ["No"]}
+{"id": "phrase_fil_ok", "domain": "phrase", "lang": "en", "title": "fil", "key": "OK", "body": "Sige", "tags": ["phrase", "fil"], "aliases": ["OK"]}
+{"id": "phrase_fil_goodbye", "domain": "phrase", "lang": "en", "title": "fil", "key": "Goodbye", "body": "Paalam", "tags": ["phrase", "fil"], "aliases": ["Goodbye"]}
+{"id": "phrase_fil_help", "domain": "phrase", "lang": "en", "title": "fil", "key": "Help", "body": "Tulong", "tags": ["phrase", "fil"], "aliases": ["Help"]}
+{"id": "phrase_fil_open", "domain": "phrase", "lang": "en", "title": "fil", "key": "Open", "body": "Buksan", "tags": ["phrase", "fil"], "aliases": ["Open"]}
+{"id": "phrase_fil_close", "domain": "phrase", "lang": "en", "title": "fil", "key": "Close", "body": "Isara", "tags": ["phrase", "fil"], "aliases": ["Close"]}
+{"id": "phrase_fil_save", "domain": "phrase", "lang": "en", "title": "fil", "key": "Save", "body": "I-save", "tags": ["phrase", "fil"], "aliases": ["Save"]}
+{"id": "phrase_fil_cancel", "domain": "phrase", "lang": "en", "title": "fil", "key": "Cancel", "body": "Kanselahin", "tags": ["phrase", "fil"], "aliases": ["Cancel"]}
+{"id": "phrase_fil_error", "domain": "phrase", "lang": "en", "title": "fil", "key": "Error", "body": "Error", "tags": ["phrase", "fil"], "aliases": ["Error"]}
+{"id": "phrase_fil_failed", "domain": "phrase", "lang": "en", "title": "fil", "key": "Failed", "body": "Nabigo", "tags": ["phrase", "fil"], "aliases": ["Failed"]}
+{"id": "phrase_fil_success", "domain": "phrase", "lang": "en", "title": "fil", "key": "Success", "body": "Tagumpay", "tags": ["phrase", "fil"], "aliases": ["Success"]}
+{"id": "phrase_fil_loading", "domain": "phrase", "lang": "en", "title": "fil", "key": "Loading", "body": "Naglo-load", "tags": ["phrase", "fil"], "aliases": ["Loading"]}
+{"id": "phrase_sw_hello", "domain": "phrase", "lang": "en", "title": "sw", "key": "Hello", "body": "Habari", "tags": ["phrase", "sw"], "aliases": ["Hello"]}
+{"id": "phrase_sw_good_morning", "domain": "phrase", "lang": "en", "title": "sw", "key": "Good morning", "body": "Habari za asubuhi", "tags": ["phrase", "sw"], "aliases": ["Good morning"]}
+{"id": "phrase_sw_good_night", "domain": "phrase", "lang": "en", "title": "sw", "key": "Good night", "body": "Usiku mwema", "tags": ["phrase", "sw"], "aliases": ["Good night"]}
+{"id": "phrase_sw_thank_you", "domain": "phrase", "lang": "en", "title": "sw", "key": "Thank you", "body": "Asante", "tags": ["phrase", "sw"], "aliases": ["Thank you"]}
+{"id": "phrase_sw_youre_welcome", "domain": "phrase", "lang": "en", "title": "sw", "key": "You're welcome", "body": "Karibu", "tags": ["phrase", "sw"], "aliases": ["You're welcome"]}
+{"id": "phrase_sw_please", "domain": "phrase", "lang": "en", "title": "sw", "key": "Please", "body": "Tafadhali", "tags": ["phrase", "sw"], "aliases": ["Please"]}
+{"id": "phrase_sw_sorry", "domain": "phrase", "lang": "en", "title": "sw", "key": "Sorry", "body": "Samahani", "tags": ["phrase", "sw"], "aliases": ["Sorry"]}
+{"id": "phrase_sw_yes", "domain": "phrase", "lang": "en", "title": "sw", "key": "Yes", "body": "Ndiyo", "tags": ["phrase", "sw"], "aliases": ["Yes"]}
+{"id": "phrase_sw_no", "domain": "phrase", "lang": "en", "title": "sw", "key": "No", "body": "Hapana", "tags": ["phrase", "sw"], "aliases": ["No"]}
+{"id": "phrase_sw_ok", "domain": "phrase", "lang": "en", "title": "sw", "key": "OK", "body": "Sawa", "tags": ["phrase", "sw"], "aliases": ["OK"]}
+{"id": "phrase_sw_goodbye", "domain": "phrase", "lang": "en", "title": "sw", "key": "Goodbye", "body": "Kwaheri", "tags": ["phrase", "sw"], "aliases": ["Goodbye"]}
+{"id": "phrase_sw_help", "domain": "phrase", "lang": "en", "title": "sw", "key": "Help", "body": "Msaada", "tags": ["phrase", "sw"], "aliases": ["Help"]}
+{"id": "phrase_sw_open", "domain": "phrase", "lang": "en", "title": "sw", "key": "Open", "body": "Fungua", "tags": ["phrase", "sw"], "aliases": ["Open"]}
+{"id": "phrase_sw_close", "domain": "phrase", "lang": "en", "title": "sw", "key": "Close", "body": "Funga", "tags": ["phrase", "sw"], "aliases": ["Close"]}
+{"id": "phrase_sw_save", "domain": "phrase", "lang": "en", "title": "sw", "key": "Save", "body": "Hifadhi", "tags": ["phrase", "sw"], "aliases": ["Save"]}
+{"id": "phrase_sw_cancel", "domain": "phrase", "lang": "en", "title": "sw", "key": "Cancel", "body": "Ghairi", "tags": ["phrase", "sw"], "aliases": ["Cancel"]}
+{"id": "phrase_sw_error", "domain": "phrase", "lang": "en", "title": "sw", "key": "Error", "body": "Hitilafu", "tags": ["phrase", "sw"], "aliases": ["Error"]}
+{"id": "phrase_sw_failed", "domain": "phrase", "lang": "en", "title": "sw", "key": "Failed", "body": "Imeshindwa", "tags": ["phrase", "sw"], "aliases": ["Failed"]}
+{"id": "phrase_sw_success", "domain": "phrase", "lang": "en", "title": "sw", "key": "Success", "body": "Imefanikiwa", "tags": ["phrase", "sw"], "aliases": ["Success"]}
+{"id": "phrase_sw_loading", "domain": "phrase", "lang": "en", "title": "sw", "key": "Loading", "body": "Inapakia", "tags": ["phrase", "sw"], "aliases": ["Loading"]}
+{"id": "phrase_sv_hello", "domain": "phrase", "lang": "en", "title": "sv", "key": "Hello", "body": "Hej", "tags": ["phrase", "sv"], "aliases": ["Hello"]}
+{"id": "phrase_sv_good_morning", "domain": "phrase", "lang": "en", "title": "sv", "key": "Good morning", "body": "God morgon", "tags": ["phrase", "sv"], "aliases": ["Good morning"]}
+{"id": "phrase_sv_good_night", "domain": "phrase", "lang": "en", "title": "sv", "key": "Good night", "body": "God natt", "tags": ["phrase", "sv"], "aliases": ["Good night"]}
+{"id": "phrase_sv_thank_you", "domain": "phrase", "lang": "en", "title": "sv", "key": "Thank you", "body": "Tack", "tags": ["phrase", "sv"], "aliases": ["Thank you"]}
+{"id": "phrase_sv_youre_welcome", "domain": "phrase", "lang": "en", "title": "sv", "key": "You're welcome", "body": "Varsågod", "tags": ["phrase", "sv"], "aliases": ["You're welcome"]}
+{"id": "phrase_sv_please", "domain": "phrase", "lang": "en", "title": "sv", "key": "Please", "body": "Snälla", "tags": ["phrase", "sv"], "aliases": ["Please"]}
+{"id": "phrase_sv_sorry", "domain": "phrase", "lang": "en", "title": "sv", "key": "Sorry", "body": "Förlåt", "tags": ["phrase", "sv"], "aliases": ["Sorry"]}
+{"id": "phrase_sv_yes", "domain": "phrase", "lang": "en", "title": "sv", "key": "Yes", "body": "Ja", "tags": ["phrase", "sv"], "aliases": ["Yes"]}
+{"id": "phrase_sv_no", "domain": "phrase", "lang": "en", "title": "sv", "key": "No", "body": "Nej", "tags": ["phrase", "sv"], "aliases": ["No"]}
+{"id": "phrase_sv_ok", "domain": "phrase", "lang": "en", "title": "sv", "key": "OK", "body": "Okej", "tags": ["phrase", "sv"], "aliases": ["OK"]}
+{"id": "phrase_sv_goodbye", "domain": "phrase", "lang": "en", "title": "sv", "key": "Goodbye", "body": "Hej då", "tags": ["phrase", "sv"], "aliases": ["Goodbye"]}
+{"id": "phrase_sv_help", "domain": "phrase", "lang": "en", "title": "sv", "key": "Help", "body": "Hjälp", "tags": ["phrase", "sv"], "aliases": ["Help"]}
+{"id": "phrase_sv_open", "domain": "phrase", "lang": "en", "title": "sv", "key": "Open", "body": "Öppna", "tags": ["phrase", "sv"], "aliases": ["Open"]}
+{"id": "phrase_sv_close", "domain": "phrase", "lang": "en", "title": "sv", "key": "Close", "body": "Stäng", "tags": ["phrase", "sv"], "aliases": ["Close"]}
+{"id": "phrase_sv_save", "domain": "phrase", "lang": "en", "title": "sv", "key": "Save", "body": "Spara", "tags": ["phrase", "sv"], "aliases": ["Save"]}
+{"id": "phrase_sv_cancel", "domain": "phrase", "lang": "en", "title": "sv", "key": "Cancel", "body": "Avbryt", "tags": ["phrase", "sv"], "aliases": ["Cancel"]}
+{"id": "phrase_sv_error", "domain": "phrase", "lang": "en", "title": "sv", "key": "Error", "body": "Fel", "tags": ["phrase", "sv"], "aliases": ["Error"]}
+{"id": "phrase_sv_failed", "domain": "phrase", "lang": "en", "title": "sv", "key": "Failed", "body": "Misslyckades", "tags": ["phrase", "sv"], "aliases": ["Failed"]}
+{"id": "phrase_sv_success", "domain": "phrase", "lang": "en", "title": "sv", "key": "Success", "body": "Lyckades", "tags": ["phrase", "sv"], "aliases": ["Success"]}
+{"id": "phrase_sv_loading", "domain": "phrase", "lang": "en", "title": "sv", "key": "Loading", "body": "Laddar", "tags": ["phrase", "sv"], "aliases": ["Loading"]}
+{"id": "phrase_fi_hello", "domain": "phrase", "lang": "en", "title": "fi", "key": "Hello", "body": "Hei", "tags": ["phrase", "fi"], "aliases": ["Hello"]}
+{"id": "phrase_fi_good_morning", "domain": "phrase", "lang": "en", "title": "fi", "key": "Good morning", "body": "Hyvää huomenta", "tags": ["phrase", "fi"], "aliases": ["Good morning"]}
+{"id": "phrase_fi_good_night", "domain": "phrase", "lang": "en", "title": "fi", "key": "Good night", "body": "Hyvää yötä", "tags": ["phrase", "fi"], "aliases": ["Good night"]}
+{"id": "phrase_fi_thank_you", "domain": "phrase", "lang": "en", "title": "fi", "key": "Thank you", "body": "Kiitos", "tags": ["phrase", "fi"], "aliases": ["Thank you"]}
+{"id": "phrase_fi_youre_welcome", "domain": "phrase", "lang": "en", "title": "fi", "key": "You're welcome", "body": "Ei kestä", "tags": ["phrase", "fi"], "aliases": ["You're welcome"]}
+{"id": "phrase_fi_please", "domain": "phrase", "lang": "en", "title": "fi", "key": "Please", "body": "Ole hyvä", "tags": ["phrase", "fi"], "aliases": ["Please"]}
+{"id": "phrase_fi_sorry", "domain": "phrase", "lang": "en", "title": "fi", "key": "Sorry", "body": "Anteeksi", "tags": ["phrase", "fi"], "aliases": ["Sorry"]}
+{"id": "phrase_fi_yes", "domain": "phrase", "lang": "en", "title": "fi", "key": "Yes", "body": "Kyllä", "tags": ["phrase", "fi"], "aliases": ["Yes"]}
+{"id": "phrase_fi_no", "domain": "phrase", "lang": "en", "title": "fi", "key": "No", "body": "Ei", "tags": ["phrase", "fi"], "aliases": ["No"]}
+{"id": "phrase_fi_ok", "domain": "phrase", "lang": "en", "title": "fi", "key": "OK", "body": "Ok", "tags": ["phrase", "fi"], "aliases": ["OK"]}
+{"id": "phrase_fi_goodbye", "domain": "phrase", "lang": "en", "title": "fi", "key": "Goodbye", "body": "Näkemiin", "tags": ["phrase", "fi"], "aliases": ["Goodbye"]}
+{"id": "phrase_fi_help", "domain": "phrase", "lang": "en", "title": "fi", "key": "Help", "body": "Ohje", "tags": ["phrase", "fi"], "aliases": ["Help"]}
+{"id": "phrase_fi_open", "domain": "phrase", "lang": "en", "title": "fi", "key": "Open", "body": "Avaa", "tags": ["phrase", "fi"], "aliases": ["Open"]}
+{"id": "phrase_fi_close", "domain": "phrase", "lang": "en", "title": "fi", "key": "Close", "body": "Sulje", "tags": ["phrase", "fi"], "aliases": ["Close"]}
+{"id": "phrase_fi_save", "domain": "phrase", "lang": "en", "title": "fi", "key": "Save", "body": "Tallenna", "tags": ["phrase", "fi"], "aliases": ["Save"]}
+{"id": "phrase_fi_cancel", "domain": "phrase", "lang": "en", "title": "fi", "key": "Cancel", "body": "Peruuta", "tags": ["phrase", "fi"], "aliases": ["Cancel"]}
+{"id": "phrase_fi_error", "domain": "phrase", "lang": "en", "title": "fi", "key": "Error", "body": "Virhe", "tags": ["phrase", "fi"], "aliases": ["Error"]}
+{"id": "phrase_fi_failed", "domain": "phrase", "lang": "en", "title": "fi", "key": "Failed", "body": "Epäonnistui", "tags": ["phrase", "fi"], "aliases": ["Failed"]}
+{"id": "phrase_fi_success", "domain": "phrase", "lang": "en", "title": "fi", "key": "Success", "body": "Onnistui", "tags": ["phrase", "fi"], "aliases": ["Success"]}
+{"id": "phrase_fi_loading", "domain": "phrase", "lang": "en", "title": "fi", "key": "Loading", "body": "Ladataan", "tags": ["phrase", "fi"], "aliases": ["Loading"]}
