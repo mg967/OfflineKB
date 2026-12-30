@@ -9,7 +9,7 @@ OfflineKB · 本地离线知识库（纯 stdlib，无第三方依赖）
   python3 kb.py get <id>
   python3 kb.py cmd "adb install"              # 命令速查（按平台给变体）
   python3 kb.py bin <文件>                     # 按魔数识别文件类型 + 说明
-  python3 kb.py translate in.json out.json --from en --to zh [--stats]
+  python3 kb.py translate in.json out.json [--from en --to zh | --from zh --to en] [--stats]
   python3 kb.py stats
 
 设计原则：
@@ -332,17 +332,33 @@ def split_keep(text):
     return parts
 
 
+LANGS = ("en", "zh")
+
+
 def load_table(con, from_lang, to_lang):
-    """短语表 + 术语表；key 原文 -> 译文"""
+    """中英对照表：短语 + 术语，key 原文 -> 译文；zh->en 方向由反向索引生成"""
+    src_lang, src_title = ("en", "zh") if (from_lang, to_lang) == ("zh", "en") else (from_lang, to_lang)
+    pairs = []
+    for domain in ("phrase", "glossary"):
+        for r in con.execute(
+                "SELECT key, body FROM entries WHERE domain=? AND lang=? AND title=?",
+                (domain, src_lang, src_title)):
+            k, v = r["key"].strip(), r["body"]
+            if k and v:
+                pairs.append((k, v))
+    if from_lang == "zh" and to_lang == "en":
+        # 中文没有空格分词，只能整句/术语命中：反向索引，丢弃一对多
+        rev, dup = {}, set()
+        for k, v in pairs:
+            z = v.strip()
+            if z in rev:
+                dup.add(z)
+            else:
+                rev[z] = k
+        return {k: v for k, v in rev.items() if k not in dup}
     table = {}
-    for r in con.execute(
-            "SELECT key, body FROM entries WHERE domain='phrase' AND lang=? AND title=?",
-            (from_lang, to_lang)):
-        table[r["key"].strip().lower()] = r["body"]
-    for r in con.execute(
-            "SELECT key, body FROM entries WHERE domain='glossary' AND lang=? AND title=?",
-            (from_lang, to_lang)):
-        table.setdefault(r["key"].strip().lower(), r["body"])
+    for k, v in pairs:
+        table.setdefault(k.lower(), v)
     return table
 
 
@@ -479,9 +495,13 @@ def cmd_translate(args):
                 cache = json.load(f)
         except Exception:
             cache = {}
+    if args.from_lang not in LANGS or args.to_lang not in LANGS:
+        die("本库只保留中英对照：--from / --to 只能是 en 或 zh（你给的是 %s→%s）"
+            % (args.from_lang, args.to_lang))
     table = load_table(con, args.from_lang, args.to_lang)
     if not table:
-        die("库里没有 %s→%s 的短语/术语表，先看看 data/phrase_*.jsonl" % (args.from_lang, args.to_lang))
+        die("库里没有 %s→%s 的对照表，检查 data/phrase.jsonl 与 data/glossary_en_zh.jsonl"
+            % (args.from_lang, args.to_lang))
     stats = {"hit": 0, "partial": 0, "word": 0, "miss": 0, "cache": 0, "untranslated": 0}
     out = walk(data, table, cache, stats, args.keep_untranslated)
     with open(args.output, "w", encoding="utf-8") as f:
@@ -537,7 +557,7 @@ def main(argv=None):
     p.add_argument("input")
     p.add_argument("output")
     p.add_argument("--from", dest="from_lang", default="en")
-    p.add_argument("--to", dest="to_lang", default="zh")
+    p.add_argument("--to", dest="to_lang", default="zh", help="只能是 en 或 zh（本库只保留中英对照）")
     p.add_argument("--cache")
     p.add_argument("--keep-untranslated", action="store_true", default=True)
     p.add_argument("--stats", action="store_true")

@@ -11,7 +11,7 @@
 - kb_search(query, domain?, lang?, limit=5)   检索条目
 - kb_cmd(query)                               命令速查（按平台给变体）
 - kb_bin(path)                                按文件魔数识别类型
-- kb_translate(in_path, out_path, from="en", to="zh")  离线翻译 JSON
+- kb_translate(in_path, out_path, from="en", to="zh")  离线翻译 JSON（仅 en↔zh）
 
 规则：
 1) 先用 kb_search 拿到条目的正文，再按正文里的命令/路径执行，不要自行改写参数；
@@ -65,7 +65,7 @@
         "out_path": {"type": "string"},
         "from": {"type": "string", "default": "en"},
         "to":   {"type": "string", "default": "zh",
-                 "description": "zh zh-TW ja ko ru uk fr de es pt it nl pl cs ro hu el tr ar fa he hi th vi id ms fil sw sv fi"}
+                 "description": "只支持 en 与 zh，双向（zh→en 由反向索引生成，仅整句/术语命中）"}
       },
       "required": ["in_path", "out_path"]
     }
@@ -94,5 +94,5 @@ kb search "UnsatisfiedLinkError" --json
 ## 4. 效果预期
 
 - 查命令、认文件、解释常见报错：近乎确定性的答案，比模型自由发挥可靠；
-- 翻译：短句 + 固定术语（如 Minecraft `en_us.json`）可用；长段落只能给草稿，务必把覆盖率告诉用户；
+- 翻译：**只覆盖中英**，短句 + 固定术语（如 Minecraft `en_us.json`）可用；长段落只能给草稿，务必把覆盖率告诉用户；其他语种会直接报错，不要假装能翻；
 - 全部离线，无网络请求，无第三方依赖，数据可读可改。

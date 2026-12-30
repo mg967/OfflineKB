@@ -21,17 +21,21 @@ python3 kb.py translate en_us.json zh_cn.json      # 离线翻译 JSON（保留�
 | `dev` | 25 | 平台知识：存储路径、分区存储、运行时权限、悬浮窗、无障碍、MediaProjection、前台服务、JNI/ABI、签名方案、AXML、DEX 结构、NBT 与基岩版指令、Termux 互通、WebGL 纹理上限、Live2D 结构 |
 | `err` | 41 | 报错速查：从 `INSTALL_FAILED_UPDATE_INCOMPATIBLE` 到 Gradle OOM、`UnsatisfiedLinkError`、WebView 白屏、Live2D 全透明 |
 | `glossary` | 830 | **英中**术语表：通用 UI、Android、构建、网络、Minecraft（含死亡消息等整句模板） |
-| `phrase` | 600 | 30 种人类语言 × 20 条核心短语（问候、谢谢、打开/关闭/保存/取消、错误/成功、加载中…） |
-| `lang` | 31 | 语言元信息：中文名/英文名/语系/文字/书写方向/使用人口/翻译注意事项 |
+| `phrase` | 20 | 中英核心短语对照（问候、谢谢、打开/关闭/保存/取消、错误/成功、加载中…） |
+| `lang` | 2 | 语言元信息：en / zh 的书写系统、量词、术语约定与翻译注意点 |
 
-合计 **1682 条**，数据库 520 KB，纯文本数据 368 KB。
+合计 **1073 条**，数据库 388 KB，纯文本数据 300 KB。
 
-30 种语言方向：`zh zh-TW ja ko ru uk fr de es pt it nl pl cs ro hu el tr ar fa he hi th vi id ms fil sw sv fi`（源语言 en）。
+### 只做中英双语（en ↔ zh）
 
-⚠️ 注意区别：
-- **短语级**：上面 30 种语言都有那 20 条核心短语，`--to ja` 这类短句能直接翻；
-- **术语级**：目前只有 `en → zh` 的 830 条术语 + 43 条整句模板，所以整文件翻译（如 Minecraft `en_us.json`）只有翻成中文才有高覆盖率，翻成其他语言会只命中短语表里的句子（覆盖率通常 ≤ 20%）。
-补别的语种就是往 `data/glossary_en_zh*.jsonl` 同格式加 `{"lang":"en","title":"ja",...}` 的行，无需改代码。
+v1.1 起**移除了其他 28 种语言的短语表**，语言库只保留中文与英文：翻成日/韩/俄等会直接被拒绝，并提示「本库只保留中英对照」。原因很实在——每种语言只有 20 条短语的「多语种」是假能力，覆盖率和没有差不多，还让人误以为能翻任何语种。
+
+现在支持的两种方向：
+
+- **en → zh**：832 条术语 + 43 条整句模板 + 20 条短语，Minecraft `en_us.json` 实测覆盖率 100%；
+- **zh → en**：由上表自动反向生成（775 条，一对多的歧义条目会被丢弃），只能整句/术语命中，适合把已翻好的中文 lang 文件还原成英文草稿。
+
+想要更多语种，就往 `data/glossary_en_zh*.jsonl` 加 `{"lang":"en","title":"ja",…}` 的行并把 `kb.py` 里的 `LANGS` 放开——但请先接受「术语级」这个定位，不要指望它做自由翻译。
 
 ## 安装
 
@@ -112,7 +116,7 @@ Render distance: %s        →  渲染距离：%s
 - `key`：检索主键（命令、魔数说明、术语原文、语言代码）
 - `body`：正文（术语/短语的 `body` 就是译文）
 - `aliases`：空格分隔的额外检索词；`bin` 里是十六进制魔数，支持 `@偏移:hex`（如 `@4:66747970`）
-- `phrase` 用 `lang` 表示**源语种**、`title` 表示**目标语种**：`{"lang":"en","title":"ja","key":"Thank you","body":"ありがとうございます"}`
+- `phrase` 用 `lang` 表示**源语种**、`title` 表示**目标语种**（当前只保留 en→zh）：`{"lang":"en","title":"zh","key":"Thank you","body":"谢谢"}`
 
 改完 `python3 kb.py build` 重建，`python3 tools/selftest.py` 自检。
 

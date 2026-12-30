@@ -47,7 +47,7 @@ def main():
         if len(parts) == 2 and parts[1].isdigit() and parts[0] in (
                 "cli", "code", "bin", "dev", "err", "glossary", "lang", "phrase"):
             total += int(parts[1])
-    check("条目数 >= 1500（实 %d）" % total, total >= 1500)
+    check("条目数 >= 1000（实 %d）" % total, total >= 1000)
 
     print("== search")
     p = run("search", "UnsatisfiedLinkError", "--domain", "err", "-n", "3")
@@ -96,7 +96,12 @@ def main():
 
     print("== 多语种短语表")
     p = run("search", "Thank you", "--lang", "en", "--domain", "phrase", "-n", "5")
+    check("中英短语表可用", "谢谢" in p.stdout)
     check("短语可查", "Thank you" in p.stdout)
+    p = run("translate", "/tmp/__kb_zh.json", "/tmp/__kb_en.json", "--from", "zh", "--to", "en")
+    check("zh->en 反向表可用", os.path.exists("/tmp/__kb_en.json"))
+    p = run("translate", "/tmp/__kb_zh.json", "/tmp/__kb_ja.json", "--to", "ja", expect=1)
+    check("非中英语言被拒绝", "只保留中英对照" in (p.stdout + p.stderr))
 
     print()
     if FAIL:
