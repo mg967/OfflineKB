@@ -20,13 +20,18 @@ python3 kb.py translate en_us.json zh_cn.json      # 离线翻译 JSON（保留�
 | `bin` | 61 | 文件魔数与结构：ELF/DEX/APK/ZIP/各类压缩包/图片音视频/PE/Mach-O/moc3/GLB/NBT/Android boot/sparse/ext4/VDEX/OAT… 连 ZIP 家族都会再细分出 APK / JAR / DOCX |
 | `dev` | 25 | 平台知识：存储路径、分区存储、运行时权限、悬浮窗、无障碍、MediaProjection、前台服务、JNI/ABI、签名方案、AXML、DEX 结构、NBT 与基岩版指令、Termux 互通、WebGL 纹理上限、Live2D 结构 |
 | `err` | 41 | 报错速查：从 `INSTALL_FAILED_UPDATE_INCOMPATIBLE` 到 Gradle OOM、`UnsatisfiedLinkError`、WebView 白屏、Live2D 全透明 |
-| `glossary` | 830 | 英中术语表：通用 UI、Android、构建、网络、Minecraft（含死亡消息等整句模板） |
-| `phrase` | 600 | 30 种人类语言 × 20 条核心短语（是**翻译目标语言**，不只是中文） |
+| `glossary` | 830 | **英中**术语表：通用 UI、Android、构建、网络、Minecraft（含死亡消息等整句模板） |
+| `phrase` | 600 | 30 种人类语言 × 20 条核心短语（问候、谢谢、打开/关闭/保存/取消、错误/成功、加载中…） |
 | `lang` | 31 | 语言元信息：中文名/英文名/语系/文字/书写方向/使用人口/翻译注意事项 |
 
 合计 **1682 条**，数据库 520 KB，纯文本数据 368 KB。
 
-30 种翻译目标语言：`zh zh-TW ja ko ru uk fr de es pt it nl pl cs ro hu el tr ar fa he hi th vi id ms fil sw sv fi`（外加作为源语言的 en）。
+30 种语言方向：`zh zh-TW ja ko ru uk fr de es pt it nl pl cs ro hu el tr ar fa he hi th vi id ms fil sw sv fi`（源语言 en）。
+
+⚠️ 注意区别：
+- **短语级**：上面 30 种语言都有那 20 条核心短语，`--to ja` 这类短句能直接翻；
+- **术语级**：目前只有 `en → zh` 的 830 条术语 + 43 条整句模板，所以整文件翻译（如 Minecraft `en_us.json`）只有翻成中文才有高覆盖率，翻成其他语言会只命中短语表里的句子（覆盖率通常 ≤ 20%）。
+补别的语种就是往 `data/glossary_en_zh*.jsonl` 同格式加 `{"lang":"en","title":"ja",...}` 的行，无需改代码。
 
 ## 安装
 
